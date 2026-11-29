@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T15:47:47.446559+00:00",
-  "week_range": "11.23-11.28",
-  "date_display": "11.23 - 11.28",
-  "editorial_summary": "本周共汇总 60 条 AI 商业要闻，其中高影响 14 条。本周主线包括：字节一口气端出21种“小豆包”，行业专属版本落地；豆包App灰度「豆包购物」，一级入口直连抖音商城；火山引擎开放豆包实时音视频通话模型API；字节重构ToB版图：飞书与豆包将整合；Sand.ai开源MAGI-2，价格仅Seedance 。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-11-29T09:24:08.399814+00:00",
+  "week_range": "11.23-11.29",
+  "date_display": "11.23 - 11.29",
+  "editorial_summary": "本周共汇总 70 条 AI 商业要闻，其中高影响 14 条。本周主线包括：字节一口气端出21种“小豆包”，行业专属版本落地；豆包App灰度「豆包购物」，一级入口直连抖音商城；火山引擎开放豆包实时音视频通话模型API；字节重构ToB版图：飞书与豆包将整合；Sand.ai开源MAGI-2，价格仅Seedance 。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "字节一口气端出21种“小豆包”，行业专属版本落地",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（29 条），高影响条目占比约 23%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（32 条），高影响条目占比约 20%，商业化叙事仍由头部驱动。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。",
@@ -46,7 +46,7 @@
     }
   ],
   "insights_intro": "今天字节在视频生成4K API、行业组件化大模型、广告代理渠道规则上的底座改造，意味着外投的素材生产将更依赖AI批量生成、投放链路更扁平、行业化能力更易复用。",
-  "total_items": 60,
+  "total_items": 70,
   "high_count": 14,
   "items": [
     {
@@ -887,6 +887,146 @@
       "impact": "low",
       "source": "36Kr",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11OGgzQ1poaHZEQjJscDlKRzlDaHVLdEZaTXZTRzBTaFU3VXM0MndFR2NtVVQxQ1BVWE44REEzOFRrQWR6WTZSWXFjNmZTdw?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "TikTok Shop 允许商家在达人视频下挂 5 个搜索词",
+      "explanation": "TikTok Shop 上线新能力，商家可在达人视频下方建议最多 5 个搜索词，把短视频流量导向站内搜索。这是内容电商从「刷到即买」向「搜索复购」延伸的具体动作。",
+      "analysis_points": [
+        "能力变化：商家从只能依赖视频挂车，变成可主动为达人视频配置 5 个搜索词，把被动曝光转成可检索的货架入口。",
+        "对广告主价值：可围绕高转化搜索词做关键词布局与商品标题优化，提升短视频流量在搜索端的二次转化。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRnh2RTJVc05Wd25aS0FaRG1MRWEtS0xKYkFQclRZaW1oMHlKT1U5OGNyN2IwcmhiSHlSdjZiMHBBWHVWQl9VMnItQU9KX19HQVlEcThwYlgzb0oyOXh3bWNUQzhwdmotbGdxcG13V3BUdmkyVmF1Vng3OFlMY1ZrNWxqdEZpOGUxMW9Z?oc=5",
+      "local_life_hint": "本地生活投放可借鉴「视频+搜索词」组合，把达人内容流量导向门店关键词，提升到店搜索转化。"
+    },
+    {
+      "title": "TikTok 要给购物单独做一个 App",
+      "explanation": "TikTok 正筹备为购物业务推出独立 App，把电商从主站中拆分出来。这反映 TikTok Shop 规模已大到需要独立货架承接，也意味着商家运营阵地将进一步分化。",
+      "analysis_points": [
+        "产品变化：TikTok 购物从主站内的功能模块，走向独立 App，货架电商属性增强，与短视频内容形成分工。",
+        "对商家价值：需评估独立购物 App 的流量红利与运营成本，提前规划商品详情页与店铺装修的独立适配。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "JCK",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93YnhqSDlieEx5U0ZLM09JTnNNTVJEYU9qeW1qdjdHaHlZMEU0REswQ1FkSVk0REE3RkVabk1LQ016TWVxNW5YamlCMS1iQWozY01WLWl6cWl4RlJUU1h0ZW83RzJpUlpic2w1QmhKMmYzdw?oc=5",
+      "local_life_hint": "本地生活可关注独立购物 App 是否引入到店团购，提前评估新阵地的投放预算分配。"
+    },
+    {
+      "title": "赛豆科技 AIVA 携手火山引擎，联合定义智能硬件",
+      "explanation": "赛豆科技正式官宣 AIVA 与火山引擎合作，采用联合定义、联合设计模式。这显示火山引擎正从单纯卖 API 转向与硬件厂商深度共创，绑定垂直场景。",
+      "analysis_points": [
+        "合作模式：从「采购模型 API」升级为「联合定义、联合设计」，火山引擎更深介入产品定义环节。",
+        "对商家价值：智能硬件品牌可参考该模式，把 AI 能力前置到产品定义阶段，形成差异化卖点。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wd1hJcXN4VEN4U3VES1EySGVDb1BIaE82MktNaTd1SV9rUl9RRm1BdTRVcjVkcTJqVFA0Q0xzNlJyakZaM1gtZDJoUEpWVkdjYV81dGdfaTVUeUpnOXc?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "豆包大模型与 Momenta 智驾同台，奔驰纯电 VLE 亮相",
+      "explanation": "奔驰纯电 VLE 在广州车展亮相，同时搭载豆包大模型与 Momenta 智驾方案。豆包在高端车型上同时承担座舱交互与品牌科技感背书。",
+      "analysis_points": [
+        "产品组合：豆包大模型负责座舱交互，Momenta 负责智驾，形成「AI 座舱+智驾」双卖点组合。",
+        "对商家价值：车展与到店场景可把双 AI 卖点做成体验动线，强化科技感认知。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZMEQzc0dneW5GbXoxdjNqc2hMalRaMXZHZkRnZDk2blR2ejNlaUhTWl85SHI1SHlmTm56TnREckg2anlPcXd0UVUyNnM5XzFVWkJzaXFGX2UtRjdpUEo1cFlVU0RlOVRnX2dHaUZ3WmxxUE0?oc=5",
+      "local_life_hint": "车展期间本地经销商可围绕「双 AI」卖点设计到店体验活动。"
+    },
+    {
+      "title": "AI 电商设计工具横评，即梦进入推荐名单",
+      "explanation": "2026 年 AI 电商设计工具横评中，即梦与美图设计室、稿定等一同被推荐。说明即梦在电商素材生成场景已形成一定工具认知，进入商家选型视野。",
+      "analysis_points": [
+        "工具定位：即梦从视频生成扩展到电商设计素材场景，与设计类工具同台竞争。",
+        "对商家价值：电商与本地生活商家可把即梦纳入素材生产工具选型，降低设计外包成本。"
+      ],
+      "category": "生态动向",
+      "type": "opinion",
+      "impact": "low",
+      "source": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41dHNXdHhfU1c5U1VpMFE0N2lObjJfVE52Vkh4aTM0OHh1QS11ZlhwVEh1bDhEbVUtZGZvaDQ5ZkdQVDRUNXdJNlZQMnlwdmJRZnNXcDFCanY?oc=5",
+      "local_life_hint": "本地生活商家可用即梦批量生成门店海报与团购素材，降低设计成本。"
+    },
+    {
+      "title": "火山引擎筑牢算力底座，支撑视频生成稳定性",
+      "explanation": "报道以「稳定性好的视频生成模型」为切入点，介绍火山引擎在算力底座上的布局。视频生成对算力稳定性要求高，底座能力成为模型可用性的关键支撑。",
+      "analysis_points": [
+        "底座能力：火山引擎从单纯提供模型 API，延伸到为视频生成提供稳定算力底座，保障长任务不中断。",
+        "对商家价值：批量生成视频素材时，稳定性直接影响交付周期，可作为选择服务商的评估维度。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95dll0WWNieDNPSDM3c3hvMTUtd19uSzBEWDJVMG9UbEpSS0xNelNRLXVUeFpyZXpwVFFPOTJEU3JURmx1ODdRc1VtRlEyUWY3X2Y1dnBVMldnLWZkenMwS0c4dWczVndCeXdzQjNsV2s0YThyQWZZQlFsS0k?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "红果短剧日活破 2 亿，字节内容生态再添入口",
+      "explanation": "字节旗下红果 App 日活达到 2 亿，报道复盘其增长路径。短剧作为高频内容形态，为字节系广告与电商提供了新的流量池。",
+      "analysis_points": [
+        "规模数据：红果日活 2 亿，成为字节系又一个亿级日活内容入口，短剧消费时长可观。",
+        "对商家价值：短剧流量池可承载品牌植入与效果广告，广告主可评估短剧场景的投放组合。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "KrASIA",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0dfaUZwY0l1ZXJ3SDBSdHB3Zmg4eFpVd2hHMjhRVlRGb0JuSmlJeFlOLWlOUmd5Vy13V1ltTWdxcjdiZ2Nqb2RYdno5NjBlRDZUWFlvOUtkeEFrbnBkakFQMjZxVkp5NXpEdTJEQVNtWU9RMWJBbmlWVUlFY0JSZENuNXAwNTA1ZlZCRFNQRC1lUEhJcWc?oc=5",
+      "local_life_hint": "本地生活品牌可关注短剧场景的植入与效果广告组合，触达高频内容用户。"
+    },
+    {
+      "title": "Crosslist 接入 TikTok Shop，卖家可分钟级上架",
+      "explanation": "跨平台刊登工具 Crosslist 上线 TikTok Shop 集成，卖家可把已有商品在几分钟内发布到 TikTok Shop。这降低了多平台卖家的上架成本，利好 TikTok Shop 供给扩张。",
+      "analysis_points": [
+        "工具能力：卖家从手动逐个平台上架，变成分钟级同步已有 listing 到 TikTok Shop，上架效率大幅提升。",
+        "对商家价值：多平台卖家可更快把商品铺到 TikTok Shop，测试内容电商转化。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzh3THQ0djA2TjY2dVpJYXY5ZEM1ZkRpY0FWOXd0ekk1LWFLYkJ6SVc3Mm1XTFNUbS1SLVJTWUNjY0JxR1hlSlp3SmdpM1BPZE9zOXBtY2VwWnZfdEJybmtFUEZhZGp6T2x2RW42V0FOdGxpdVdSM0dBazBRRjJCWnBYZHppMVBGek5ucnFyTHZ5TUJrS3NmZEZFbW1LSnlDR0E?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "TikTok 联盟营销 2027 指南：商家如何布局达人分销",
+      "explanation": "Shopify 发布 TikTok 联盟营销 2027 指南，梳理商家如何通过达人分销做增长。说明 TikTok 联盟营销正成为商家标准化增长手段，工具与教程生态在成熟。",
+      "analysis_points": [
+        "生态成熟度：从零散达人合作，走向有指南、有工具的标准联盟营销体系，商家可复制打法。",
+        "对商家价值：可参考指南搭建达人分层与佣金结构，把联盟营销纳入常规投放预算。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmUi1FbmhIUFA4WDdib2RpaS1Rb3NoZlNvbGRheHRXMHlZZ2hCSnBHdmpaV0dtLUQxZmo5Rk1fQVpqTGFMTGNnckZCQlc5U1NyZ3hlNmxNVU9YclNSWk1OZXhPdzB2UQ?oc=5",
+      "local_life_hint": "本地生活商家可借鉴达人分层佣金结构，设计本地探店达人合作方案。"
+    },
+    {
+      "title": "TikTok Shop 假日大促，Meta 意外成赢家",
+      "explanation": "报道称 TikTok Shop 假日大促中 Meta 意外受益，反映内容电商大促的流量外溢效应。商家在大促期间跨平台投放，可能让其他平台承接溢出需求。",
+      "analysis_points": [
+        "竞争态势：TikTok Shop 大促带动整体内容电商需求，但部分流量外溢到 Meta，说明商家跨平台组合投放成常态。",
+        "对商家价值：大促期间应评估跨平台预算分配，避免单一平台依赖。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlBEb1NtNUNrSm5ZMk1xRnk1ZGZGc3JvQzl1VWowbEx5aWw2eG5KaDRJbHlScUZhTzRhdkxQUTdmQXdzUUZVR2FTMmtWR2FOMUdDbGJBOXVudFFnTkJzQ0JqdE9oZUlKWDhpLVlQWHF5MDZxQjlCOVVRUGdiWHFZaC1Nb2daZkNfSHFUbHhhZm5maUxpUDNOQUxB?oc=5",
       "local_life_hint": ""
     }
   ],
