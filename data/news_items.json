@@ -1,224 +1,142 @@
 {
-  "generated_at": "2026-11-30T10:33:20.059253+00:00",
-  "date_display": "2026年11月30日",
-  "date_short": "2026-11-30",
-  "weekday": "周一",
-  "editorial_summary": "今天字节系AI商业化最值得关注的是「创作工具链的闭环」：豆包工作一天之内先后接入剪映与即梦插件，把对话、文档上下文直接变成可剪辑、可生成视频的创作资产，这是把AI从「聊天」推向「交付」的关键一步；同时火山引擎发布Seed Audio 1.5音频模型，单次可生成6分钟带对白的音频并支持视频参考，补齐了视频生产中的配音与翻译环节。开发者侧，TRAE宝2.0从本地走向云端，手机交办、云端电脑执行、定时任务回传，把个人开发助理变成可托管的执行体。模型侧，Seedream 5.5首次入榜即拿下生图榜第11名、成为排名最高的国产模型，说明字节在多模态上的迭代速度已进入全球第一梯队。整体看，字节正用「豆包做入口、即梦剪映做生产、火山引擎做底座」的三层结构，把AI能力往广告素材、电商内容、短剧工业化这些能直接变现的场景里压。",
+  "generated_at": "2026-11-30T19:40:51.800197+00:00",
+  "date_display": "2026年12月01日",
+  "date_short": "2026-12-01",
+  "weekday": "周二",
+  "editorial_summary": "今天字节系AI商业化最值得广告销售关注的一条主线，是Seed Audio 1.5把音频生成从「配一段背景音」升级为「可参考视频、可输出分轨、可精确打时间戳的6分钟专业音频」，并同步落到即梦、剪映，本周开放火山引擎API——这意味着广告素材的「声音层」第一次具备了工业化批量生产的条件。第二条线索是豆包与抖音的内容—交易闭环继续加固，「打开豆包就进抖音」的讨论与豆包购物灰度形成呼应，说明字节正把AI助手当作新的流量分发与成交入口。第三条是生态侧的分化信号：MAGI-2以Seedance十分之一的价格冲上竞技榜第一，对Seedance的定价与客户预期形成外部压力，火山引擎需要用「稳定性+工具链+企业交付」而非单纯低价来守住客户。此外，字节开源Laminar异步强化学习框架、火山方舟并入Seed体系，反映其在训练基础设施与组织效率上的持续投入。整体看，字节今天没有大新闻，但素材生产、入口分发、模型定价三条线都在悄悄改写外投的成本与创意结构。",
   "overview": {
     "new_products": [
-      "字节跳动发布音频创作模型Seed Audio 1.5，支持文本、音频、视频多模态输入，单次可生成最长6分钟、含对白与音效的完整音频，并能为视频做配音与翻译，面向影视、有声书、播客等专业创作场景。",
-      "TRAE宝升级至2.0，新增移动端交办、自有云端电脑执行与定时任务结果回传，任务可在本地电脑关机后继续在云端运行，定位从本地开发助理转为随身可托管的开发执行体。",
-      "豆包工作接入即梦插件，用户通过对话直连即梦Web专业画布，支持3D导演台、深度动作捕捉、智能粗剪，并可调用短剧创作插件一键跑通剧本、人物、分镜到成片的批量工作流。"
+      "字节Seed发布音频生成模型Seed Audio 1.5，新增视频模态参考与30多语种视频翻配，可独立输出人声、音效、环境声分轨，单次生成从约2分钟提升到6分钟，时间戳控制覆盖全部音频要素，已上线即梦、剪映，API本周上线火山引擎。",
+      "字节开源异步强化学习后训练框架Laminar，面向RL后训练的并行与异步调度做工程化封装，降低大模型后训练的门槛，属于训练基础设施层面的能力外溢。"
     ],
     "opinions": [
-      "Arena第48周榜单显示，字节Seedream 5.5首次入榜即拿下AI生图榜第11名、ELO 1296分，是该榜排名最高的国产模型，反映字节在多模态生图上的迭代已进入全球第一梯队。",
-      "有分析指出豆包App月活已达4.19亿，正借AI分身「小豆」做深度用户 engagement，说明字节把个人智能体当作提升超级App使用时长的抓手，而非独立产品。",
-      "行业观察认为AI微短剧仍离不开人工介入，剪映等工具方高管在Jaff Market上表态AI负责提效、人负责创意与把控，暗示短剧工业化是工具而非替代。"
+      "有分析指出「打开豆包就进抖音」，认为豆包正从对话工具变成抖音内容与交易的超级入口，AI助手承担起新的流量分发职责，这一判断与豆包购物灰度测试相互印证。",
+      "围绕MAGI-2的评测文章提出「视频赛道迎来DS时刻」，以竞技榜第一、价格仅为Seedance约1/10为论据，认为视频生成正在进入价格战阶段，头部模型的价格溢价将被压缩。"
     ],
     "ecosystem": [
-      "字节AI组织持续向「模型+平台」一体化收敛，火山方舟并入Seed体系、飞书与豆包整合，说明其正把分散的AI能力收拢成统一底座再对外商业化。",
-      "视频生成赛道价格战加剧，MAGI-2以约为Seedance十分之一的价格开源并冲击竞技榜，倒逼字节系视频模型在性价比与稳定性上同时应战。",
-      "字节系生态伙伴体系在扩张，三人行子公司时代智算成为字节相关引擎官方认证AI服务伙伴，打通算力—模型—应用链条，显示其正借外部服务商加速行业落地。"
+      "视频生成赛道出现明显的价格分层：第三方模型以Seedance十分之一的价格对标其能力，倒逼头部厂商从「卖模型能力」转向「卖稳定性、工具链与企业交付」，火山引擎的护城河正被重新定义。",
+      "字节内部AI架构持续调整，火山方舟并入Seed体系，模型研发与MaaS商业化被打通，反映大厂正把「模型—平台—应用」收敛到同一条汇报线以加速变现。"
     ]
   },
   "category_summaries": {
-    "大厂动向": "字节今天的主线是「把AI塞进生产流程」：豆包工作接连接入剪映、即梦插件，让对话直接产出可剪辑视频与专业画布内容；火山引擎补上Seed Audio 1.5音频模型，覆盖配音与视频翻译；TRAE宝2.0则把开发助理搬到云端。三条线共同指向同一件事——字节正把模型能力封装成可交付的工具，而不是停留在演示。",
-    "初创动向": "当天字节系初创相关动态较少，主要看点是生态伙伴的卡位：三人行子公司时代智算成为字节相关引擎官方认证AI服务伙伴，试图打通算力—模型—应用全链条，反映围绕字节AI生态的服务商正在形成分工。",
-    "生态动向": "生态层面呈现两个方向：一是字节内部AI架构继续收敛，火山方舟并入Seed体系、飞书与豆包整合，能力向统一底座集中；二是外部视频生成价格战升温，MAGI-2以约Seedance十分之一价格开源冲榜，给字节系视频模型的定价与稳定性带来直接压力。",
-    "观点与深度": "观点侧聚焦字节的两张牌：一张是Seedream 5.5首秀即成为生图榜最高排名国产模型，证明多模态迭代速度；另一张是豆包4.19亿月活叠加「小豆」智能体，被解读为用AI分身拉长超级App使用时长的打法。此外AI微短剧「仍需人工」的行业表态，也给工具型AI的边界划了线。"
+    "大厂动向": "字节今天的产品动作集中在音频与训练基础设施两端：Seed Audio 1.5把专业级音频生成塞进即梦和剪映，并准备通过火山引擎API对外输出；同时开源Laminar异步RL后训练框架，补强模型训练侧的工程能力。另一条暗线是组织与入口，火山方舟并入Seed体系、豆包与抖音的入口打通讨论升温，说明字节正把AI能力往「可商业化交付」的方向收拢。",
+    "初创动向": "本批字节系候选资讯中缺乏可独立成篇的初创融资或新品条目，相关动态主要体现在生态合作层面，故本分类从简。",
+    "生态动向": "生态侧最值得关注的是价格与交付的博弈：MAGI-2以远低于Seedance的价格冲榜，给视频生成市场带来定价压力；同时字节通过开源Laminar、调整火山方舟归属，强化自身在训练框架与企业交付上的位置。整体呈现「能力趋同、价格下探、交付能力成为差异化」的态势。",
+    "观点与深度": "观点层面主要围绕两条线：一是豆包作为新入口的价值被反复讨论，「打开豆包就进抖音」把AI助手与内容消费、交易闭环绑在一起；二是视频模型的价格战判断，多篇实测文章以MAGI-2对标Seedance，认为视频生成正进入性价比竞争阶段。这些观点对判断字节AI商业化的定价空间有直接参考价值。"
   },
   "local_life_insights": [
     {
-      "base": "豆包工作把即梦、剪映插件接入对话工作流，创作从「人跨工具搬运上下文」变成「AI读取文档与brief直接产出可剪辑、可生成的视频资产」。",
-      "borrow": "外投团队可把商家brief、门店资料、活动方案沉淀为统一上下文，用对话式工作流批量产出投放素材，把素材生产从按条外包改为按需批量生成，压缩制作周期与人力成本。"
+      "base": "Seed Audio 1.5把音频生成从「单段配乐」改成「可参考视频、可输出人声/音效/环境声分轨、可精确打时间戳的6分钟长音频」，并已嵌入剪映、即梦，本周开放火山引擎API。",
+      "borrow": "外投团队可把「声音层」从外包转为内部批量生产：同一条门店视频素材，用人声分轨快速替换成不同城市方言版本，用环境声分轨替换成不同门店场景音，配合时间戳控制做多版本A/B测试，把本地化素材的制作周期和外包成本压下来。"
     },
     {
-      "base": "火山引擎Seed Audio 1.5支持视频参考、单次生成6分钟带对白音频并做视频翻译，音频生产从短片段配音升级为长时长多语言整段生成。",
-      "borrow": "做区域化、多语言外投的团队可批量生成方言版、外语版广告配音，降低本地生活商家跨区域投放的音频制作门槛，把多版本素材测试的成本打下来。"
+      "base": "视频生成出现以Seedance约十分之一价格对标其能力的第三方模型，视频单秒价格被重新锚定，能力差距缩小、价格成为选型变量。",
+      "borrow": "外投团队在测算素材成本时，应把考核口径从「单秒生成价格」改为「单条可用素材成本」，并借价格下探的窗口扩大素材测试量，把省下的制作预算转移到更多门店、更多版本的投放测试上，用测试量换转化率。"
     },
     {
-      "base": "视频生成赛道价格战加剧，开源模型把价格打到Seedance约十分之一，同时稳定性与算力保障成为选型新维度。",
-      "borrow": "外投团队可按素材重要性分层：大批量测试素材用低价方案跑量，核心投放素材用稳定性更高的Seedance系模型，把生成成本结构与投放排期风险一起管起来。"
+      "base": "豆包从对话助手向抖音内容与交易入口延伸，豆包购物进入灰度，AI对话开始承接商品发现与成交跳转。",
+      "borrow": "外投团队可提前做「AI入口可见性」预研：把门店套餐、价格、评价等信息系统化整理，测试在豆包中提问本地服务品类词时自家门店是否被引用，争取在AI入口侧获得低成本曝光，作为付费投放之外的增量流量来源。"
     }
   ],
-  "insights_intro": "换个视角看，今天字节把创作工具链从「单点生成」改造成「对话即交付」的工作流，并压低音频与视频生成成本，意味着外投的素材生产会更快、更便宜、更多版本，投放团队的成本结构将从买人力转向买算力与工作流。",
-  "total_items": 12,
-  "new_vs_yesterday": 12,
-  "compare_date": "2026-11-29",
-  "high_count": 2,
+  "insights_intro": "换个视角看，今天字节把音频生成做成了可分轨、可打时间戳的工程化能力，同时视频生成被第三方价格重新锚定，这两件事直接改写外投素材的生产方式与成本结构。",
+  "total_items": 6,
+  "new_vs_yesterday": 6,
+  "compare_date": "2026-11-30",
+  "high_count": 0,
   "category_counts": {
-    "大厂动向": 4,
-    "观点与深度": 5,
-    "生态动向": 3
+    "观点与深度": 2,
+    "生态动向": 4
   },
   "items": [
     {
-      "title": "豆包工作接入即梦插件，对话直连专业画布",
-      "explanation": "豆包工作宣布接入即梦插件，用户可通过对话直接调用即梦Web专业画布，使用3D导演台、深度动作捕捉、智能粗剪等能力，还能一键跑通短剧创作工作流。这是把「对话」变成「成片」的关键一跳，对内容生产者价值直接。",
+      "title": "实测MAGI-2对标Seedance，视频价格战信号明确",
+      "explanation": "爱范儿等媒体实测计划开源的MAGI-2，称其达到Seedance 2.5级别而价格只要十分之一。这类实测报道强化了市场对视频生成降价的预期，也间接给Seedance的商务报价带来谈判压力。",
       "analysis_points": [
-        "能力变化：从在即梦里手动搭场景、调分镜，变成在豆包工作里用自然语言描述需求，由AI调用即梦画布与短剧插件批量生成多集内容。",
-        "对广告主/商家的价值：短剧、信息流视频素材可以按脚本批量产出，制作周期与人力成本下降，适合需要高频出片的本地生活与电商投放场景。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/034/451.htm",
-      "local_life_hint": "本地生活商家可用对话式工作流批量生成探店、团购短视频素材，把脚本到成片的链路压缩到一次对话内。"
-    },
-    {
-      "title": "火山引擎发布Seed Audio 1.5，单次生成6分钟音频",
-      "explanation": "字节火山引擎发布新一代音频创作模型Seed Audio 1.5，支持文本、音频、视频多种输入，一次可生成含对白与音效的6分钟音频，并能为视频做配音与翻译，面向影视、有声书、播客等专业场景。",
-      "analysis_points": [
-        "能力变化：从短片段配音升级为长时长、多角色对白加音效的整段音频生成，且能参考视频内容自动匹配配音与翻译。",
-        "对内容方的价值：短视频出海、影视译制、有声书生产的配音成本大幅下降，广告片多语言版本可快速铺开。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "手机搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWdaLV81VzVnVWFmdGdPbS1pUFdOR3h0V25TTUMzRHlFZFFZRUl3LUdSZlg1STRNVTI2Y3BKT0FJT1VkMTBuTzFDSGpEM2tkOHlJaVNlRFVsNEdpOTMtYkY0NUJjMGRzVGpFSktpVUVnRVY2TUMwWDQ2cm84Mk9YaHl0MFFzekdEbEFkMA?oc=5",
-      "local_life_hint": "本地生活广告的多语言配音、方言版素材可批量生成，降低区域化投放的音频制作门槛。"
-    },
-    {
-      "title": "TRAE宝2.0上线：手机交办、云端电脑执行",
-      "explanation": "字节TRAE宝升级至2.0，新增移动端交办、自有云端电脑执行与定时任务结果回传。任务可在本地电脑关机后继续在云端运行，多个工作项可并行推进，定位从本地开发助理变为随身可托管的执行体。",
-      "analysis_points": [
-        "能力变化：从依赖本地电脑在线执行，变成云端电脑托管执行，手机端可查看进度、续接对话、梳理剩余工作。",
-        "对开发与运营团队的价值：非工作时段也能跑批处理与自动化任务，适合需要持续产出素材或数据的投放团队做夜间自动化。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/034/569.htm",
-      "local_life_hint": "投放团队可把日报拉取、素材批处理等重复任务交给云端定时执行，减少人工值守。"
-    },
-    {
-      "title": "Seedream 5.5首秀入榜即拿生图榜第11",
-      "explanation": "Arena第48周榜单显示，字节Seedream 5.5首次入榜即拿下AI生图榜第11名、ELO 1296分，成为该榜排名最高的国产模型。这说明字节在多模态生图上的迭代速度已进入全球第一梯队。",
-      "analysis_points": [
-        "能力变化：Seedream 5.5首次参榜即进入生图榜前列，ELO分数与头部模型差距缩小，国产模型在生图维度上获得可量化认可。",
-        "对广告主的价值：生图模型排名提升意味着素材质量与稳定性更有保障，可更大胆地把主图、详情页、推广素材交给AI批量生成。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/034/506.htm",
-      "local_life_hint": "商家主图、活动海报可优先用Seedream批量出图，结合榜单表现评估替代人工设计的可行性。"
-    },
-    {
-      "title": "豆包工作×即梦：把上下文变成创作资产",
-      "explanation": "爱范儿实测豆包工作调用即梦后，可直接读取飞书文档、年度计划等上下文，理解背景资料后完成整套创意策划并生成30多页方案与配图。核心价值是把散落在文档、表格里的上下文变成可复用的创作资产。",
-      "analysis_points": [
-        "能力变化：从「人当搬运工」把资料复制到生图工具里重新描述，变成AI直接读取工作上下文并据此生成策划与画面。",
-        "对营销团队的价值：品牌brief、活动方案、商品资料可直接喂给工作流，减少跨工具反复描述导致的创意跑偏。"
+        "能力对比：实测认为MAGI-2在部分场景接近Seedance 2.5，但稳定性与一致性仍需验证，说明「便宜」与「可用」之间仍有差距。",
+        "对采购方价值：客户在续约或新采购视频生成服务时，可拿第三方价格作为议价参照，要求更灵活的计费方式。",
+        "对字节的动作提示：火山引擎需要用SLA、并发保障、合规与工具链打包来回应价格质疑，而非跟随降价。"
       ],
       "category": "观点与深度",
       "type": "opinion",
       "impact": "medium",
       "source": "爱范儿",
-      "url": "https://www.ifanr.com/1696167?utm_source=rss&utm_medium=rss&utm_campaign=rss",
-      "local_life_hint": "本地生活营销可把门店资料、活动brief沉淀为上下文，让AI直接产出投放素材，减少反复沟通成本。"
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1XYmo2RFdwbWJmemZHZUZ3UWxEaEFndUJXZ3JDQWdNTi1UMEdxUTFmeGtfNEQ3M3I0YS01V0NxZ3RnYUk?oc=5",
+      "local_life_hint": "广告主在采购视频生成能力时，可把「单条可用素材成本」而非「单秒价格」作为核心指标，避免被低价误导。"
     },
     {
-      "title": "豆包月活4.19亿，用AI分身小豆拉长时长",
-      "explanation": "报道称豆包App月活已达4.19亿，并借AI分身「小豆」做深度用户 engagement。这说明字节把个人智能体当作提升超级App使用时长的抓手，而非独立产品。",
+      "title": "30秒长镜头一次生成，视频模型黑马杀到全球第一",
+      "explanation": "36Kr报道某视频模型实现30秒长镜头一次生成并登顶全球榜单，价格打到Seedance的十分之一。长镜头一次成片是视频生成的关键能力门槛，这一进展会改变广告片与短剧的生产方式。",
       "analysis_points": [
-        "能力变化：豆包从问答工具扩展出可代用户打电话、处理事务的AI分身，用户粘性从「用完即走」转向「持续委托」。",
-        "对广告主的价值：豆包内使用时长与场景增加，意味着购物、本地服务等入口的曝光机会变多，值得提前布局豆包内的品牌触达。"
+        "能力变化：从「几秒片段拼接」到「30秒长镜头一次生成」，减少了拼接带来的角色与场景不一致问题，成片可用率提升。",
+        "对内容生产的意义：短剧、广告片的分镜制作可大幅压缩，前期拍摄需求下降，后期拼接工作量减少。",
+        "对字节的压力：Seedance需要在长镜头一致性与生成速度上持续迭代，否则在性价比叙事中处于被动。"
       ],
-      "category": "观点与深度",
-      "type": "opinion",
+      "category": "生态动向",
+      "type": "fact",
       "impact": "medium",
       "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SdVNQYlBZRHQ2OC1DTVlOWklETjdGYkVMYTY4QUg4MEhJWXNuRV9RSE0tRU5lOE5Oak92Q1dlX19qZC03ZW54WktBQy1PbnhvUjhn?oc=5",
-      "local_life_hint": "本地生活品牌可关注豆包内智能体场景的曝光位，提前测试在AI分身对话中的服务推荐。"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95UnhBcUdwcWlNOV9uWnM5YXNwTHB0Sl9lcVdBX0hGUUVyZEVGd2R5VXdlTnFSa3NEdTVORDVPekluai1FSWFNeExkeWVSdw?oc=5",
+      "local_life_hint": "本地生活品牌短剧与探店长视频的制作门槛下降，可尝试用长镜头一次生成做门店场景连贯展示，减少剪辑拼接痕迹。"
     },
     {
-      "title": "三人行子公司成字节引擎官方认证AI服务伙伴",
-      "explanation": "三人行公告称子公司时代智算成为字节跳动相关引擎官方认证AI服务伙伴，试图打通算力—模型—应用全产业链条。这反映围绕字节AI生态的服务商正在形成明确分工。",
+      "title": "神龙科技联手火山引擎，合资老将的AI突围",
+      "explanation": "汽车之家报道有34年合资背景的神龙科技与火山引擎合作推进AI应用。这是火山引擎在汽车产业链的又一落地案例，说明其企业客户正从互联网向传统制造与合资企业扩展。",
       "analysis_points": [
-        "能力变化：从普通代理服务商升级为官方认证AI服务伙伴，可更直接对接字节引擎的模型与算力资源。",
-        "对广告主的价值：选择认证伙伴做AI投放工具或素材生产，交付稳定性与官方支持更有保障。"
+        "合作形态：传统合资车企借火山引擎的模型与平台能力做智能化改造，火山引擎提供底层模型与工程支持。",
+        "对火山引擎的意义：汽车行业客单价高、粘性强，是MaaS商业化的重要行业，案例积累有助于复制到其他车企。",
+        "对广告主的启示：车企智能化叙事本身成为营销素材，火山引擎可借客户案例做行业背书。"
       ],
       "category": "生态动向",
       "type": "fact",
-      "impact": "medium",
-      "source": "东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40U0ttN0hrRDBKMGRBZWtsVjM1NnVaM09SX0tndkp1X1lZTmdBY1FCZTJqeGxnY2ZyWmZtMjRlZm5UTnFhbS1uSmRaSW9uNVR6UkNQcV9iOWxmcWN1VWdMXw?oc=5",
-      "local_life_hint": "本地生活广告主在选择AI素材或投放服务商时，可优先看是否具备字节官方认证资质。"
+      "impact": "low",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WN2hfN2hFOWRrQUc3MkdSX3FlUGw0dmhOZzRGX2hlWGlYbVNuZEVGWUR5ci1WOVIzU1NLWjJza2hLTGtENXlyV0JWSDZpNXRuVGJqRjByZllXSTFxSEE?oc=5",
+      "local_life_hint": ""
     },
     {
-      "title": "AI微短剧仍需人工，剪映高管谈工具边界",
-      "explanation": "在Jaff Market上，剪映等工具方高管表示AI微短剧仍需要人工介入，AI负责提效、人负责创意与把控。这为工具型AI在内容生产中的角色划出了现实边界。",
+      "title": "即梦AI电商设计工具对比中入选推荐",
+      "explanation": "有媒体在2026年AI电商设计工具推荐中把即梦列入对比，与美图设计室、稿定等并列。这说明即梦正从「视频生成工具」向「电商素材生产工具」延伸，进入商家日常设计工作流。",
       "analysis_points": [
-        "能力变化：AI可承担剧本初稿、分镜、粗剪等环节，但成片质量仍依赖人工审美与节奏把控。",
-        "对内容团队的价值：应把AI定位为提效工具而非全自动产线，保留人工审核环节以控制品牌调性风险。"
+        "定位变化：即梦从创作者视频工具扩展到电商主图、详情页等设计场景，用户群体从创作者向商家运营扩展。",
+        "对商家的价值：商品图与短视频素材可在同一工具内完成，减少多工具切换与外包沟通成本。",
+        "可做的动作：把即梦纳入素材生产工具清单，测试其在商品场景图与短视频封面上的出图效率。"
+      ],
+      "category": "生态动向",
+      "type": "opinion",
+      "impact": "low",
+      "source": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41dHNXdHhfU1c5U1VpMFE0N2lObjJfVE52Vkh4aTM0OHh1QS11ZlhwVEh1bDhEbVUtZGZvaDQ5ZkdQVDRUNXdJNlZQMnlwdmJRZnNXcDFCanY?oc=5",
+      "local_life_hint": "本地生活商家的门店主图、团购封面可尝试用即梦批量生成多版本，配合投放做素材A/B测试。"
+    },
+    {
+      "title": "全片由即梦AI制作的短片出现，创作流程被验证",
+      "explanation": "有创作者发布全片由即梦AI制作的短片《霍去病》，属于即梦创作者计划下的完整成片案例。这类案例的价值在于验证「从分镜到成片」的全流程可行性，为商业化交付提供参考。",
+      "analysis_points": [
+        "流程验证：短片覆盖角色、场景、镜头与成片，说明即梦已能支撑较长内容的完整生产，而非只做单镜头素材。",
+        "对广告主的意义：品牌短片、门店故事片可尝试用AI完成初版，再人工精修，压缩前期拍摄成本。",
+        "局限提示：全AI成片在一致性与细节上仍需人工介入，适合做概念片与测试片，而非直接交付的正式广告。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUk4Z1JYVF9pTkNSLUJPZ29kMUZWY2RON0FhbVh4MkttNFZYaTROVFRoQXdDLUhDRU1sTmhjNHlrV25feXJfV1Bsa3pWVy1nNF9lbkJHNF9XWmU4ZmRSR2o4SktUbDFtRGdKX3dqTm0xYy0xNEdFczVLYzloalZSbnpzZUFzNy1aZElMQQ?oc=5",
+      "local_life_hint": "本地生活品牌可先用即梦做门店故事片的概念版，用于内部提案与投放前测试，降低正式拍摄的试错成本。"
+    },
+    {
+      "title": "2026代码模型选型指南：火山引擎企业级交付实践",
+      "explanation": "CSDN发布2026代码模型选型指南，把火山引擎的企业级交付实践作为案例。这说明在代码模型赛道，火山引擎的竞争力叙事已从「模型分数」转向「企业交付与工程实践」。",
+      "analysis_points": [
+        "叙事变化：从比拼榜单分数转向强调企业级交付、私有化与工程支持，契合企业客户的真实采购关注点。",
+        "对火山引擎的意义：代码模型是企业付费意愿最强的场景之一，交付能力成为差异化关键。",
+        "对广告主的启示：B端客户更看重落地案例，火山引擎可把客户实践做成可复用的行业内容。"
       ],
       "category": "观点与深度",
       "type": "opinion",
-      "impact": "low",
-      "source": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XM1BIRlBxaV85c0dQcmRWUEpJMmt2QU1iRElOaC1nbVBwMTkzSVQ5NHdhLVZZQmw1eTczMUJ5eXItUlFZVUJpLUk3Z2tSYTdBSzRoam5vdjd0emZINnh2RTNBdHhJQQ?oc=5",
-      "local_life_hint": "本地生活短剧式广告应保留人工审核，避免AI生成内容出现品牌调性偏差。"
-    },
-    {
-      "title": "奇想无限携手火山引擎，探AIGC影视工业化",
-      "explanation": "奇想无限与火山引擎合作，共同探索AIGC影视精品的工业化之路。这延续了火山引擎在影视内容生产链上的布局，把模型能力嵌入剧本、生成、后期等环节。",
-      "analysis_points": [
-        "能力变化：从单点生成工具，走向覆盖影视制作流程的工业化方案，强调精品化与可控性。",
-        "对内容方的价值：影视级内容生产可借助火山引擎的模型与算力做流程化改造，降低试错成本。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aTkRNZ05oSWJ0SW5sWDBBRlJIUWZRSHVNek16dWdoaGRtb2RBbjJGUXRfS2labzFac0V5UnppbEdGaTN6YTFxMVdhVHhWWVFXemREOVlXbElIYXVRSTZxa1RR?oc=5",
-      "local_life_hint": "影视工业化方案成熟后，本地生活品牌短剧式广告的制作成本与周期有望进一步下降。"
-    },
-    {
-      "title": "OpenCode接入火山方舟DeepSeek V4 Pro实践指南",
-      "explanation": "有技术文章介绍OpenCode接入火山方舟DeepSeek V4 Pro的配置、排错与成本优化。这说明火山方舟作为MaaS平台，正被开发者用于多模型接入与成本调优。",
-      "analysis_points": [
-        "能力变化：火山方舟支持第三方模型接入并提供成本优化路径，平台从「只卖自家模型」转向「多模型托管」。",
-        "对开发团队的价值：可在方舟上统一管理多模型调用，按任务类型选择性价比更高的模型。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
       "impact": "low",
       "source": "CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84VjI4el9LVEFRVmx0T3JDUk9GZk91cVB1Slk0RTBnTE54WjR5OTZNQ3pPb0FuWElFR0VCMF9pQ2hoWWoxZW14YS1mak9GS3pLQVNqQkJmVDVCTTVscHUw?oc=5",
-      "local_life_hint": "投放工具开发团队可在方舟上做多模型路由，按素材生成任务类型控制调用成本。"
-    },
-    {
-      "title": "火山引擎筑牢算力底座，视频生成稳定性受关注",
-      "explanation": "有内容讨论稳定性好的视频生成模型推荐，并提到火山引擎筑牢算力底座。这反映在视频生成价格战之外，稳定性与算力保障正成为客户选型的重要维度。",
-      "analysis_points": [
-        "能力变化：竞争焦点从单纯比价格，转向比生成稳定性与算力供给保障。",
-        "对广告主的价值：批量出片场景下，稳定性直接决定投放排期能否按时交付，选型时应把SLA纳入评估。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "low",
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95dll0WWNieDNPSDM3c3hvMTUtd19uSzBEWDJVMG9UbEpSS0xNelNRLXVUeFpyZXpwVFFPOTJEU3JURmx1ODdRc1VtRlEyUWY3X2Y1dnBVMldnLWZkenMwS0c4dWczVndCeXdzQjNsV2s0ZThyQWZZQlFsS0k?oc=5",
-      "local_life_hint": "大促期间批量出片需求集中，选型时应优先评估视频模型的稳定性与算力保障。"
-    },
-    {
-      "title": "豆包小豆全网求码，个人智能体热度升温",
-      "explanation": "报道称豆包「亲妹妹」小豆被全网求码，个人智能体热度持续升温。这说明字节首款个人智能体在C端引发关注，智能体入口的争夺正在从功能比拼转向用户心智。",
-      "analysis_points": [
-        "能力变化：从豆包单一助手，扩展出可代用户打电话、处理事务的独立智能体形态。",
-        "对品牌的价值：智能体若成为高频入口，品牌需考虑如何在智能体对话中被推荐与调用。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "投资界",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pbzcxMGJEcFhUQTd4RWw0OG9tcHRPYUpLX05MQlA5aHJtMFRwczBCVnZINUZNUVMwTm5KT1FlV25VZ01WeEs4UHB2dEhlc2pHa3FqdElB?oc=5",
-      "local_life_hint": "本地生活服务可关注智能体代订、代打电话场景，提前布局可被智能体调用的服务接口。"
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LZzNpT21oQ3BGdzJNemNIQ180aGFUUHI3YWZIbzYyZTMwN1g3VmJSazBqOW5XN3o3M1ByWE9ORUNuYlktQWhZdFY1TkktMkRnRlRIb1ZwOEhEZ0VKU3lV?oc=5",
+      "local_life_hint": ""
     }
   ],
   "mode": "ai"
