@@ -1,25 +1,27 @@
 {
-  "generated_at": "2026-12-02T03:24:13.921613+00:00",
-  "week_range": "11.30-12.02",
-  "date_display": "11.30 - 12.02",
-  "editorial_summary": "本周共汇总 30 条 AI 商业要闻，其中高影响 3 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-02T23:22:39.048755+00:00",
+  "week_range": "11.30-12.03",
+  "date_display": "11.30 - 12.03",
+  "editorial_summary": "本周共汇总 44 条 AI 商业要闻，其中高影响 6 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；火山AI版权平台推安全沙箱，近百IP上架；即梦Seed3D 3.0首发，6张图直出带纹理3D。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "火山引擎发布Seed Audio 1.5，单次生成6分钟音频",
       "Seedance 3.0 或年底亮相，距上一代仅四个月",
-      "TRAE宝2.0上线：手机交办、云端电脑执行"
+      "火山AI版权平台推安全沙箱，近百IP上架"
     ],
     "opinions": [
-      "实测「小豆」：字节用 Personal Agent 重构注意力入口"
+      "实测「小豆」：字节用 Personal Agent 重构注意力入口",
+      "实测音频版Seedance：6分钟声景直出已上即梦",
+      "明星扎堆TikTok Shop带货，钱在哪人去哪"
     ],
     "ecosystem": [
+      "字节等三巨头2027英伟达预算转向国产芯片",
       "三人行子公司成字节引擎官方认证AI服务伙伴",
-      "奇想无限携手火山引擎，探AIGC影视工业化",
-      "实测MAGI-2对标Seedance，视频价格战信号明确"
+      "奇想无限携手火山引擎，探AIGC影视工业化"
     ]
   },
   "commonality": [
-    "本周内容重心在「观点与深度」（12 条），高影响条目占比约 10%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「生态动向」（17 条），高影响条目占比约 14%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -44,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把创作工具链从「单点生成」改造成「对话即交付」的工作流，并压低音频与视频生成成本，意味着外投的素材生产会更快、更便宜、更多版本，投放团队的成本结构将从买人力转向买算力与工作流。",
-  "total_items": 30,
-  "high_count": 3,
+  "total_items": 44,
+  "high_count": 6,
   "items": [
     {
       "title": "豆包工作接入即梦插件，对话直连专业画布",
@@ -88,6 +90,51 @@
       "source": "CNMO",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfQ1BiOGpkVHJRZ2tVM0c3U0dJZ0tHeC1nWTVhcXlObExaTmRRWkVZVzRsb3hzYV9ITm16a28zN3VlaFRNOGtYNzU2WQ?oc=5",
       "local_life_hint": "新视频模型上线后，本地生活商家可优先测试菜品、门店场景的生成效果。"
+    },
+    {
+      "title": "火山AI版权平台推安全沙箱，近百IP上架",
+      "explanation": "火山引擎为火山AI版权商业化平台推出「版权安全沙箱」，企业可基于Seedance、Seedream制作经授权的商业化IP内容，一站式完成IP遴选、授权、制作、审核与履约。近期将上架李连杰经典动作电影、英皇金曲MV、TVB剧集、航海王等近百个IP，平台自6月上线以来已签约超头部IP合作100余个。",
+      "analysis_points": [
+        "能力变化：IP商业化从「逐个谈授权+人工制作」变成「平台内标准化遴选—授权—生成—审核—履约」的闭环，模型能力被封装进合规流程。",
+        "对广告主价值：品牌可合法调用李连杰、英皇金曲、TVB、航海王等IP做短视频与广告素材，降低侵权风险与授权沟通成本，适合节点营销批量出片。",
+        "可做动作：本地生活品牌可提前锁定区域或品类相关IP，在平台内做小批量测试素材，再按投放效果放大。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/036/003.htm",
+      "local_life_hint": "本地生活商家做联名营销时，可在合规沙箱内用经典影视/动漫IP生成短视频素材，规避版权风险并压缩授权周期。"
+    },
+    {
+      "title": "即梦Seed3D 3.0首发，6张图直出带纹理3D",
+      "explanation": "即梦Seed3D 3.0全球首发，支持最多6张图片直接生成带纹理的3D模型。这把3D资产生产从专业建模软件与人工贴图，压缩到多图输入即可出模，面向电商商品展示、空间场景、游戏与广告素材等场景。",
+      "analysis_points": [
+        "能力变化：3D建模从「专业软件+人工UV贴图」变成「多图输入直出带纹理模型」，生产门槛与周期大幅下降。",
+        "对商家价值：本地生活门店、餐饮、家居等可用手机拍几张图生成3D展示资产，用于线上店铺、短视频与AR试摆。",
+        "可做动作：先对高客单或强展示品类（家居、珠宝、菜品）做3D素材试点，接入商品详情与短视频投放。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEczRXMEExN1Niak5iTzU1SzA1S3pzNktHUGN2Sl9BREJ3amwzbXc1dWVESW1KUWhPVnpCc1FpYmtiM2NoaTRRUGdtV1JsTWVueVRsVWR3?oc=5",
+      "local_life_hint": "门店可用多图生成3D菜品/空间模型，用于线上店铺展示与短视频素材，降低实拍与建模成本。"
+    },
+    {
+      "title": "字节等三巨头2027英伟达预算转向国产芯片",
+      "explanation": "路透等报道，在美国新一轮限制威胁关键算力来源后，字节跳动与腾讯、阿里正把2027年用于英伟达芯片及计算服务的部分预算转向国产替代方案，三家均在修订支出计划。这直接影响模型训练与推理的底层成本结构。",
+      "analysis_points": [
+        "能力变化：算力采购从「以英伟达为主」转向「国产替代+多元供应」，模型训练与推理的成本曲线和供给稳定性随之变化。",
+        "对商业化影响：推理成本若下降，视频/语音等重算力模型的调用价格有下探空间，广告素材批量生成的单位成本可能降低。",
+        "可做动作：关注火山引擎后续模型调用定价调整，提前测算大批量素材生成的预算弹性。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+      "local_life_hint": "若推理成本下行，外投素材的批量生成与A/B测试成本将下降，可提高素材迭代频次。"
     },
     {
       "title": "TRAE宝2.0上线：手机交办、云端电脑执行",
@@ -472,6 +519,171 @@
       "source": "Music Business Worldwide",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaG5Sb2lxNnJVelJYdVE1cWNHZWVVLW5XZUlUY3JGeHpNR3JkcXRwMmMxUGk5aFpvY01ETTI5YU1aeHFnMFB3OFdibHA1QmhQTG50QVdGWDc3LXFGcmFna09acGplTXVET0VTZ0tieFVOQUZRWnNpTngtLXNHQ3hrd1BWM3BucWtvelBRTk1Lck1fbFJkbkdpN05Bc0Q5TkhSZGpaVWhFOVFLNW1oVVhXWWNFZEMyajEwVTM3UHRoS1hEUi1ZM1Z3c3JCYlBYcWNjTHdyVEc4d0toSmFULW15YWpSUURKZ0F0bFFWN0d0cFdSdw?oc=5",
       "local_life_hint": "正版音乐库扩大后，本地商家短视频配乐可减少侵权风险。"
+    },
+    {
+      "title": "Seed Audio 1.5发布，支持视频参考与独立音轨",
+      "explanation": "字节发布Seed Audio 1.5，支持视频参考与独立音轨生成。相比此前版本，音频生成开始能「看着视频配声音」并输出可单独编辑的音轨，对影视、广告与短视频后期流程意义明显。",
+      "analysis_points": [
+        "能力变化：音频生成从「纯文本/音频输入」扩展到「视频参考+独立音轨输出」，更贴近后期制作流程。",
+        "对广告主价值：短视频与广告片可先出画面再自动配音效与配乐，减少外包配音与音效采购环节。",
+        "可做动作：在素材后期环节试点视频参考配音，评估替代外包音效的成本节省。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "TechNode",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0xqd1l3N0dvaGFRMDlrMjczV3FVRHVDOFV5LVdFTHMtLVZ2T2xxeG5rT0ZDRVl2VlpFRExVLWphaUF4RlpWLXJUT0VOZTYwMHhPT0hsMjdNdmU5ZjBUWi1FVHpmWWRMVEV3N0V1LTAydTFLazBhbWpuVm5tYnI5TUtCZWlKc2s0OElkaTNMcU82dDFyQjU4UzE1LXh3SFRJR1hrTVpiYmNBdzFSdzdnVmIxUjQ?oc=5",
+      "local_life_hint": "门店短视频可先拍画面再自动生成配音与音效，压缩后期外包成本。"
+    },
+    {
+      "title": "实测音频版Seedance：6分钟声景直出已上即梦",
+      "explanation": "智东西实测音频版Seedance，6分钟影视级声景可直出，并已上线即梦。报道将其类比为「AI音频的Seedance时刻」，认为视频行业的声音短板被补上，音频与视频生成开始同步成熟。",
+      "analysis_points": [
+        "能力变化：长时段（6分钟）影视级声景可一次生成，音频生成从短片段走向可用级长内容。",
+        "对广告主价值：品牌短片、门店宣传片可同步生成画面与声景，减少音效与配乐采购。",
+        "可做动作：在即梦内测试长声景生成，用于门店宣传片与品牌短片的配乐环节。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "智东西",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HTlhFMGdmWHNxV0c1TThNdzYycjBFZlBial9HbWxZWlZBdnllUFJ2dUljWkRUVXBJcElsQ1Q1UTFZR2ZFWG1xWQ?oc=5",
+      "local_life_hint": "门店宣传片可尝试画面+声景一体化生成，降低配乐与音效外包依赖。"
+    },
+    {
+      "title": "火山方舟上线GLM-5.4 API",
+      "explanation": "火山方舟正式上线GLM-5.4 API，第三方模型继续接入字节的模型服务平台。对使用火山方舟的企业客户而言，可在同一平台内调用更多模型，降低多平台切换与集成成本。",
+      "analysis_points": [
+        "能力变化：火山方舟的模型货架进一步扩充，企业可在同一平台按任务选择不同模型。",
+        "对广告主价值：素材生成、文案、数据分析等不同任务可在同一平台内组合调用，简化技术栈。",
+        "可做动作：评估现有调用任务是否可迁移至火山方舟统一管理，降低多平台运维成本。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JRlhzYlZ3YjdLYU1QU1VfZkU1ODM1TDRnRHNTQ1ZxZ2dOWmEtNlhMX1E3ei1hV0drb0YwNUJiVHJGMVdZMDNlZ18tR3h0a1FhYm9tdjV5WEx0eGJHUTRlZg?oc=5",
+      "local_life_hint": "外投团队可在火山方舟内统一管理多模型调用，降低素材生成的技术集成成本。"
+    },
+    {
+      "title": "芯辉词元成为火山引擎国内海外AI合作伙伴",
+      "explanation": "能辉科技旗下芯辉词元正式成为火山引擎国内、海外AI合作伙伴。这反映火山引擎正通过认证伙伴体系扩大企业侧交付与海外服务能力，生态伙伴成为模型能力落地的重要渠道。",
+      "analysis_points": [
+        "能力变化：火山引擎的交付从「厂商直销」扩展到「认证伙伴+海外服务」，覆盖更多企业客户。",
+        "对广告主价值：可通过认证伙伴获得本地化实施与集成服务，降低接入门槛。",
+        "可做动作：关注火山引擎认证伙伴名单，评估通过伙伴做定制化素材生产流程的可行性。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zek1xd2xWTmhsU2kteDM0RVUweGdzX3AtdmMxMDZWaFhBYXpVMEJIak13QW5rSTRBNFV3cjlYSjFfcFhWLUJOMXptdUZ2Z2hvay15emJzbGV1VGRhZVdWTQ?oc=5",
+      "local_life_hint": "可通过火山引擎认证伙伴获取本地化AI素材生产与投放集成服务。"
+    },
+    {
+      "title": "TikTok Shop黑五表现亮眼，内容电商加速",
+      "explanation": "TikTok Shop在黑色星期五周末表现亮眼，品牌愈发依赖种子达人与直播带货。内容电商的转化路径持续被验证，达人内容与直播成为品牌大促的核心投放形式。",
+      "analysis_points": [
+        "能力变化：大促转化从「货架+广告」向「达人内容+直播」倾斜，内容成为交易入口。",
+        "对广告主价值：种子达人与直播组合可提升大促转化，素材生产需匹配达人内容节奏。",
+        "可做动作：在大促前储备达人内容素材与直播脚本，用AI批量生成变体做测试。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Modern Retail",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemVwaEV4TFZ2dGhyUnlBcDEydHdVcDJCWHlTeEJfY2gtM1dSTFB1YTZ5SUNHMzlqZElEUXVpdEljWVJmb1pFbG9hZFNfRmZ1TzdmMklQdUxqMTJNemphWW81Vng0YTJOSkdYN2Q1NzB5OTBZa1dMTXlNaGdaR002NW03OGJXcF9hQlVwMzlDcUpyY2c?oc=5",
+      "local_life_hint": "本地生活品牌可借鉴达人内容+直播组合，用AI批量生成达人脚本变体。"
+    },
+    {
+      "title": "TikTok Shop登陆澳洲，45%用户愿尝鲜",
+      "explanation": "TikTok Shop即将登陆澳大利亚，调查显示45%的用户愿意探索该购物功能。新市场上线意味着内容电商的增量空间，品牌可提前布局澳洲市场的达人与内容供给。",
+      "analysis_points": [
+        "能力变化：TikTok Shop从成熟市场扩展到澳洲，内容电商的覆盖半径扩大。",
+        "对广告主价值：新市场早期流量成本相对低，适合品牌做达人内容与直播的冷启动。",
+        "可做动作：评估澳洲市场品类机会，提前接洽本地达人与内容团队。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjNxaU9BdEg0ZVczTXdCUkRaWWU5eFdXOFJxNnB0dzNGN3hHWlBRR19YaUROYk5obVpGa25YSlhaQ1pLUWdnUXphU2ktOVNiYS1DdmtLU1hqM3pXdkc0djJ3VXpTUU1JYk80SVN5b2hGTHA4cVBoX2RTZzk5VjM2YVpxeUpSZklYWXhQdUJXMHREXzhkVVBfZ1RFN2kwVjJVa3JqREJIeVU?oc=5",
+      "local_life_hint": "新市场早期流量成本较低，可作为内容电商冷启动的试验田。"
+    },
+    {
+      "title": "TikTok Shop美妆生意爆发，品类机会显现",
+      "explanation": "WWD报道TikTok Shop上美妆生意持续爆发，内容电商在美妆品类形成规模化交易。美妆的高展示性与达人种草属性，使其成为内容电商最适配的品类之一。",
+      "analysis_points": [
+        "能力变化：美妆从「货架搜索购买」转向「内容种草+直播转化」，决策链路前置到内容。",
+        "对广告主价值：美妆品牌可把预算向达人内容与直播倾斜，用短视频做种草、直播做收割。",
+        "可做动作：梳理美妆品类的达人内容矩阵，用AI生成多版本种草脚本做测试。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "WWD",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
+      "local_life_hint": "美妆品类的内容种草+直播收割路径，可复用到本地生活的高展示品类。"
+    },
+    {
+      "title": "TikTok品牌靠种子达人与直播卖货",
+      "explanation": "报道指出TikTok Shop品牌愈发依赖种子达人与直播卖货，达人内容成为品牌冷启动与放量的核心手段。相比纯广告投放，种子达人能带来更自然的内容分发与信任背书。",
+      "analysis_points": [
+        "能力变化：品牌冷启动从「买量投放」转向「种子达人铺量+直播承接」，内容供给成为关键。",
+        "对广告主价值：种子达人可低成本测试内容方向，再用直播放大转化。",
+        "可做动作：建立种子达人池，用AI批量生成达人脚本变体做内容测试。"
+      ],
+      "category": "生态动向",
+      "type": "opinion",
+      "impact": "low",
+      "source": "Hello Partner",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFFkcXFUUXV3SWhoMGwyQmRYeC1SbVMwekxUZ1JUZEVRaHU5X2NXWDlwdk4yZ0pWdjF6UkN0c3JMbXNodk5JMlo3bkpUbFU5SW5UWi1wTkgxbjh1elJBOFlnNUFYZHhHdHBQUnNGcEZKbDVCbE90RDh0XzJzRTBHdVNIRTRoZ1dhc3JCQmZn?oc=5",
+      "local_life_hint": "种子达人铺量+直播承接的组合，可用于本地生活门店的冷启动。"
+    },
+    {
+      "title": "TikTok AI配音教程走热，文本转语音普及",
+      "explanation": "Shopify发布TikTok AI Voice使用教程，介绍如何用文本转语音制作TikTok内容。这说明AI配音已成为内容电商的常规生产工具，商家对低成本配音的需求持续上升。",
+      "analysis_points": [
+        "能力变化：配音从「真人录制」变成「文本转语音一键生成」，内容生产门槛下降。",
+        "对商家价值：商家可批量生成多语言、多音色的配音素材，适配不同市场与达人风格。",
+        "可做动作：用文本转语音批量生成素材配音，测试不同音色对完播率的影响。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6cWlRNW9JaE5rSHRDLUhudGVoUUVnc1pBWFIzT3JtdEp5Ym45bzlKd3Vqbm14Y1VXampyeEExdlJZNHBOaVEwdUJQZDI5bncxS3NUajhmYw?oc=5",
+      "local_life_hint": "门店短视频可用文本转语音批量配音，降低真人录制成本。"
+    },
+    {
+      "title": "Moras设200万美元达人基金冲节日销售",
+      "explanation": "Moras推出200万美元创作者基金，用于推动节日期间TikTok Shop销售。品牌用创作者基金绑定达人内容供给，反映内容电商大促期间对达人资源的争夺加剧。",
+      "analysis_points": [
+        "能力变化：大促达人合作从「单次投放」转向「基金化绑定」，内容供给更稳定。",
+        "对广告主价值：创作者基金可锁定达人档期与内容产出，提升大促期间的素材供给确定性。",
+        "可做动作：评估在大促前设立小额创作者基金，锁定本地达人内容产出。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSC1QRTZneDNBVWVrNDlFQlZ3cW1TU2VGS0Z0dTBmcHQ2QUdmelJBcjJCRGpZWUVsei1jcXVaZ29Sc3gtS0lkRkhZbm83bFg3VE5CUS0wclA4X2NZRURkcWxMQVhibFpzcm9zSTRtc3ZudnY1Mk53V3VvWFpsQ19BZl84WndsWGtpcl9CMi00czd6aGNTY3o3UU5NOVZ3QQ?oc=5",
+      "local_life_hint": "大促前可用小额创作者基金锁定本地达人内容产出。"
+    },
+    {
+      "title": "明星扎堆TikTok Shop带货，钱在哪人去哪",
+      "explanation": "评论文章认为明星在TikTok Shop带货并非衰退信号，而是「跟着钱走」。这反映内容电商的变现能力已足以吸引明星级供给，达人生态向上扩容。",
+      "analysis_points": [
+        "能力变化：内容电商的供给从「中腰部达人」扩展到「明星级创作者」，内容质量与信任度提升。",
+        "对广告主价值：明星达人可提升品牌背书，但成本更高，需与中腰部达人组合使用。",
+        "可做动作：按品类与预算搭配明星达人与中腰部达人，做分层内容矩阵。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "Essence",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JYl9LLW94enkzNERIQW9GM2NpcFF1NXlDRk1DclFsYXVEOFExcDBUVzBFNXhMOE1IdDJyWjFpMG9FLTJpS3hMUG95RjREa3NxZDJ0clQxeWZNbVF3ZF82N3ZIelhocWlKeU1qSkZsZGVMdExoZGpJ?oc=5",
+      "local_life_hint": "本地生活品牌可按预算分层搭配明星与中腰部达人，做内容矩阵。"
     }
   ],
   "mode": "ai"
