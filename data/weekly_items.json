@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T08:06:19.141843+00:00",
-  "week_range": "11.30-12.03",
-  "date_display": "11.30 - 12.03",
-  "editorial_summary": "本周共汇总 44 条 AI 商业要闻，其中高影响 6 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；剪映系换帅整合：支颖统管剪映CapCut即梦；豆包工作AI同事全量开放，企业可建团队智能体。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-04T02:32:24.631977+00:00",
+  "week_range": "11.30-12.04",
+  "date_display": "11.30 - 12.04",
+  "editorial_summary": "本周共汇总 52 条 AI 商业要闻，其中高影响 8 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；剪映系换帅整合：支颖统管剪映CapCut即梦；豆包工作AI同事全量开放，企业可建团队智能体。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "火山引擎发布Seed Audio 1.5，单次生成6分钟音频",
@@ -11,7 +11,8 @@
     ],
     "opinions": [
       "实测「小豆」：字节用 Personal Agent 重构注意力入口",
-      "野村流量追踪：字节系份额升至42.8%，小红书DAU转跌"
+      "野村流量追踪：字节系份额升至42.8%，小红书DAU转跌",
+      "剪映系换帅后，字节AI视频从开疆转向兑现"
     ],
     "ecosystem": [
       "字节据报将2027年英伟达预算转向国产芯片",
@@ -20,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（17 条），高影响条目占比约 14%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（24 条），高影响条目占比约 15%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
@@ -45,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把创作工具链从「单点生成」改造成「对话即交付」的工作流，并压低音频与视频生成成本，意味着外投的素材生产会更快、更便宜、更多版本，投放团队的成本结构将从买人力转向买算力与工作流。",
-  "total_items": 44,
-  "high_count": 6,
+  "total_items": 52,
+  "high_count": 8,
   "items": [
     {
       "title": "豆包工作接入即梦插件，对话直连专业画布",
@@ -131,6 +132,34 @@
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
       "local_life_hint": "外投团队应关注视频生成类素材工具的价格与产能波动，提前准备多档素材方案以对冲算力成本变化。"
+    },
+    {
+      "title": "特斯拉中国接入豆包大模型，车企阵营持续扩容",
+      "explanation": "特斯拉中国宣布接入豆包大模型，此前上汽大众ID. ERA 5X首发豆包大模型2.0、深蓝S07/L07首批开放端到端豆包大模型。多家车企密集接入，表明豆包在智能座舱场景已形成规模化落地。",
+      "analysis_points": [
+        "能力变化：豆包从云端对话模型延伸为车载座舱的端到端交互底座，支持语音控车、场景服务等车内高频交互。",
+        "商业价值：车企座舱是高频出行场景，接入后豆包可获得车内服务分发入口，为后续车载服务与本地生活场景联动埋下伏笔。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NFc3dFRnNWFaTzZjMl9yZFBVTUVMZHBBaE5QR3lVRWtUNUJPcjR2bzV5N0dEZmdnOGNONWxNMWhHX005WmJINkprLXVtQU1jb01sRUxyQ3NsREhJbGc?oc=5",
+      "local_life_hint": "车载座舱是本地生活到店场景的天然入口，商家可关注车内语音推荐与导航目的地联动的广告形态。"
+    },
+    {
+      "title": "火山引擎以45.1%份额领跑中国大模型收入榜",
+      "explanation": "中国大模型收入突破百亿，火山引擎以45.1%的份额位居第一。这一数据表明字节系在模型API与云服务市场的商业化领先地位，也意味着火山引擎已成为字节AI变现的核心载体。",
+      "analysis_points": [
+        "能力变化：火山引擎从算力与云基础设施供应商，升级为模型调用与行业解决方案的主要分发平台，份额领先验证其模型货架策略。",
+        "商业价值：对广告主与商家而言，火山引擎份额领先意味着其AI工具链与行业方案更成熟，可优先评估其营销与内容生成类API的接入成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "维科号",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42TXk1eDhBWGdLekFVV2ZPcjhoTUxzQnp3SjZ3eXlKZDVGei1lMk56V3AwUVdYS3Y2T203WXdOZEFZQWlabjBZR3plM1Q?oc=5",
+      "local_life_hint": "火山引擎份额领先意味着其AI营销工具生态更完整，本地生活团队可评估其内容生成与投放优化API的接入可行性。"
     },
     {
       "title": "TRAE宝2.0上线：手机交办、云端电脑执行",
@@ -669,6 +698,90 @@
       "source": "潮起网",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CemoxUWw2QXVwUUNYYmtHQmxNaHlCWlJNemFmazhVRkZaQUwtdV9kLVZnQ2lOaVNFS1E5WVJjNmNhRG5JMjBWb0o3d09DYWJBcThlbXYwN2pEeDlCZy01Tnhhbw?oc=5",
       "local_life_hint": "本地生活商家应关注抖音流量分配规则变化，平衡付费投放与自然内容运营的预算比例。"
+    },
+    {
+      "title": "火山引擎一口气上10档AI综艺，内容侧拉动算力需求",
+      "explanation": "火山引擎一口气推出10档AI综艺，被解读为谭待「千亿算盘」的一部分。这显示火山引擎正从卖算力转向参与内容生产，通过内容侧规模化应用拉动模型调用与算力消耗。",
+      "analysis_points": [
+        "能力变化：火山引擎从基础设施供应商延伸为内容生产参与者，用AI综艺验证视频生成、语音合成等内容能力的规模化应用。",
+        "商业价值：对品牌广告主而言，AI综艺提供了新的内容营销载体，可探索冠名、植入与AI生成内容结合的投放形式。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1STEVBV044SnVwVjQtZEItR2xZLXRfUVlURXB3dmJZXzhYMEp5MW1pUVZ2VXRWOVIwSzlBRk1zMFU3Z0NhQWQzbzBzdE1JV1VaMy1EMDQ2Ym1tOHdOUUxBNHNBQzZuRmxOS3dKZnJ3?oc=5",
+      "local_life_hint": "AI综艺的内容形态可为本地生活品牌提供新的内容营销灵感，商家可关注AI生成内容与门店场景结合的短视频玩法。"
+    },
+    {
+      "title": "豆包手机后豆包汽车迅速亮相，终端矩阵成形",
+      "explanation": "继豆包AI手机之后，豆包汽车迅速亮相，显示字节正以豆包为统一品牌构建「手机+汽车」的终端矩阵。终端矩阵的成形意味着豆包从App走向多设备入口。",
+      "analysis_points": [
+        "能力变化：豆包从单一App形态扩展为跨手机、汽车、电视的多终端AI入口，用户触达场景显著增加。",
+        "商业价值：多终端入口意味着广告主可在不同设备场景触达同一用户，跨屏投放与频次控制的策略价值提升。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZzMzRTFWSkZ0WE5iVHhYZFNfLXYzTmpJV3hrX09lQVpEM1Z0aFJabTJiWS1uZ1RjMnRPOTB0V1JmTkkzcDFUdWdsaHZWWDhLZ1l0WTZiMGhyUjg?oc=5",
+      "local_life_hint": "跨终端豆包入口为本地生活品牌提供跨屏触达机会，可探索手机与车机联动的到店引流玩法。"
+    },
+    {
+      "title": "火山引擎发布Seed TTS 3.0，千种音色百种语言",
+      "explanation": "火山引擎发布豆包语音合成模型Seed TTS 3.0，原生支持80+情感标签、1000+官方音色与百种语言。语音合成能力的升级，为广告配音与内容本地化提供更强工具。",
+      "analysis_points": [
+        "能力变化：语音合成从基础朗读升级为带情感标签的多音色多语言生成，适配广告配音与多语种内容出海。",
+        "商业价值：广告主可低成本批量生成多语言、多情感配音素材，提升跨境投放与本地化内容的制作效率。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "AIBase",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iY3h4S3VPZEFfZ0xjb1NsNzJnRzVvZThVa3ljenduZnZ4Mk5aM005Nmg5WUdXR2NUY2lPSi1ldndxMDhtcTI5M3ZpYnFVQQ?oc=5",
+      "local_life_hint": "多语言多情感配音可降低本地生活品牌出海与多区域投放的素材制作成本。"
+    },
+    {
+      "title": "实测音频版Seedance，6分钟影视级声景直出上线即梦",
+      "explanation": "音频版Seedance实测显示可6分钟直出影视级声景，并已上线即梦。视频生成补上声音能力后，AI视频从无声画面走向完整声画内容，创作流程进一步闭环。",
+      "analysis_points": [
+        "能力变化：视频生成从纯画面输出升级为声画同步生成，单次可产出6分钟影视级声景，长内容制作门槛下降。",
+        "商业价值：广告主可用更短周期产出带音效与配音的完整视频素材，适合短视频与品牌片的快速测试。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "智东西",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HTlhFMGdmWHNxV0c1TThNdzYycjBFZlBial9HbWxZWlZBdnllUFJ2dUljWkRUVXBJcElsQ1Q1UTFZR2ZFWG1xWQ?oc=5",
+      "local_life_hint": "声画一体的AI视频生成可让本地生活商家快速产出带配音的门店宣传片，缩短素材制作周期。"
+    },
+    {
+      "title": "剪映系换帅后，字节AI视频从开疆转向兑现",
+      "explanation": "张楠退场、支颖接棒后，有分析认为字节AI视频从「开疆」转向「兑现」，即从产品创新转向商业化落地与全球化运营。这反映大厂AI业务进入ROI考核阶段。",
+      "analysis_points": [
+        "能力变化：剪映系的管理重心从产品扩张转向商业化兑现，AI视频工具的变现与全球化成为核心指标。",
+        "商业价值：对广告主而言，剪映系工具的商业化加速可能带来更多付费模板与投放联动功能，需关注其定价与素材生态变化。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xTk9zbE1uTDBubldxNWdKUlY5dUtTeEdnd3ZfTlFobnJUelZsdnhEaHJtRVZOOHJvQlZoNXk3aDBLdDdJRFNXOER1Ykxidw?oc=5",
+      "local_life_hint": "剪映系商业化加速后，商家可关注其付费素材与模板是否与本地生活投放场景打通。"
+    },
+    {
+      "title": "字节调整剪映系人员，即梦算法团队交由曾妍",
+      "explanation": "字节跳动调整剪映系业务相关人员，即梦算法团队交由曾妍负责。组织调整背后是即梦与剪映在AI创作链路上的分工重构，算法团队独立有助于模型能力聚焦。",
+      "analysis_points": [
+        "能力变化：即梦算法团队独立由专人负责，意味着视频生成模型研发与产品运营的分工更清晰。",
+        "商业价值：模型研发聚焦后，即梦的视频生成能力迭代可能加快，广告主可期待更强的素材生成工具。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55RWZVSXFKaTRrUm1yRmRpYnkxSmZaN3FvM2tJbmJCYl9GbzdFa2tNOXdlMWd4WW41ZFhVWnJfWWVTTFpoaXNXamNHVTlJZ0lRMGRlUA?oc=5",
+      "local_life_hint": "即梦模型迭代加快后，本地生活商家的视频素材生成质量与速度有望提升。"
     }
   ],
   "mode": "ai"
