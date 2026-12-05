@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T15:16:51.941772+00:00",
-  "week_range": "11.30-12.04",
-  "date_display": "11.30 - 12.04",
-  "editorial_summary": "本周共汇总 56 条 AI 商业要闻，其中高影响 10 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；剪映系换帅整合：支颖统管剪映CapCut即梦；豆包工作AI同事全量开放，企业可建团队智能体。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-05T09:46:04.013075+00:00",
+  "week_range": "11.30-12.05",
+  "date_display": "11.30 - 12.05",
+  "editorial_summary": "本周共汇总 62 条 AI 商业要闻，其中高影响 10 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；剪映系换帅整合：支颖统管剪映CapCut即梦；豆包工作AI同事全量开放，企业可建团队智能体。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "火山引擎发布Seed Audio 1.5，单次生成6分钟音频",
@@ -11,7 +11,8 @@
     ],
     "opinions": [
       "实测「小豆」：字节用 Personal Agent 重构注意力入口",
-      "野村流量追踪：字节系份额升至42.8%，小红书DAU转跌"
+      "野村流量追踪：字节系份额升至42.8%，小红书DAU转跌",
+      "36氪：张楠退场支颖接棒，字节AI视频从开疆转向兑现"
     ],
     "ecosystem": [
       "字节据报将2027年英伟达预算转向国产芯片",
@@ -20,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（22 条），高影响条目占比约 18%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（22 条），高影响条目占比约 16%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -45,7 +46,7 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把创作工具链从「单点生成」改造成「对话即交付」的工作流，并压低音频与视频生成成本，意味着外投的素材生产会更快、更便宜、更多版本，投放团队的成本结构将从买人力转向买算力与工作流。",
-  "total_items": 56,
+  "total_items": 62,
   "high_count": 10,
   "items": [
     {
@@ -837,6 +838,90 @@
       "source": "Quartz",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZlZ3elRhWmRxdXJxclltX2tYS21BeHVLdkZMMjVsZUFsemlfaXdlal9mbGlhRWhwWlY4U2RzQ2JtUThwZWxkeU8wV3RWS2lDOWRsYVh4cW15Z0QtOUNOaWRNa0M2aEZoQzU4aEloSmpqNkFQNkRabHMzb2x3MmtEVA?oc=5",
       "local_life_hint": "做跨境投放的团队需关注TikTok海外AI能力的区域差异，素材生成与投放工具在不同市场可能能力不一致。"
+    },
+    {
+      "title": "TikTok Shop品牌转向达人种草与直播带货",
+      "explanation": "报道显示TikTok Shop品牌越来越依赖达人种草和直播带货，而非单纯货架投放，达人内容成为获取客户和提升转化的核心手段。",
+      "analysis_points": [
+        "投放方式变化：品牌从货架广告转向达人种草+直播带货组合，达人内容承担拉新与转化双重角色。",
+        "对广告主动作：可建立达人分层合作矩阵，用腰部达人做种草铺量、头部达人做直播爆发，提升整体ROI。"
+      ],
+      "category": "生态动向",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "Hello Partner",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFFkcXFUUXV3SWhoMGwyQmRYeC1SbVMwekxUZ1JUZEVRaHU5X2NXWDlwdk4yZ0pWdjF6UkN0c3JMbXNodk5JMlo3bkpUbFU5SW5UWi1wTkgxbjh1elJBOFlnNUFYZHhHdHBQUnNGcEZKbDVCbE90RDh0XzJzRTBHdVNIRTRoZ1dhc3JCQmZn?oc=5",
+      "local_life_hint": "本地生活商家可搭建本地达人矩阵，用探店短视频种草配合直播团购核销，复制内容电商的达人分销逻辑。"
+    },
+    {
+      "title": "36氪：张楠退场支颖接棒，字节AI视频从开疆转向兑现",
+      "explanation": "36氪分析认为剪映系换帅标志字节AI视频从技术开疆阶段进入商业化兑现阶段，新负责人支颖面临把即梦、剪映的用户规模转化为收入的压力。",
+      "analysis_points": [
+        "观点核心：字节AI视频的考核重心从技术突破转向收入兑现，支颖接棒后需推动即梦、剪映的商业化落地。",
+        "对广告主含义：AI视频工具将更贴近营销场景，广告主可期待更多按效果付费的成片服务与行业模板。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xTk9zbE1uTDBubldxNWdKUlY5dUtTeEdnd3ZfTlFobnJUelZsdnhEaHJtRVZOOHJvQlZoNXk3aDBLdDdJRFNXOER1Ykxidw?oc=5",
+      "local_life_hint": "本地生活商家可关注即梦、剪映后续推出的营销向付费功能，提前评估AI成片对门店短视频投放的降本效果。"
+    },
+    {
+      "title": "Nscale约30亿美元AI芯片租约涉字节，需美国许可",
+      "explanation": "FT报道Nscale约有30亿美元未披露的AI芯片租约涉及腾讯和字节，如今需要美国许可证，反映字节海外算力获取面临监管不确定性。",
+      "analysis_points": [
+        "事件变化：字节通过Nscale获得的约30亿美元AI芯片租约需美国许可，海外算力获取合规门槛提高。",
+        "对商业化影响：海外算力合规成本上升可能传导至AI服务定价，广告主需关注海外AI投放工具的成本变化。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQalQyblFTUm16Y3ZiWFM2M3FYdGZKUXJudDNIR285alN0cllrYVYyaEhQMENIV0RYTmJwRW5uUnlBR0YxRHBySGdUM3pxNTA3QUdTUUFINnZLWUlHUE1QdEJNdEZuM05HbDVNdDVSS3BIUTdJN1JNNjRLNkZCX19sVFRCWTZ2c2xJU21wcUo1S2VURC1SdjFvTFZLOG5maTA4a0FhdE8tLWlNSUlFdXNTRFNCRkFURFIyMUtCMjZPQXJRMTg3SGNsNUIyemtRelB0Ulp1Z0h0NUdPUU1CMmc?oc=5",
+      "local_life_hint": "跨境投放团队需关注字节海外算力合规进展，评估TikTok广告AI工具在目标市场的可用性与成本。"
+    },
+    {
+      "title": "TikTok Shop成零售商获客与销售新渠道",
+      "explanation": "报道显示越来越多零售商把TikTok Shop作为客户获取和销售渠道，内容电商从新兴渠道升级为零售商的常规销售阵地。",
+      "analysis_points": [
+        "渠道变化：零售商从传统电商平台扩展到TikTok Shop，把内容电商纳入常规获客与销售渠道组合。",
+        "对广告主动作：可把TikTok Shop纳入年度渠道预算，测试短视频种草到店铺成交的全链路转化。"
+      ],
+      "category": "生态动向",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "Marketing Tech News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX08xNjg5T0hrTFZrQk1xSGhjeVRmZ2l5UGszZmdxbms4d3cwTzVUVDhHYTlPSUdjaFc2Q0xhSzh0dUNkV3V3enVuRUNaODZmNUwweWxnLTdrVEFrT0luQmx1ZUtEN28xYlI0V3l0SDN0a0VjdWI4Z0pDcTBsWWMtVjdPdGtSNUpaRjFnZHBLSQ?oc=5",
+      "local_life_hint": "本地生活商家可把抖音团购视为类似TikTok Shop的内容销售渠道，用短视频种草直接挂载团购商品。"
+    },
+    {
+      "title": "TikTok Shop美妆品类爆发，成品牌增长新引擎",
+      "explanation": "WWD报道TikTok Shop美妆生意快速增长，美妆品牌借助短视频与直播在平台实现销售爆发，内容电商对高毛利品类的适配性得到验证。",
+      "analysis_points": [
+        "品类表现：美妆在TikTok Shop快速增长，短视频演示与直播试妆成为转化关键。",
+        "对广告主动作：美妆及本地生活美容商家可加大达人试妆短视频与直播投入，用内容演示带动到店核销。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "WWD",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
+      "local_life_hint": "本地生活美容美妆门店可借鉴达人试妆直播打法，用短视频演示服务效果并挂载团购套餐。"
+    },
+    {
+      "title": "TikTok Shop最大品类并非增速最快品类",
+      "explanation": "Marketplace Pulse分析指出TikTok Shop最大品类与最快增长品类并不重合，意味着广告主选品时应关注增速品类而非仅盯规模品类。",
+      "analysis_points": [
+        "数据洞察：TikTok Shop规模最大的品类与增速最快的品类存在差异，增长机会藏在细分高增速品类。",
+        "对广告主动作：选品与投放预算可向高增速品类倾斜，避免只盯大盘规模品类导致竞争过度。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "Marketplace Pulse",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNem9pc3NYQXNCQ3g1MklsQTdvQkdKNGE4LWRJV0VDU0sxdk5KUkUwbWRaUlFFMXpsejVDaFdlR2FwaHhxYlAtU0htSXBiWUJwWHNrU1Z3QnBEcTYweWpYUDdCVmJjbHFzcG4xV3JKV0YzRDJWblB6ZlNfNHIyck1peDF6eTh5M1pZcGtPM242a0RmREdmUEE?oc=5",
+      "local_life_hint": "本地生活商家选品上团购时可关注高增速细分品类，避免扎堆竞争激烈的成熟品类。"
     }
   ],
   "mode": "ai"
