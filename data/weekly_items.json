@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T09:27:40.726439+00:00",
+  "generated_at": "2026-12-06T15:56:30.576869+00:00",
   "week_range": "11.30-12.06",
   "date_display": "11.30 - 12.06",
-  "editorial_summary": "本周共汇总 76 条 AI 商业要闻，其中高影响 15 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；剪映系换帅整合：支颖统管剪映CapCut即梦；豆包工作AI同事全量开放，企业可建团队智能体。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "editorial_summary": "本周共汇总 73 条 AI 商业要闻，其中高影响 16 条。本周主线包括：豆包工作接入即梦插件，对话直连专业画布；火山引擎发布Seed Audio 1.5，单次生成6分钟；Seedance 3.0 或年底亮相，距上一代仅四个月；剪映系换帅整合：支颖统管剪映CapCut即梦；豆包工作AI同事全量开放，企业可建团队智能体。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "火山引擎发布Seed Audio 1.5，单次生成6分钟音频",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（32 条），高影响条目占比约 20%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（31 条），高影响条目占比约 22%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把创作工具链从「单点生成」改造成「对话即交付」的工作流，并压低音频与视频生成成本，意味着外投的素材生产会更快、更便宜、更多版本，投放团队的成本结构将从买人力转向买算力与工作流。",
-  "total_items": 76,
-  "high_count": 15,
+  "total_items": 73,
+  "high_count": 16,
   "items": [
     {
       "title": "豆包工作接入即梦插件，对话直连专业画布",
@@ -247,17 +247,31 @@
     },
     {
       "title": "巨量引擎发布AIGC营销倡议，治理虚假侵权低质内容",
-      "explanation": "巨量引擎发布 AIGC 营销倡议，重点治理虚假、侵权和低质内容，意味着平台在 AIGC 广告素材爆发式增长后开始主动立规，广告主使用 AI 生成素材需更注重合规与真实性。",
+      "explanation": "巨量引擎发布AIGC营销倡议，重点治理虚假、侵权和低质内容。这是字节广告平台在AIGC素材爆发后主动收紧规则，意味着AI生成素材的合规成本将上升，但合规素材的投放稳定性会提升。",
       "analysis_points": [
-        "规则变化：从鼓励 AIGC 素材生产，转向对虚假宣传、侵权素材、低质内容进行治理，明确平台对 AI 广告内容的审核边界。",
-        "对广告主动作：投放前需核查 AI 生成素材的版权来源与真实性表述，避免因虚假或侵权被限流，合规素材将成为投放竞争力。"
+        "规则变化：平台从默认接纳AIGC素材，转为对虚假宣传、侵权素材、低质批量内容明确治理，素材审核标准趋严。",
+        "商业价值：广告主需建立AIGC素材的合规自查流程，避免批量生成导致的账户风险；提前规范素材的团队可获得更稳定的投放跑量。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "high",
       "source": "中华网财经",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaGpLUENJNnlaRkx0c2h2U1ZRMXVKdlNkdzlEQkxrd21LeWZJVUJpVURDSGtQOS1NMEQ4dDB5X3VFZ3B2aGxzbnpjUm9saXo0NHVlODVNT1dMcVJONEpnUWNscXRuR2M5M3hhbnhn?oc=5",
-      "local_life_hint": "本地生活商家用 AI 生成门店素材时须避免虚构人气、夸大效果，合规素材才能稳定跑量。"
+      "local_life_hint": "本地生活商家用AI生成探店、菜品素材时，需避免虚构门店火爆、夸大优惠等表述，建议建立素材合规清单，防止账户被限流。"
+    },
+    {
+      "title": "TikTok Shop黑五美国销售额同比增长84%",
+      "explanation": "TikTok Shop称美国黑五销售额同比增长84%，但未公布总额。结合此前假日季早期销售额破10亿美元的报道，TikTok Shop的电商转化能力持续走强，成为品牌获取增量订单的重要渠道。",
+      "analysis_points": [
+        "数据变化：黑五销售额同比增长84%，显示内容电商在大促节点的转化效率仍在快速提升。",
+        "商业价值：品牌可把TikTok Shop作为大促增量渠道，配合达人内容与直播做集中转化，而非仅依赖传统货架电商。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcWdfaFV3cUliU2xGVFVsV0k5VkN2bVZJVTJOb0tWVnRzbUxUa3lNTmJQZmZXN2h5NVlrUHl1TGRsZlNhOUhSdFVCQUkxLUxOMldvVXFUejRyeUFvS0ZkS1ZtelhRNkszYzhNaDZxcVptZGJNeFdUdU1lS3NaZko4UVIxUjBEQUNkOW5z?oc=5",
+      "local_life_hint": "本地生活品牌若有跨境或海外业务，可参考TikTok Shop大促打法，用达人短视频+直播在节点集中冲量。"
     },
     {
       "title": "TRAE宝2.0上线：手机交办、云端电脑执行",
@@ -994,130 +1008,74 @@
       "local_life_hint": ""
     },
     {
-      "title": "上汽大众ID. ERA 5X首发豆包大模型2.0",
-      "explanation": "上汽大众 ID. ERA 5X 首发搭载豆包大模型 2.0，标志豆包大模型在汽车座舱场景的版本迭代与量产落地，车机语音交互能力进一步升级。",
+      "title": "豆包大模型2.0首发上车大众ID.ERA 5X",
+      "explanation": "上汽大众ID.ERA 5X首发搭载豆包大模型2.0，豆包在汽车座舱的装机再添一例。继手机、电视、手环之后，汽车成为豆包争夺用户时长与语音入口的重要终端。",
       "analysis_points": [
-        "能力升级：豆包大模型 2.0 上车，车机语音从指令式交互升级为更自然的对话理解，覆盖导航、车控、娱乐等场景。",
-        "对品牌价值：座舱成为新的语音入口，汽车品牌与内容方可在车机内探索本地服务推荐、沿途消费引导等场景。"
+        "能力变化：豆包大模型2.0进入车机座舱，语音交互从指令式升级为可对话、可理解上下文的车内助手。",
+        "商业价值：车载场景为豆包带来高频语音入口，未来可延伸至车内服务推荐、本地生活到店导航等商业化路径。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
       "source": "汽车之家",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3Q1ZrbFVKMEYyMFVWSGFDMy1MU2QtcWl5NHRrcy1qQXZyWFRMTEZPSGlYajVVaFQtRk1abFM0YkJlaGtacnVpcTdybFFoQlAtYzBWV244Q0N4c2NXS2c?oc=5",
-      "local_life_hint": "本地生活可关注车机语音入口的\"沿途推荐\"场景，为餐饮、加油站、景区等商家提供到店引导机会。"
+      "local_life_hint": "车载语音入口成熟后，本地生活可探索\"开车途中语音找店、导航到店\"的场景化投放，提前布局车内流量。"
     },
     {
-      "title": "TikTok Shop黑色星期五周末表现亮眼",
-      "explanation": "TikTok Shop 在黑色星期五周末表现亮眼，显示内容电商在大促节点的转化能力持续验证，达人直播与短视频带货成为品牌获取增量订单的重要渠道。",
+      "title": "豆包大模型上电视、上手环，终端装机持续扩张",
+      "explanation": "报道显示豆包大模型正规模进入电视与智能手环等品类，AIVA ME7手环实拍也搭载豆包。字节正以模型授权方式覆盖尽可能多的硬件终端，把豆包变成跨设备的通用助手。",
       "analysis_points": [
-        "大促表现：黑色星期五周末 TikTok Shop 销售表现突出，验证内容电商在西方大促节点的爆发力。",
-        "对商家价值：品牌可把大促预算向达人直播与短视频种草倾斜，用内容驱动即时转化而非单纯折扣。"
+        "能力变化：豆包从手机App扩展到电视、手环等多品类终端，形成跨设备的语音与助手能力覆盖。",
+        "商业价值：多终端覆盖意味着用户触点增多，品牌可在电视大屏、可穿戴等场景探索新的曝光与互动形式。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
-      "source": "Modern Retail",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemVwaEV4TFZ2dGhyUnlBcDEydHdVcDJCWHlTeEJfY2gtM1dSTFB1YTZ5SUNHMzlqZElEUXVpdEljWVJmb1pFbG9hZFNfRmZ1TzdmMklQdUxqMTJNemphWW81Vng0YTJOSkdYN2Q1NzB5OTBZa1dMTXlNaGdaR002NW03OGJXcF9hQlVwMzlDcUpyY2c?oc=5",
-      "local_life_hint": "本地生活商家可借鉴达人短视频+直播的大促打法，在节点集中投放内容而非只做折扣。"
-    },
-    {
-      "title": "TikTok Shop登陆澳洲，45%用户表示愿意尝试",
-      "explanation": "TikTok Shop 进入澳洲市场，调研显示 45% 的用户愿意探索平台购物，意味着内容电商在新市场具备较高用户接受度，为品牌出海提供新渠道。",
-      "analysis_points": [
-        "市场扩张：TikTok Shop 落地澳洲，45% 用户有尝试意愿，显示新市场用户对内容电商接受度较高。",
-        "对出海品牌价值：可提前布局澳洲达人合作与本地化内容，抢占新市场早期流量红利。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjNxaU9BdEg0ZVczTXdCUkRaWWU5eFdXOFJxNnB0dzNGN3hHWlBRR19YaUROYk5obVpGa25YSlhaQ1pLUWdnUXphU2ktOVNiYS1DdmtLU1hqM3pXdkc0djJ3VXpTUU1JYk80SVN5b2hGTHA4cVBoX2RTZzk5VjM2YVpxeUpSZklYWXhQdUJXMHREXzhkVVBfZ1RFN2kwVjJVa3JqREJIeVU?oc=5",
-      "local_life_hint": "有出海计划的本地生活品牌可关注澳洲市场的达人内容合作机会。"
-    },
-    {
-      "title": "TikTok Shop最大品类并非增长最快品类",
-      "explanation": "分析指出 TikTok Shop 的最大品类并非其增长最快的品类，说明平台品类结构正在变化，新兴品类增速超过传统大盘，商家选品策略需关注增速而非只看规模。",
-      "analysis_points": [
-        "结构变化：最大品类与最快增长品类出现分化，意味着平台流量与需求正在向新兴品类迁移。",
-        "对商家价值：选品时可关注高增速细分品类，避开最大品类的激烈竞争，用增速红利获取更低获客成本。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "Marketplace Pulse",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNem9pc3NYQXNCQ3g1MklsQTdvQkdKNGE4LWRJV0VDU0sxdk5KUkUwbWRaUlFFMXpsejVDaFdlR2FwaHhxYlAtU0htSXBiWUJwWHNrU1Z3QnBEcTYweWpYUDdCVmJjbHFzcG4xV3JKV0YzRDJWblB6ZlNfNHIyck1peDF6eTh5M1pZcGtPM242a0RmREdmUEE?oc=5",
-      "local_life_hint": "本地生活商家选品或选赛道时可关注高增速细分品类，避免扎堆红海。"
+      "source": "中文科技资讯 / 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45QWw4YkVtUWFoNi01aXl3SWtab2hsUGVlZVh2THM4VUZWNlZnM2JZemxfVDNzdlVaUVVmTlpMb09udEctUDM1WGpaNE5oYTg?oc=5",
+      "local_life_hint": "电视大屏与可穿戴设备若接入豆包助手，本地生活品牌可关注家庭场景下的语音推荐与优惠触达机会。"
     },
     {
       "title": "扣子份额第一却被下线，低代码被大模型抹平",
-      "explanation": "报道指出扣子虽在低代码智能体平台份额领先，却被字节下线整合，反映大模型能力提升正在抹平低代码搭建门槛，平台价值从拖拽编排转向模型直出与生态入口。",
+      "explanation": "报道指出扣子虽在低代码智能体平台份额领先，却被字节下线整合，观点认为大模型能力提升正在抹平低代码搭建的价值。这反映出智能体平台的竞争重心从可视化编排转向模型与执行环境。",
       "analysis_points": [
-        "产品命运：份额第一的扣子被下线整合进 TRAE 生态，说明单靠低代码编排的平台价值正被大模型原生能力替代。",
-        "对行业启示：智能体搭建门槛下降后，竞争焦点转向模型能力、生态入口与企业交付，工具型平台需重新定位。"
+        "判断依据：扣子份额领先仍被整合进TRAE，说明单纯的可视化编排工具难以独立支撑商业价值。",
+        "行业含义：智能体搭建门槛被大模型拉低后，平台护城河转向模型能力、执行环境与生态入口，工具型产品需重新定位。"
       ],
       "category": "观点与深度",
       "type": "opinion",
       "impact": "medium",
       "source": "光通信Pro",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DbDRmYzA4YlZrN01GZzBjZl9kTXEzWWl6SU9xREl2UVdiU3d6U2szUE9DdzZ0VnZuX3VBYzNGaVh1Rmc1eXJGMDdQNm1USEdfelJwdU5EMA?oc=5",
-      "local_life_hint": "商家搭建营销智能体时可优先用大模型原生能力，而非依赖复杂低代码编排。"
+      "local_life_hint": "商家侧智能体工具若被大模型抹平，本地生活服务商应把价值放在行业数据与场景流程上，而非工具搭建本身。"
     },
     {
-      "title": "火山引擎重申Seedance API官方渠道唯一合法",
-      "explanation": "火山引擎回应 API 转售事件，强调官方渠道是当前可提供 Seedance API 接入服务的唯一合法途径，提醒开发者与商家警惕非官方转售风险。",
+      "title": "扣子对接Ollama本地模型，支持私有化智能体搭建",
+      "explanation": "有技术文章介绍扣子对接Ollama本地模型的实践，用户可在本地运行模型并接入扣子搭建智能体。这为有数据隐私要求的企业提供了私有化部署路径。",
       "analysis_points": [
-        "渠道规范：官方渠道为唯一合法接入途径，非官方转售存在诈骗与合规风险。",
-        "对开发者动作：接入 Seedance 能力应通过火山引擎官方渠道，避免因非官方 API 导致数据与资金风险。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "凤凰网 / Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41MS1IYm9aMUdCX2JnVEZfclFSdnFOWHhpRlpieVBTNTVtSVh5QkhRSTNQX0JYcm95R3dELXR4M05mLUlkMWppVXh6QmFGcUV3bFE?oc=5",
-      "local_life_hint": "商家采购 AI 视频能力时应走官方渠道，避免低价转售陷阱。"
-    },
-    {
-      "title": "豆包大模型+智能手环，AIVA ME7实拍",
-      "explanation": "AIVA ME7 智能手环搭载豆包大模型，显示大模型正从手机、汽车向可穿戴设备延伸，语音助手能力进入随身场景。",
-      "analysis_points": [
-        "终端扩展：豆包大模型进入智能手环，语音交互从固定场景走向随身陪伴。",
-        "对场景价值：可穿戴设备可承载健康提醒、日程与本地服务语音入口，拓展大模型的触达频次。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nSVV3ZHg2eU00SE1td2kyZGFpS3daSmpUcnJxakFSd21OM0l2d05paW40Z05qb3hUZlNZRERNZ2h1RjV3djEwbGNSSmFaWWJDbzNnZ3U1QWx5X28?oc=5",
-      "local_life_hint": "可穿戴语音入口未来可承载本地服务提醒，商家可关注随身场景触达。"
-    },
-    {
-      "title": "扣子对接Ollama本地模型，支持私有化部署",
-      "explanation": "扣子支持对接 Ollama 本地模型，开发者可在本地或私有环境运行模型并接入扣子编排，满足数据不出域的合规与成本需求。",
-      "analysis_points": [
-        "能力变化：扣子从依赖云端模型扩展为可对接本地 Ollama 模型，支持私有化部署。",
-        "对开发者价值：对数据敏感或成本敏感的企业可用本地模型降低调用成本并满足合规要求。"
+        "能力变化：扣子从依赖云端模型，扩展为可对接本地运行的Ollama模型，智能体搭建具备私有化选项。",
+        "商业价值：对数据敏感的商家或服务商，可在本地环境跑模型降低数据外泄风险，同时控制调用成本。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "low",
       "source": "CSDN",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vWlZNVll6bTlXSjA5ZzdaVnhRMlhpaTc4bU9ScWJaSFhXdm1IR2hjMDBGeWN5Vk1keXpUMk1Qd3JkQUJvMEVQcDlGZ0N1UEdvVWYxZ2tQZGc0NnY0b2c?oc=5",
-      "local_life_hint": "数据敏感的本地生活企业可用本地模型搭建客服与运营智能体，降低调用成本。"
+      "local_life_hint": "有会员数据与交易数据的本地生活服务商，可探索本地模型+智能体的私有化方案，在合规前提下做商家运营自动化。"
     },
     {
       "title": "巨量引擎星动盛典落地长沙，百位达人齐聚",
-      "explanation": "巨量引擎星动奇遇盛典在长沙开幕，百位达人齐聚，显示巨量引擎正通过线下达人活动强化内容生态与本地商家连接，达人营销与本地生活场景结合加深。",
+      "explanation": "巨量引擎星动奇遇盛典在长沙华谊兄弟电影小镇开幕，百位达人齐聚。这是巨量引擎以线下盛典形式聚合达人资源与本地文旅场景的营销动作，体现平台在达人生态运营上的持续投入。",
       "analysis_points": [
-        "活动形态：巨量引擎组织百位达人线下集结，强化达人与本地商家、品牌的连接。",
-        "对商家价值：本地商家可借达人线下活动做探店与内容共创，把线上流量引到线下门店。"
+        "活动形态：以线下盛典聚合百位达人，结合文旅场景做内容共创与曝光，强化平台与达人生态的绑定。",
+        "商业价值：本地文旅与商家可借势达人聚集做场景化曝光，探索\"达人+线下场景\"的到店转化路径。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "low",
       "source": "QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lNVNReWFTd1pHVkdlYnZFX202bVZvVUxHc1ljbjJHTXpILXFmb3ZPTUFnd0xlUHd2OUF6dnl6a3d4S19fcUd0aWVWSUVQRlpXOUFnOWVn?oc=5",
-      "local_life_hint": "本地商家可参与巨量引擎达人活动，用线下探店内容带动到店转化。"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFMeNVNReWFTd1pHVkdlYnZFX202bVZvVUxHc1ljbjJHTXpILXFmb3ZPTUFnd0xlUHd2OUF6dnl6a3d4S19fcUd0aWVWSUVQRlpXOUFnOWVn?oc=5",
+      "local_life_hint": "本地文旅商家可关注巨量引擎达人盛典的联动机会，用达人线下打卡带动门店与景区曝光。"
     }
   ],
   "mode": "ai"
