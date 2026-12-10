@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T15:59:02.411554+00:00",
-  "week_range": "12.07-12.10",
-  "date_display": "12.07 - 12.10",
-  "editorial_summary": "本周共汇总 26 条 AI 商业要闻，其中高影响 6 条。本周主线包括：梁汝波兼任大模型负责人，字节AI决策链收拢；阿里HappyWan对标Seedance，单价打到三成；梁汝波亲抓Seed大模型，字节组织大调整；90后支颖接手剪映CapCut，张楠退居顾问；火山引擎上线知识视频Agent，0.5元一分钟。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-10T23:23:30.095194+00:00",
+  "week_range": "12.07-12.11",
+  "date_display": "12.07 - 12.11",
+  "editorial_summary": "本周共汇总 33 条 AI 商业要闻，其中高影响 7 条。本周主线包括：梁汝波兼任大模型负责人，字节AI决策链收拢；阿里HappyWan对标Seedance，单价打到三成；梁汝波亲抓Seed大模型，字节组织大调整；90后支颖接手剪映CapCut，张楠退居顾问；火山引擎上线知识视频Agent，0.5元一分钟。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "阿里HappyWan对标Seedance，单价打到三成",
@@ -11,15 +11,17 @@
     ],
     "opinions": [
       "字节自研芯片Ada量产，算力自主提速",
-      "奥尔特曼称小团队配智能体集群预示未来经济形态"
+      "奥尔特曼称小团队配智能体集群预示未来经济形态",
+      "字节AGI押注：不抄近路也不抱幻想"
     ],
     "ecosystem": [
       "金茂与火山引擎合作，推进AI应用与会员互通",
-      "华夏文化科技与火山引擎签策略合作框架"
+      "华夏文化科技与火山引擎签策略合作框架",
+      "TikTok Shop上线样品试用计划"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（15 条），高影响条目占比约 23%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（17 条），高影响条目占比约 21%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。",
@@ -44,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把语音合成扩到千种音色百种语言、即梦开放多模型货架、视频生成单价被对手压到0.6元/秒，这三件事共同改写了外投素材的生产成本结构：配音、出片、选型都从人工与单一模型转向批量与多模型比价。",
-  "total_items": 26,
-  "high_count": 6,
+  "total_items": 33,
+  "high_count": 7,
   "items": [
     {
       "title": "梁汝波兼任大模型负责人，字节AI决策链收拢",
@@ -130,6 +132,20 @@
       "source": "AI Weekly",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVmwzQTRPZFQxNGtqN04tVVJjY2pZV1FLdklUQWFBcG90clBVWU1JLTVjbUNjRW1IWlJKcHFKZy04RW9zSGxPcE8wbmI3TjVKaVlOSzR6SWJHM3NsakxBX3lrajZ1RDNtLVFRVEQ5SnQzby1aSC1fR0RsNEVjZ3EyU3otTTlmU1d2bmh4MlA1dzRrYm85OWZYdER5aHJnbWcydEQxUFRfY08?oc=5",
       "local_life_hint": "模型调用成本若随自研芯片下降，本地生活商家使用AI生成素材与智能客服的边际成本将同步降低。"
+    },
+    {
+      "title": "字节重启中台化，用组织效率换模型转化率",
+      "explanation": "36氪等媒体报道字节重启中台化战略，核心表述是「提升计算换智能的效率」，把算力、模型、产品能力沉淀为可复用的职能中台。这是对过去几年业务各自建模型、重复投入的一次纠偏。",
+      "analysis_points": [
+        "能力组织方式从「业务自带算法团队」变为「中台统一供给模型与工具」，重复造轮子的成本被压缩。",
+        "对商业化侧的价值是：同一套模型能力可以更快复用到多个变现产品上，减少跨业务重复采购与对接成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uT1NzM1hTWnZydnNETHNVeVFUSkV0SWJXall5dGtxQlRxNjRlWFcwc1lad2ZtSUktWU9DV1JnY2pWV1FOMndDbXpIMHV1Zm1CdkxR?oc=5",
+      "local_life_hint": "中台化后模型能力复用变快，外投团队可减少自建AI能力的重复投入，优先接入平台侧统一能力。"
     },
     {
       "title": "TikTok四亿美元和解金被曝三亿挪作政府工程",
@@ -410,6 +426,90 @@
       "source": "汽车之家",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZZzMzRTFWSkZ0WE5iVHhYZFNfLXYzTmpJV3hrX09lQVpEM1Z0aFJabTJiWS1uZ1RjMnRPOTB0V1JmTkkzcDFUdWdsaHZWWDhLZ1l0WTZiMGhyUjg?oc=5",
       "local_life_hint": "车机导航沿途推荐是本地生活到店新场景，可关注豆包座舱的目的地商家推荐合作。"
+    },
+    {
+      "title": "豆包开卖AI同事，从C端入口转向企业预算",
+      "explanation": "豆包开始向企业售卖「AI同事」类智能体产品，把对话助手能力包装成可交付的岗位型Agent，切入企业办公与业务流程。这标志着豆包的商业化路径从C端流量向B端预算迁移。",
+      "analysis_points": [
+        "产品定位从「个人对话助手」变成「企业可采购的AI岗位」，交付形态从App变成可嵌入业务流程的智能体。",
+        "对广告销售的意义是：豆包在企业侧的渗透会带来新的B端客户触点，商家对AI工具的付费意愿可被转化为营销服务预算。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "澎湃新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZEVDU2FKcnpEQkVPMnBzV3RlYXVjQzRaeWlDWHItNkZtekxHRDlnRFVPSWRwWTMxb0Z4N203dnZpNUpYZVItZmRaNGhaTldoemNmeDJXdVdXQ0pHTE40Ng?oc=5",
+      "local_life_hint": "商家若开始为AI同事付费，说明其对AI工具的预算已打开，可顺势打包AI营销服务。"
+    },
+    {
+      "title": "字节阿里AI视频商业化开战，价格与时长成焦点",
+      "explanation": "36氪报道字节、阿里与Sand.ai在AI视频商业化上正面开战，竞争焦点集中在单次生成时长、API单价与平台接入策略上，行业进入以价格和产能抢客户的阶段。",
+      "analysis_points": [
+        "竞争维度从「模型效果」扩展到「时长+单价+接入自由度」，客户议价空间变大。",
+        "对广告主意味着AI视频采购成本有下行空间，可通过多供应商比价压低素材生产单价。"
+      ],
+      "category": "生态动向",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBES2psYUVWbldDdlpXMXVwSmJCdFF6TkdiOEZ0RGlxM3hDR1dqdHpkT2pHT2t1TlZoSFQ0ZUN5WkVIcXEwb0VYd1ZvcUhJdFpjTWZB?oc=5",
+      "local_life_hint": "AI视频单价下行，本地生活商家可用更低成本批量测试视频素材。"
+    },
+    {
+      "title": "TikTok Shop上线样品试用计划",
+      "explanation": "TikTok Shop推出商品样品试用项目，让商家向创作者寄样以换取内容产出，把「选品-寄样-内容-转化」链路平台化。这降低了中小商家与达人合作的门槛。",
+      "analysis_points": [
+        "合作方式从「商家逐个谈达人」变成「平台化寄样分发」，样品成本与内容产出被标准化。",
+        "对商家的动作是把寄样预算当作获客成本核算，用样品换取可复用的短视频素材与测评内容。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Chain Store Age",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdFNGR0h1MFVQOUlwZHAtc2tjZUJyaXBWYkpKZE1lNUU4Z284QW5xeUpONGZSaXJhMkJRVkJWem9GZjdnejEyc05hcm5SLVdfMEhDUlEyTkRiNFJIUEJJZ3dtdWFEU2FLLTVnV285dVlWc3FQT0h6LUNNTQ?oc=5",
+      "local_life_hint": "寄样换内容的模式可迁移到本地生活探店，把样品/体验成本当获客成本核算。"
+    },
+    {
+      "title": "TikTok Shop明年进加拿大，韩国3月开站",
+      "explanation": "TikTok Shop宣布明年进入加拿大市场，韩国站将于3月上线。内容电商的地理版图继续扩张，新市场的商家供给与达人生态处于早期红利期。",
+      "analysis_points": [
+        "市场覆盖从成熟站点扩展到加拿大、韩国，新站早期竞争密度低、流量成本相对便宜。",
+        "对有跨境意向的商家，动作是提前布局新站账号与达人资源，抢占早期流量红利。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "CBC / The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjcTNnS3hEOHpjd3VHcmlidUVFbDR2WHVmSHhiSFZuVW52SnNmMnhRaWpMTERYcFVZRWlJUl9rR0dXV3pZY2g4Nkk4RmZuS1FLYXE2OFBBT2xzRG1hT05qdGtpWGJGS1kwTzhZ?oc=5",
+      "local_life_hint": "新站早期流量便宜，有跨境或出海意向的商家可提前占位。"
+    },
+    {
+      "title": "字节AGI押注：不抄近路也不抱幻想",
+      "explanation": "Pekingnology长文分析字节的AGI路线，认为其选择不抄近路、坚持自研模型与长期投入，同时承认与全球顶尖实验室存在差距。这为理解字节AI战略定力提供了框架。",
+      "analysis_points": [
+        "战略取向是「长期自研+不依赖外部捷径」，意味着模型能力迭代节奏由自身算力与数据决定。",
+        "对商业化侧的启示是AI能力供给会相对稳定可控，但短期爆发式能力跃迁的预期需要下调。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "Pekingnology",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WcnpKa0s1R2d3a1BPWGFJbXREVHRDeHpzVEFEd21fRjJGeEp1a1A3eDN2b1hvVnMtVmRGdnNWVUptc015NjFlZnJOV1BZbWJHcm5Ed0MyT2F5UUNHTU93MkhTWk9vd19KSndDbU8weEw3bWc?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Atlas Cloud推百万美元Seedance/Seedream API返利",
+      "explanation": "Atlas Cloud针对官方Seedance、Kling与Seedream API推出100万美元返利计划，通过第三方云平台补贴开发者调用字节系视频与图像模型。这说明字节模型正通过渠道商扩大API分发。",
+      "analysis_points": [
+        "分发方式从「官方直连」扩展到「第三方云平台补贴分销」，开发者调用成本被渠道补贴摊薄。",
+        "对广告主的动作是关注第三方渠道的API返利，可在合规前提下降低批量素材生成的调用成本。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "EIN Presswire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXZVRHUwNEhEdlk1MmZWdGZveGt6OXNWLUd5ZmlqZ2dpd3RfaXNrVGNkNjQ4cXVLNDRoOXQxVjVCTWk4bDlhSnlzYldvNEdlaVpvdGdCYXlqWW5Ta0syanBZbFlTek5BdGlYMWVPN2VETVZGYmV6U19MZ3ptWXFNOTVodk43VmpkVEE3VzJqNGVsMjhjd253d2xZZDhrSjAzbGFmZ2YxM0JpU21VazlEVVZJaE00R1ljVDFJODZoSmZGZWkySmc?oc=5",
+      "local_life_hint": "第三方渠道返利可降低批量素材生成成本，外投团队可对比官方与渠道报价。"
     }
   ],
   "mode": "ai"
