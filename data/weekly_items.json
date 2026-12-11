@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T23:23:30.095194+00:00",
-  "week_range": "12.07-12.11",
-  "date_display": "12.07 - 12.11",
-  "editorial_summary": "本周共汇总 33 条 AI 商业要闻，其中高影响 7 条。本周主线包括：梁汝波兼任大模型负责人，字节AI决策链收拢；阿里HappyWan对标Seedance，单价打到三成；梁汝波亲抓Seed大模型，字节组织大调整；90后支颖接手剪映CapCut，张楠退居顾问；火山引擎上线知识视频Agent，0.5元一分钟。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-11T17:07:38.738887+00:00",
+  "week_range": "12.07-12.12",
+  "date_display": "12.07 - 12.12",
+  "editorial_summary": "本周共汇总 41 条 AI 商业要闻，其中高影响 8 条。本周主线包括：梁汝波兼任大模型负责人，字节AI决策链收拢；阿里HappyWan对标Seedance，单价打到三成；梁汝波亲抓Seed大模型，字节组织大调整；90后支颖接手剪映CapCut，张楠退居顾问；火山引擎上线知识视频Agent，0.5元一分钟。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "阿里HappyWan对标Seedance，单价打到三成",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（17 条），高影响条目占比约 21%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（20 条），高影响条目占比约 20%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。",
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把语音合成扩到千种音色百种语言、即梦开放多模型货架、视频生成单价被对手压到0.6元/秒，这三件事共同改写了外投素材的生产成本结构：配音、出片、选型都从人工与单一模型转向批量与多模型比价。",
-  "total_items": 33,
-  "high_count": 7,
+  "total_items": 41,
+  "high_count": 8,
   "items": [
     {
       "title": "梁汝波兼任大模型负责人，字节AI决策链收拢",
@@ -146,6 +146,20 @@
       "source": "36氪",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uT1NzM1hTWnZydnNETHNVeVFUSkV0SWJXall5dGtxQlRxNjRlWFcwc1lad2ZtSUktWU9DV1JnY2pWV1FOMndDbXpIMHV1Zm1CdkxR?oc=5",
       "local_life_hint": "中台化后模型能力复用变快，外投团队可减少自建AI能力的重复投入，优先接入平台侧统一能力。"
+    },
+    {
+      "title": "字节推行产品技术职能化，打造职能型组织",
+      "explanation": "字节官方确认最新组织调整方向是“以产品技术驱动的职能型组织”，强调提升“计算换智能”的效率。这与此前中台化重启一脉相承，核心是把算力、模型、产品能力做成可复用的公共底座，而非各业务重复投入。",
+      "analysis_points": [
+        "组织变化：从事业部各自为战转向产品技术职能化管理，算力与模型资源统一调度。",
+        "商业含义：单位算力产出的智能提升后，模型调用成本有望下降，下游广告与创作工具的定价空间被打开。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RMWY2STVJcUhfM21jSzV4WEZXZ2RyX1luMGxoUXZQS1p3YWRPZkVXTVh4d0RRV2lKUDQyTkZEMUNqRm9QSFF6ajhuVC01X0Frc0doTnhhNTdGUjRhTVVTV3RDa2p6SW9DRmQ1UU9rM01JQQ?oc=5",
+      "local_life_hint": "算力效率提升若传导到 API 价格，本地生活商家的短视频与直播素材生成成本会下降，可建议商家加大 AI 素材投放测试量。"
     },
     {
       "title": "TikTok四亿美元和解金被曝三亿挪作政府工程",
@@ -510,6 +524,104 @@
       "source": "EIN Presswire",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXZVRHUwNEhEdlk1MmZWdGZveGt6OXNWLUd5ZmlqZ2dpd3RfaXNrVGNkNjQ4cXVLNDRoOXQxVjVCTWk4bDlhSnlzYldvNEdlaVpvdGdCYXlqWW5Ta0syanBZbFlTek5BdGlYMWVPN2VETVZGYmV6U19MZ3ptWXFNOTVodk43VmpkVEE3VzJqNGVsMjhjd253d2xZZDhrSjAzbGFmZ2YxM0JpU21VazlEVVZJaE00R1ljVDFJODZoSmZGZWkySmc?oc=5",
       "local_life_hint": "第三方渠道返利可降低批量素材生成成本，外投团队可对比官方与渠道报价。"
+    },
+    {
+      "title": "扣子更名 TRAE 轻量版，会员积分双端通用",
+      "explanation": "字节扣子（Coze）于 12 月 11 日正式更名 TRAE 轻量版，会员积分在 TRAE 与扣子两端通用，旧域名明年 1 月停用。这是把 AI 编程工具 TRAE 与智能体搭建平台扣子合并为统一产品线，面向开发者与轻量办公场景。",
+      "analysis_points": [
+        "产品变化：扣子从独立智能体平台变为 TRAE 体系下的轻量版，账号与积分打通，用户一次付费可跨编程与智能体两类场景使用。",
+        "对商家价值：中小商家可用轻量版低门槛搭建客服、选品、内容生成类智能体，无需单独采购两套工具。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "BlockBeats",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ydjhwZ1RhVzlrMFJQYWpVeFRfTVJYZjVHX2R0UTVMUDhfbWYxNEl0NEVDT2MxUlVObWpjdW5jNTJ6dHFyNDh6NEJZZ2p4SzZ2bkJpeElR?oc=5",
+      "local_life_hint": "本地生活商家可用 TRAE 轻量版搭建门店问答、优惠券推荐类智能体，销售可把它包装成“低门槛私域运营工具”切入商家预算。"
+    },
+    {
+      "title": "火山引擎再辟谣：未要求客户对视频模型二选一",
+      "explanation": "针对“火山引擎告知客户若参与 HappyWan 首发将失去 Seedance 首发权与折扣”的报道，火山引擎及相关方多次辟谣，称未发此类通知，不存在“二选一”。但传闻本身反映视频模型客户争夺已进入排他性竞争阶段。",
+      "analysis_points": [
+        "事实澄清：火山引擎否认发过排他性通知，即梦等平台实际已接入 HappyWan。",
+        "商业含义：模型厂商对首发权与折扣的争夺白热化，客户在多模型间议价空间变大。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xMnhnRGpSc3pidE8tR2pwX2Z4OUtVQXQwdkpKRUJIV085WDlSRFJkQno1ODhTUF9mQWdUS1Ywb2VQcm1nWTk1LU1aRkl4TUJXM3FIS1RPNFQ?oc=5",
+      "local_life_hint": "商家在选择视频生成服务时可利用多模型竞争谈折扣，销售应准备“同参数比价”话术。"
+    },
+    {
+      "title": "豆包死磕 10 万亿 Token，规模战转向调用量",
+      "explanation": "36 氪报道豆包在“10 万亿”量级上持续投入，反映字节大模型的竞争重心从参数规模转向实际调用量与场景渗透。调用量成为衡量模型商业化与生态活跃度的核心指标。",
+      "analysis_points": [
+        "指标变化：从比拼模型参数转向比拼 Token 调用规模，说明商业化落地成为核心考核。",
+        "对广告主价值：调用量大的模型意味着生态工具更成熟，接入豆包能力的营销工具迭代更快。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UMXE3X0dvcW9xS21Sc0Nna3VxNy1aLXdTMzNzR1g4MEhpcWJUVE90MlhOd2g0TE9lRWZ0Z29pUTljOXE3OUZON2kwTkZKZw?oc=5",
+      "local_life_hint": "调用量增长意味着豆包侧营销插件会更丰富，销售可关注豆包生态内新上线的商家工具并优先试用。"
+    },
+    {
+      "title": "视频模型攻防战：低价突袭下 Seedance 如何接招",
+      "explanation": "搜狐等媒体分析视频模型赛道已进入攻防战阶段，竞品以低价长视频突袭，Seedance 需要在价格、时长与生态开放度上同时应对。文章认为单靠参数领先难以守住客户，价格与首发节奏同样关键。",
+      "analysis_points": [
+        "竞争态势：视频模型从技术比拼进入价格与生态比拼，客户议价能力上升。",
+        "对广告主价值：价格战期间素材生成成本下行，可趁机扩大 AI 视频投放测试预算。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVdaWVRscUFEZlRjanp0T0c3TGYxRzUyalIzbXNxYmpqbEpwdVNCQklWZTIybElqX3NTTmY0aG9KUEkxSzhpenRlQjFxMVZxaE45eGZzaGljRmVHOG9OUk9WcjEwYmZIUHdlRFg1STdlVEh1aE1FWXFhN0lzTWU1YUgxRmV0Wk1m?oc=5",
+      "local_life_hint": "素材生成成本下行期，销售可推“低价试投包”，鼓励本地商家用 AI 视频做多版本投放测试。"
+    },
+    {
+      "title": "字节组织调整：十几位高管集体换防",
+      "explanation": "亿邦动力等报道字节最新组织架构中十几位高管集体换防，配合梁汝波亲自带队，形成“CEO 直管+高管轮岗”的组合。这轮换防覆盖大模型、剪映、抖音等核心业务，意在打通 AI 能力与业务场景。",
+      "analysis_points": [
+        "组织变化：高管跨业务轮岗，AI 与业务线的协同从汇报关系变为人员流动。",
+        "商业含义：模型团队与广告、生活服务业务的对接会更直接，需求反馈链路缩短。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "亿邦动力",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94SXlLV2N3XzlpY2p4MlhjcXdXU1dWZjkyQVJlRkgxUFQyeUlWTFl4U0hwUG1WUkhqV3ZxTm5WX2FpdXc1NXB5Wl9zMmg1NUliaUluMldn?oc=5",
+      "local_life_hint": "业务与模型团队打通后，广告产品的 AI 功能需求响应会更快，销售可更积极反馈商家素材痛点。"
+    },
+    {
+      "title": "字节用国产芯片训练模型，不走捷径",
+      "explanation": "第一财经报道字节在国产芯片上训练 AI 模型，且不追求走捷径，强调自研与自主算力。这与字节自研芯片、算力自主的方向一致，反映其在算力受限环境下的长期投入策略。",
+      "analysis_points": [
+        "技术路径：训练从依赖海外算力转向国产芯片适配，模型迭代节奏受芯片适配进度影响。",
+        "商业含义：算力自主后模型服务供给更稳定，下游 API 与广告工具的价格波动风险降低。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTGlyaGk2dzZiUFVFdXlCSVZ2RkRBeEtxRWhMMHpJem13YUc2NnJva3Jhb2xOeExRYUZrQzU1SUVRX2hRbDJIbUxHaXZzSTlmb1lmUm5IVC1KU0JwN0YzSzN1ZGpfTDktekozVzRLaUwxU1RLQWdjT00wZ2J5UWZXX1pNdEY2OE5WLXFmdE9UOGFRVG11djh5Znh1a1hyYnV2Vl90cU04OV9ZUUxSaVFwWUZ1QW01N3VxOExj?oc=5",
+      "local_life_hint": "模型服务供给稳定后，商家 AI 素材工具的可用性提升，销售可强调“稳定出片”作为卖点。"
+    },
+    {
+      "title": "抖音月均处置色情低俗内容 38.2 万条，AI 违规成新重点",
+      "explanation": "抖音披露 2026 年以来月均处置涉色情低俗内容 38.2 万条，并特别提到挖掘 AI 生成低俗内容等新型违规，升级风险识别与处置。平台治理正从人工违规扩展到 AI 生成内容识别。",
+      "analysis_points": [
+        "治理变化：AI 生成低俗内容成为新型违规重点，平台识别能力同步升级。",
+        "对广告主价值：AI 素材若触碰低俗边界将被快速拦截，商家需在生成环节就做合规约束。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/040/659.htm",
+      "local_life_hint": "本地生活商家用 AI 生成人物类素材时需规避低俗风险，销售可提供合规素材清单降低驳回率。"
     }
   ],
   "mode": "ai"
