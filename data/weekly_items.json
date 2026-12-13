@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T22:39:09.818836+00:00",
+  "generated_at": "2026-12-13T15:01:19.357544+00:00",
   "week_range": "12.07-12.13",
   "date_display": "12.07 - 12.13",
-  "editorial_summary": "本周共汇总 53 条 AI 商业要闻，其中高影响 10 条。本周主线包括：梁汝波兼任大模型负责人，字节AI决策链收拢；阿里HappyWan对标Seedance，单价打到三成；梁汝波亲抓Seed大模型，字节组织大调整；90后支颖接手剪映CapCut，张楠退居顾问；火山引擎上线知识视频Agent，0.5元一分钟。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "editorial_summary": "本周共汇总 54 条 AI 商业要闻，其中高影响 10 条。本周主线包括：梁汝波兼任大模型负责人，字节AI决策链收拢；阿里HappyWan对标Seedance，单价打到三成；梁汝波亲抓Seed大模型，字节组织大调整；90后支颖接手剪映CapCut，张楠退居顾问；火山引擎上线知识视频Agent，0.5元一分钟。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "阿里HappyWan对标Seedance，单价打到三成",
@@ -11,17 +11,17 @@
     ],
     "opinions": [
       "字节自研芯片Ada量产，算力自主提速",
-      "字节重回中台化，AI进入系统战阶段",
-      "HappyWan低价长视频搅动API价格战"
+      "奥尔特曼称小团队配智能体集群预示未来经济形态",
+      "字节AGI押注：不抄近路也不抱幻想"
     ],
     "ecosystem": [
-      "字节40亿美元巴西数据中心项目，拉美算力扩张",
+      "字节400亿美元巴西数据中心项目落地",
       "金茂与火山引擎合作，推进AI应用与会员互通",
       "华夏文化科技与火山引擎签策略合作框架"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（25 条），高影响条目占比约 19%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（27 条），高影响条目占比约 19%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "算力与基础设施投入持续加码，芯片/云侧的博弈直接影响上层模型与应用的成本曲线。",
@@ -46,7 +46,7 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把语音合成扩到千种音色百种语言、即梦开放多模型货架、视频生成单价被对手压到0.6元/秒，这三件事共同改写了外投素材的生产成本结构：配音、出片、选型都从人工与单一模型转向批量与多模型比价。",
-  "total_items": 53,
+  "total_items": 54,
   "high_count": 10,
   "items": [
     {
@@ -148,46 +148,46 @@
       "local_life_hint": "中台化后模型能力复用变快，外投团队可减少自建AI能力的重复投入，优先接入平台侧统一能力。"
     },
     {
-      "title": "字节重回中台化，AI进入系统战阶段",
-      "explanation": "多家媒体将字节此轮调整概括为「重回中台化」：把分散在各业务的AI能力收拢成统一中台，用组织效率换模型转化率。报道认为AI竞争已从单点模型比拼进入系统战，考验的是算力调度与组织协同。",
+      "title": "字节启动60亿美元回购，估值约4000亿美元",
+      "explanation": "字节计划以约4000亿美元估值启动60亿美元股份回购，估值一年上涨约20%。在AI投入高企的阶段仍能大额回购，说明其现金流足以同时支撑模型军备竞赛与股东回报，是判断字节AI商业化底气的关键财务信号。",
       "analysis_points": [
-        "能力形态从「业务各自采购/自研模型」变成「中台统一供给」，重复建设被削减，模型复用率提升。",
-        "对依赖字节AI能力的广告主，中台化意味着跨产品（豆包/即梦/剪映）的模型能力更一致，跨端投放的素材适配成本下降。"
+        "事件本身：字节以约4000亿美元估值回购约60亿美元股份，估值同比提升约20%，属于一级市场少见的“高估值+大额回购”组合。",
+        "对广告主的意义：估值与现金流稳健意味着豆包、即梦、火山引擎等AI产品的补贴与迭代节奏不会因资金收紧而中断，广告主可放心把AI创意纳入中长期投放预算。"
       ],
       "category": "大厂动向",
-      "type": "opinion",
+      "type": "fact",
       "impact": "high",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FdlRad1dqWW90MDdqMUJqS1c3R2FOelN5czdoYzdMck9FWkNJeGdWYXhaclZCbThybTdwTFRsSUVuMUJNUHBPdWNKODdpZw?oc=5",
-      "local_life_hint": "跨端模型能力统一后，同一套商家素材可更快适配抖音信息流、搜索、本地生活多个场景，减少重复制作。"
+      "source": "investingLive",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0Y5QXNJd1N6TmpWRDhteGNrUFRmT2c2WFJmeTFJMUM5UFZfdzBEeXlwcVFobnRzZ3RpMHBTeDlHSlJ3ZmVTOFVtdHNZSm9iaXkteFJPX1BEcGpPdFdGR3NINGZuYUtFUTlIeV81dklUdjNCYzlDbGk2UlNTSFFMNVJINFBPNWh0aU00czJuWEVJeGdvcWI2cGZwZ2dCbjRNUmpMYTRJS2hXMWRKLUp5SldCSHg?oc=5",
+      "local_life_hint": "资金稳健意味着字节系AI投放产品短期不会因预算收缩而涨价或降补贴，本地生活商家可继续用豆包/即梦的低价AI素材做规模化测试。"
     },
     {
-      "title": "HappyWan低价长视频搅动API价格战",
-      "explanation": "阿里HappyWan以单次45秒生成、单价约为Seedance 2.5三成的规格切入市场，直接搅动视频模型API价格。报道认为价格与时长正取代榜单排名，成为客户选型的核心指标。",
+      "title": "字节400亿美元巴西数据中心项目落地",
+      "explanation": "字节在巴西推进规模约400亿美元的数据中心项目，成为拉美数据中心投资热潮的代表案例。这为其海外模型训练与TikTok电商、广告业务的本地化推理提供算力底座，也意味着字节把AI基础设施从国内扩展到全球节点。",
       "analysis_points": [
-        "竞争维度从「生成质量排名」转向「每秒成本+单条时长」，45秒长视频降低了短剧与营销片段的拼接成本。",
-        "对AI短剧和营销素材团队，单条成本下降意味着可以更低预算做A/B测试，快速筛出高转化素材。"
+        "能力变化：字节的算力布局从以国内为主，扩展到巴西这一拉美核心节点，覆盖训练与推理两类负载。",
+        "对出海广告主的意义：拉美本地算力可降低TikTok广告与电商的推理延迟与合规成本，做拉美市场的商家可提前布局本地化素材与投放节奏。"
       ],
-      "category": "生态动向",
-      "type": "opinion",
-      "impact": "high",
-      "source": "东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tcWNmaVFSZUtqV3BOTjJ2M19yVGpTdDYwRXQ4ZkxsNV9WUS1hRHRjM0c3RmJXUjFEZ1pGT3c3LTR6QXhLRGhscmxJbnYzSXREUEVmU1V1YzEycGxDbC1BY2NQd2lDdw?oc=5",
-      "local_life_hint": "长视频单条成本下降后，本地生活商家可批量生成15-45秒探店/菜品视频，摊薄单条制作成本。"
-    },
-    {
-      "title": "字节40亿美元巴西数据中心项目，拉美算力扩张",
-      "explanation": "报道字节在巴西推进约400亿美元规模的数据中心项目，凸显拉美数据中心建设热潮。算力基础设施的海外扩张，为TikTok等业务的AI能力提供本地支撑。",
-      "analysis_points": [
-        "基础设施从「依赖区域云」转向「自建海外数据中心」，降低跨境推理延迟与带宽成本。",
-        "对出海广告主，本地算力完善后，TikTok在拉美的AI推荐与素材生成能力有望提升，投放效率改善。"
-      ],
-      "category": "生态动向",
+      "category": "大厂动向",
       "type": "fact",
       "impact": "high",
       "source": "Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3drZF9qeE4ydmlFNml2T0RzLUJJdHlSUEdaVmxkdWhkV01VLXlMcWp5UjFhMUNVbzJzbGpzVEpXMzZqLU9fTnNNQ1BmT09ENFdVSVY1SmNuZUNQcnVnVjVtZEljVkpMUUhaZEtOSHdxYk0xaWJHSkRhRUQ2cm8teE9VN1FwdXFJTlRPOFJWbGd4bmw5SUdvaUlJU2N3bjRRNWViaGJyRjhXRzZIQm1MVnln?oc=5",
-      "local_life_hint": "出海本地生活/电商投放可关注拉美市场算力完善后的素材本地化与投放效率提升。"
+      "local_life_hint": "拉美算力节点落地后，面向拉美市场的本地生活与电商广告可减少跨境推理成本，适合提前测试本地化AI素材。"
+    },
+    {
+      "title": "豆包国内月活1.72亿，海外Dola下载破1.2亿",
+      "explanation": "豆包国内月活达1.72亿，海外产品Dola下载量突破1.2亿，形成国内与海外双线增长。规模入口已经成型，为豆包的商业化（会员、电商导流、企业服务）提供了可观的用户基数。",
+      "analysis_points": [
+        "规模数据：国内月活1.72亿、海外下载1.2亿，说明豆包已从尝鲜工具变成高频入口。",
+        "对商家的价值：亿级月活意味着豆包内的推荐位、AI问答导流具备触达本地生活用户的潜力，可关注其后续开放的商业化入口。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "全球矿产资源网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LeVZVN3JNWEd6MVlnNFdzMUpqcWo3QV9lM0h0XzVKeW9Hd1JpSG80U0pjXzV1QzI1ei0xa2R2bEdQeG9zTE52d25zMlA?oc=5",
+      "local_life_hint": "豆包亿级月活是潜在的本地生活导流入口，商家可提前准备适配AI问答场景的门店信息与优惠话术。"
     },
     {
       "title": "TikTok四亿美元和解金被曝三亿挪作政府工程",
@@ -680,116 +680,130 @@
       "local_life_hint": "本地生活营销素材可优先用AI视频做小预算测试，验证转化后再放量。"
     },
     {
-      "title": "TikTok Shop美妆生意持续爆发",
-      "explanation": "WWD报道TikTok Shop美妆品类生意持续爆发，成为平台增长最快的品类之一。美妆的高毛利与强演示属性，使其天然适配短视频与直播带货。",
-      "analysis_points": [
-        "品类结构上，美妆从「补充品类」变成「增长引擎」，高毛利支撑更高的达人佣金与投流预算。",
-        "对商家，美妆的成功路径（达人测评+直播演示+高佣分销）可迁移到本地生活的高毛利服务品类。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "WWD",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
-      "local_life_hint": "本地生活高毛利品类（美容、美甲、健身）可借鉴美妆打法，用达人演示+高佣分销撬动到店转化。"
-    },
-    {
-      "title": "剪映系换帅，95后曾妍扩权加速业务与模型融合",
-      "explanation": "剪映系完成换帅，95后曾妍扩权，张楠退居幕后。报道认为这是字节加速业务与模型融合的信号，剪映/CapCut将更紧密对接Seed模型能力。",
-      "analysis_points": [
-        "管理架构从「资深高管掌舵」转向「年轻管理者+模型团队协同」，产品迭代节奏有望加快。",
-        "对内容创作者与商家，剪映与模型的深度绑定意味着AI剪辑、AI成片功能更新更快，素材生产效率提升。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "新浪新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vbGtCREZTdFdpdWQyUnROM1hPN284X0F4SHVMLVV1cUwyMkJvdHRTWTVEOEFvWmxXMkJPTUt0UmhPR1hvMkE3VllOeTBUWFNONzZZem8zUS1GdFp3SkJWR2piVQ?oc=5",
-      "local_life_hint": "剪映AI成片能力若加速迭代，商家可用更低人力成本批量产出探店/菜品短视频。"
-    },
-    {
       "title": "创维把豆包大模型做进客厅AIOS",
-      "explanation": "创维将豆包大模型集成进客厅AIOS，覆盖找剧、陪孩子创作等场景。豆包从手机向家庭大屏延伸，争夺客厅这一家庭共享入口。",
+      "explanation": "创维将豆包大模型接入客厅AIOS，覆盖找剧、陪孩子创作等家庭场景。豆包从手机App延伸到家庭大屏，意味着其入口从个人设备扩展到家庭共享终端，为家庭场景的商业化打开空间。",
       "analysis_points": [
-        "场景从「个人手机」扩展到「家庭客厅大屏」，语音+创作成为电视AIOS的核心卖点。",
-        "对广告主，客厅大屏是家庭消费决策场景，AIOS若形成使用习惯，可承载家庭类服务的推荐分发。"
+        "场景变化：豆包从手机端进入电视AIOS，承担找剧与亲子创作等家庭任务。",
+        "对商家的价值：家庭大屏适合做本地亲子、教育、餐饮套餐的家庭场景投放，可关注电视端AI推荐位的商业化开放。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
       "source": "投资界",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43WDB1OXZjcTdYQkdlTFhzWFZxUDFLMW1oRndWNnpOQnN4dV9NT3RoRjB1eGxvR1phV2kwMmRfWTJ4TFMtdFppcDAxRVJ1LVktcmpCaEVHVnM?oc=5",
-      "local_life_hint": "家庭大屏入口若跑通，亲子、家庭聚餐等本地生活场景可尝试大屏推荐分发。"
+      "local_life_hint": "家庭大屏是亲子与家庭聚餐场景的入口，本地餐饮、亲子乐园可提前布局电视端AI推荐素材。"
     },
     {
-      "title": "豆包死磕10万亿，入口与规模之争",
-      "explanation": "36氪报道豆包在「10万亿」量级上持续投入，反映字节对豆包规模与调用量的高目标。规模背后是算力成本与商业化变现的双重压力。",
+      "title": "字节AI教育转向“课堂”，工具退场",
+      "explanation": "字节系AI教育产品调整阵型，从单点工具转向课堂场景，强调教学流程内的深度嵌入。这反映字节在教育赛道放弃纯工具思路，转向更难被替代的场景化产品。",
       "analysis_points": [
-        "目标从「做一款好用的AI助手」升级为「撑起十万亿级调用规模」，对算力调度与成本控制提出更高要求。",
-        "对商业化团队，规模扩大意味着模型调用单价有下降空间，AI素材生产的边际成本有望继续走低。"
+        "产品变化：AI教育从独立工具转向嵌入课堂的教学产品，强调场景闭环而非单点功能。",
+        "对商家的启示：教育类本地机构可关注字节课堂产品的合作入口，把课程体验与AI工具结合做转化。"
       ],
-      "category": "观点与深度",
-      "type": "opinion",
+      "category": "大厂动向",
+      "type": "fact",
       "impact": "medium",
       "source": "36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UMXE3X0dvcW9xS21Sc0Nna3VxNy1aLXdTMzNzR1g4MEhpcWJUVE90MlhOd2g0TE9lRWZ0Z29pUTljOXE3OUZON2kwTkZKZw?oc=5",
-      "local_life_hint": "调用规模上去后单价下行，商家批量生成AI素材的成本会进一步摊薄。"
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TVXljRzFpZHJLTHUxMmNUSVZSX2xxaTFQM0J1Y3FtNUJPdktrMHNDOVpIeVU2eFFrcVNmaXFyYnBrZ1o5ZHBBdmVZM2ZaQQ?oc=5",
+      "local_life_hint": "本地教培机构可关注字节课堂类产品的合作位，把体验课与AI工具打包做获客。"
     },
     {
-      "title": "即梦不能曲线救火山，创作平台与云的关系待解",
-      "explanation": "报道分析即梦作为创作平台难以「曲线拯救」火山引擎的模型分发，指出创作端流量与云API客户是两套逻辑，不能简单互相导流。",
+      "title": "即梦难单独“救”火山，视频商业化仍在API",
+      "explanation": "分析指出即梦作为创作端产品，难以单独承担火山引擎视频模型的商业化重任，真正的收入战场仍在API与企业客户。这提示字节AI视频的商业化路径是“C端引流+API变现”双轨，而非单靠创作工具。",
       "analysis_points": [
-        "认知从「创作平台能给云带客户」修正为「C端创作流量≠B端API采购」，两条商业化路径需分开设计。",
-        "对广告主，这意味着即梦的C端工具属性更强，适合做素材生产，而大规模API调用仍需走火山引擎采购。"
+        "路径判断：即梦负责创作者生态与素材供给，火山引擎API负责企业级变现，两者分工明确。",
+        "对广告主的意义：企业级视频生成需求应直接对接火山引擎API，而非依赖创作端产品，可获得更稳定的批量能力。"
       ],
       "category": "观点与深度",
       "type": "opinion",
       "impact": "medium",
       "source": "ThePaper.cn",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nT29HYlNLdURqb2pmTXJFUFdhaF9BVktvN3hnVDFQOE04UW5RVnBWRUQ5QU5USVlhekFNekxtU0VMb2FfZzZRM2l6aERLelh3UGhSUHplT21Ycm92YXloNQ?oc=5",
-      "local_life_hint": "商家选型时应区分：即梦适合小批量试片，规模化出片走火山API更划算。"
+      "local_life_hint": "需要批量视频素材的本地生活商家应优先走火山引擎API而非创作端工具，以获得稳定产能与批量折扣。"
     },
     {
-      "title": "LibTV复刻即梦模式，创作工具生态外溢",
-      "explanation": "报道LibTV以「1:1复刻」方式借鉴即梦的产品模式，说明即梦的AI创作工具形态正在被外部平台模仿，形成工具生态外溢。",
+      "title": "豆包死磕“10万亿”，规模野心浮出水面",
+      "explanation": "报道称豆包把目标指向“10万亿”量级的token或调用规模，显示其商业化思路是以极低单价换取海量调用。规模优先的策略会持续压低AI使用成本，也会加剧与同行在价格上的竞争。",
       "analysis_points": [
-        "产品形态从「即梦独有」变成「可被复刻的通用范式」，AI创作工具的进入门槛在降低。",
-        "对商家，工具供给增多意味着AI素材生产的选择更多、价格更卷，可货比三家压低制作成本。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQnFmTmpsbXRnc1VQdmNaU0dtVEIxSHdPczc2VTd1Ui1sSU1zOHE5X1BDVVhZLVdwVS11TnA1WUMyNVhSNC1uS0d1OEZPTXRxWV9raTN3?oc=5",
-      "local_life_hint": "AI创作工具供给变多，商家做素材外包时可对比多家报价，压低单条成本。"
-    },
-    {
-      "title": "视频模型攻防战：Seedance如何接招低价突袭",
-      "explanation": "报道梳理视频模型赛道的攻防态势：HappyWan以低价长视频突袭，Seedance需在价格、时长与稳定性上正面接招。竞争焦点从技术榜单转向商业性价比。",
-      "analysis_points": [
-        "竞争逻辑从「谁生成质量高」转向「谁的单位时长成本低且稳定」，客户用钱包投票。",
-        "对采购方，攻防战期间是议价窗口，可借多家报价压低Seedance的批量调用价格。"
+        "战略取向：豆包以规模换生态，用低价把调用量做大，再通过生态变现。",
+        "对商家的价值：低价高量的模型供给意味着AI素材生成成本继续下探，商家可把更多创意环节交给模型批量试错。"
       ],
       "category": "观点与深度",
       "type": "opinion",
       "impact": "medium",
-      "source": "Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbVdaWVRscUFEZlRjanp0T0c3TGYxRzUyalIzbXNxYmpqbEpwdVNCQklWZTIybElqX3NTTmY0aG9KUEkxSzhpenRlQjFxMVZxaE45eGZzaGljRmVHOG9OUk9WcjEwYmZIUHdlRFg1STdlVEh1aE1FWXFhN0lzTWU1YUgxRmV0Wk1m?oc=5",
-      "local_life_hint": "趁价格战窗口，本地生活商家可与服务商谈AI视频批量出片的年度框架价。"
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UMXE3X0dvcW9xS21Sc0Nna3VxNy1aLXdTMzNzR1g4MEhpcWJUVE90MlhOd2g0TE9lRWZ0Z29pUTljOXE3OUZON2kwTkZKZw?oc=5",
+      "local_life_hint": "模型调用成本持续下探，本地生活商家可把短视频脚本、口播、字幕等环节全部交给AI批量生成再人工筛选。"
     },
     {
-      "title": "豆包大模型接入Cursor引发开发者讨论",
-      "explanation": "豆包大模型接入Cursor编程工具引发开发者讨论，反映字节模型正通过第三方IDE扩大开发者触达。模型竞争从C端助手延伸到开发者工作流。",
+      "title": "AI进入系统战：字节收权，集中火力",
+      "explanation": "分析认为AI竞争已从单点产品进入系统战阶段，字节选择收权集中、阿里选择合线整合，两种路径都在解决“资源分散打不过集中投入”的问题。字节收权的核心是把算力与模型能力集中到统一底座。",
       "analysis_points": [
-        "触达渠道从「自家App」扩展到「第三方IDE」，开发者可在熟悉工具内直接调用豆包模型。",
-        "对技术型广告团队，模型进入开发工作流意味着可更快自建投放工具与素材自动化脚本。"
+        "竞争逻辑：AI竞争从产品层转向组织与算力层的系统战，收权是为了提升算力换智能的效率。",
+        "对广告主的意义：组织集中后字节系AI产品的迭代会更统一，跨产品投放的接口与素材规范有望趋于一致。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGQnpyY0R5SnBvbU1acnN2djk0NzhaY0NVNTV6Tk5pWVVHemZHM0hlNTM0RktQOXI2NjdlOElxRDk3QzUzbVFjWm5YQWNFMjl1d2w1VERVbDhDODRReGFVZg?oc=5",
+      "local_life_hint": "跨产品投放的接口趋于统一后，本地生活商家可用一套素材在豆包、剪映、即梦多端复用，降低制作成本。"
+    },
+    {
+      "title": "梁汝波捶碎字节AI部门墙",
+      "explanation": "报道称梁汝波通过组织调整打破字节AI各业务之间的部门墙，把模型、算力与产品团队拉到同一决策链下。部门墙的拆除意味着资源调度更快，但也对跨团队协作提出更高要求。",
+      "analysis_points": [
+        "组织变化：AI相关团队从各自为战转为统一调度，减少重复投入与内部竞争。",
+        "对商家的价值：内部协同提升后，AI功能的发布节奏会更快，商家可更早用上新能力做投放测试。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uYS1iSmdVbFZWNlNQWlBJRDlCZVNDOFdHWW5HcmN5S3lUMjE5TEViN0hJaVlDTEdUeFBzSkZzb0tUZGNvUTFqUDQ2VHJodw?oc=5",
+      "local_life_hint": "新AI能力发布节奏加快，本地生活商家可建立“新功能-素材测试”快速响应机制，抢先用新能力做投放。"
+    },
+    {
+      "title": "行云科技联手华为昇腾与火山引擎做算力出海",
+      "explanation": "行云科技与华为昇腾、火山引擎合作共建算力生态，探索token出海新范式。火山引擎在其中承担模型与推理服务角色，算力生态从单一厂商走向多方联合，为出海企业提供一体化算力与模型方案。",
+      "analysis_points": [
+        "合作模式：火山引擎提供模型与推理能力，昇腾提供算力硬件，行云做集成，形成算力+模型+服务的组合。",
+        "对出海商家的价值：一体化方案可降低出海业务的算力与模型采购复杂度，适合有海外投放需求的商家打包采购。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yMS00Z0lBa3R5dGUxUmxHR3JLT1dmQ1kyU1lVTlV0OW1uUzBGVGhnRHZYM0RlSUhXdHk2aUhKMzkzaEcxaXZIZHREYXJfRVZHOVh3Nk5uNzdoOHNvdmZWdjJqQQ?oc=5",
+      "local_life_hint": "有出海投放需求的商家可关注算力+模型打包方案，降低海外AI素材生产的采购与集成成本。"
+    },
+    {
+      "title": "风语筑出席2026火山引擎原动力大会",
+      "explanation": "风语筑受邀出席2026火山引擎原动力大会，显示火山引擎正通过行业大会扩展生态伙伴，把模型能力对接到数字展示、文旅等垂直场景。大会是火山引擎对外输出行业解决方案的重要窗口。",
+      "analysis_points": [
+        "生态动作：火山引擎以大会形式聚合垂直行业伙伴，把模型能力打包成行业方案输出。",
+        "对商家的价值：文旅、展陈类本地场景可关注火山引擎的行业方案，探索AI互动内容与到店体验结合。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNV01zWFY2a0ZkTDlxQVM4TGZUQ2QzU2FkQnloNUZvWFFUNkdIb29TdWlvREVjS09wZnZpdHZwd3NzeUhxZzhXaTBkVzU1SVFUZ0NGTjZDcEJnNjNWMUoxcW1R?oc=5",
+      "local_life_hint": "文旅与展陈类本地商家可关注火山引擎行业方案，把AI互动内容做成到店体验卖点。"
+    },
+    {
+      "title": "豆包大模型上车品牌与座舱能力全梳理",
+      "explanation": "报道系统梳理了使用豆包大模型的车企品牌与座舱能力，显示豆包在车机场景已形成规模化上车。车机正成为豆包除手机外最重要的落地终端之一，为语音交互与场景服务提供稳定入口。",
+      "analysis_points": [
+        "落地规模：豆包已覆盖多家车企座舱，形成从语音助手到场景服务的完整能力矩阵。",
+        "对商家的价值：车机场景适合做导航到店、语音领券等本地服务分发，商家可关注车企与豆包的合作入口。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "low",
-      "source": "CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43aHh2RnBYQTNaVG1pNHF4bW1SOVJreDFkM1RhWG42WGVSeWc4Y1NGazNqcTZfQ3hYSlpuNjZULWFpUkVDYzZSYTlwaV9vS0hHSWMycnZ0VzdNTlBJZ0E?oc=5",
-      "local_life_hint": "投放团队可用接入豆包的编程工具自建素材批处理脚本，降低人工成本。"
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EOGVETDRnLXozcXZzV19fZDNzNWlLTWFFYnk1WmRVV2tUS05LYzh3ZFF5cEdSUDRJZm1mYmo2Y01TQkVTSVd0ZkdJaU55UFN3WDlWWUk5WHFfNjg?oc=5",
+      "local_life_hint": "车机语音是到店导航与领券的潜在入口，本地商家可关注车企与豆包合作中的本地服务分发位。"
     }
   ],
   "mode": "ai"
