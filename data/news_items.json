@@ -1,253 +1,183 @@
 {
-  "generated_at": "2026-12-15T02:31:41.085263+00:00",
-  "date_display": "2026年12月15日",
-  "date_short": "2026-12-15",
-  "weekday": "周二",
-  "editorial_summary": "今天字节系AI商业化呈现三条主线：一是Seed3D 3.0与豆包2.2 Preview、Seedance新版三连发，3D生成进入组件级精修与4K/8K细节阶段，为电商、本地生活素材生产打开新入口；二是豆包手机助手系统级智能体服务下线，暴露AI手机在第三方App权限上的生态墙，字节选择收缩而非硬闯，短期对C端入口叙事是利空；三是TikTok Shop黑五创作者带货破10亿美元、美国商家销售额同比增84%，证明内容电商与达人分销仍是字节最成熟的商业化引擎。叠加SK海力士内存长约锁定至2035年，字节在算力与内容两端同时加固护城河。",
+  "generated_at": "2026-12-15T20:55:53.504156+00:00",
+  "date_display": "2026年12月16日",
+  "date_short": "2026-12-16",
+  "weekday": "周三",
+  "editorial_summary": "今天字节系AI商业化的主线是「组织收权+视频模型攻防+生态扩张」三线并进。梁汝波亲自接管Seed并推动产品技术职能化管理，意味着大模型研发与商业化之间的传导链条被压缩，Seedance、即梦等视频能力将更快对接广告与电商场景。与此同时，阿里HappyWan以45秒长视频和低价搅动API市场，火山引擎公开否认「二选一」并强调Seedance新版本无首发权无折扣，说明视频模型竞争已从参数比拼转向定价、成片效率与算力分配的综合博弈。生态侧，TikTok Shop黑五创作者带货破10亿美元、TikTok Creator Next变现体系升级、火山引擎与中信建投及杨浦区落地行业与区域合作，显示字节正把AI能力嵌入交易与产业带。对广告销售而言，视频生成成本下降与创作者变现工具完善，是本地生活外投素材供给和达人合作的两条直接增量。",
   "overview": {
     "new_products": [
-      "字节Seed发布Seed3D 3.0，支持组件级精修与4K/8K细节输出，把AI 3D建模从整体生成推进到可拆分部件级编辑，面向电商商品建模、游戏与影视资产制作人群。",
-      "豆包2.2 Preview悄然上线，Seedance新版在路上，字节形成3D、语言、视频三线并进的模型矩阵，视频生成继续向更长时长与更高一致性迭代。",
-      "火山引擎为PICO注入AI画质增强引擎，把超高清画质增强能力嵌入XR硬件侧，面向VR内容与沉浸式营销场景。"
+      "字节跳动更新豆包iOS 16.2.0版本并更换新版3D头像Logo，面部轮廓更柔和、发丝与围巾织物纹理更清晰，属于品牌视觉升级而非功能迭代，意在强化豆包作为C端AI入口的辨识度与亲和力。",
+      "TikTok推出Creator Next创作者变现体系，整合打赏、品牌合作、联盟带货等多元收入工具，面向中腰部创作者降低变现门槛，为TikTok Shop的内容电商供给扩容。",
+      "火山引擎为PICO注入AI画质增强能力，通过超分与画质修复算法提升VR内容清晰度，解决硬件分辨率就位但内容画质跟不上的短板，利好VR广告与沉浸式内容投放。"
     ],
     "opinions": [
-      "有分析认为豆包手机助手系统级智能体下线，说明AI手机撞上第三方App权限的生态墙，屏幕接管式Agent在商业与合规上难跑通，行业需转向App内嵌式合作。",
-      "针对火山引擎要求客户二选一的传闻，火山引擎公开辟谣，反映AI视频API价格战下平台对首发权与客户排他的敏感度上升。",
-      "有评测将Coze与LangGraph、Dify等六大Agent框架横向对比，认为扣子在低代码搭建与生态集成上更偏商业化落地，适合非技术团队快速上线。"
+      "业内认为Seedance终遇强劲对手：阿里HappyWan以45秒直出和低价策略切入，竞争焦点从单条视频质量转向长叙事成片效率、API定价与算力分配，字节需在Seedance 2.6上给出价格与时长回应。",
+      "有分析指出字节此次组织调整本质是「AI时代没有分封制」，梁汝波直管Seed、90后支颖接手剪映CapCut，反映字节用组织收权换取模型到产品的转化效率，而非继续放权给业务线各自为战。",
+      "针对「火山引擎要求客户二选一」的传闻，火山引擎回应未发布相关通知且Seedance新版本无首发权无折扣，观点认为这是视频模型API价格战背景下的渠道博弈，平台正用首发权益与折扣作为绑定客户的筹码。"
     ],
     "ecosystem": [
-      "字节与阿里、腾讯被曝寻求与SK海力士签订至2035年的内存长约，AI算力军备竞赛从GPU延伸到存储供应链，长期锁定成本成为头部厂商共同选择。",
-      "AI视频API进入价格与时长双维度竞争，平台通过首发权、排他条款争夺创作者与客户，商业化重心仍在API与企业侧。",
-      "AI手机系统级Agent因权限受阻集体降温，生态从“接管屏幕”转向“App内合作”，第三方应用的话语权上升。"
+      "视频大模型API市场进入价格与时长双维度竞争：阿里HappyWan以45秒长视频和低价搅局，火山引擎以辟谣和Seedance新版本应对，模型平台与创作平台之间的首发权、折扣权成为新的渠道谈判焦点。",
+      "字节AI能力加速向产业与区域渗透：火山引擎与中信建投共建「信谛听」投研平台、与杨浦区签约「燎原社区」提供2亿元Token与千企补贴，显示云厂商正用Token补贴和行业解决方案抢占B端入口。",
+      "TikTok电商生态持续扩容：黑五期间创作者带货贡献10亿美元销售额，Creator Next变现工具上线、加拿大站定档2027年，内容电商的达人分销体系正在成为字节海外商业化的重要基础设施。"
     ]
   },
   "category_summaries": {
-    "大厂动向": "字节今天在模型侧三连发，Seed3D 3.0主打组件级精修与4K/8K细节，豆包2.2 Preview与Seedance新版同步推进，模型矩阵继续加密；同时在硬件侧收缩，豆包手机助手系统级智能体服务下线并公布补偿方案，反映AI手机在第三方权限上的现实阻力。TikTok Shop黑五数据亮眼，创作者带货破10亿美元、美国商家销售额同比增84%，内容电商仍是字节最稳的商业化引擎。",
-    "初创动向": "今日字节系初创相关资讯有限，主要看点为扣子Coze在Agent框架横评中被列为六大主流方案之一，与LangGraph、Dify同台比较，显示其低代码搭建与生态集成能力在商业化落地场景中具备竞争力。",
-    "生态动向": "字节与阿里、腾讯被曝寻求SK海力士内存长约至2035年，算力供应链锁定成为头部厂商共同动作；火山引擎为PICO提供AI画质增强，显示其能力正从云侧向XR硬件侧延伸；火山引擎辟谣“二选一”传闻，折射AI视频API竞争进入首发权与客户排他阶段。",
-    "观点与深度": "围绕豆包手机助手系统级智能体下线，多家媒体给出“AI手机撞上生态墙”“智能体手机难跑通”的判断，核心论据是第三方App拒绝开放权限导致屏幕接管式Agent无法闭环；另有观点认为字节收缩系统级Agent是务实止损，转向App内合作更可持续。"
+    "大厂动向": "字节本周最重动作是组织收权：梁汝波亲自担任Seed负责人、多位高管换位，90后支颖接手剪映CapCut，产品技术职能化管理同步推进，目标是压缩模型研发到商业化的传导链条。产品侧豆包更新3D头像强化C端入口辨识度，火山引擎则为PICO注入AI画质增强能力，把模型能力落到硬件与内容场景。",
+    "初创动向": "字节生态内的创业者正借AI复制「抖音式」平台机会，有团队用AI搭建游戏行业的「抖音」，说明字节系流量与工具外溢正在催生新的垂直平台创业。整体看，初创侧更多围绕字节生态做应用层创新，而非独立底层模型竞争。",
+    "生态动向": "火山引擎B端合作密集落地：与中信建投发布「信谛听」AI智数平台、与杨浦区签约「燎原社区」提供2亿元Token和千企补贴，云厂商正用Token补贴+行业方案抢占产业带入口。海外侧TikTok Shop黑五创作者带货破10亿美元、Creator Next变现体系上线、加拿大站定档2027年，内容电商达人分销基础设施持续加厚。",
+    "观点与深度": "围绕视频模型的攻防讨论升温：业内认为HappyWan的45秒直出与低价让Seedance遇到真正对手，竞争焦点转向定价、成片效率与算力分配；火山引擎则否认「二选一」并强调Seedance新版本无首发权无折扣。组织层面，多篇分析把字节收权解读为「AI时代没有分封制」，用组织效率换模型转化率。"
   },
   "local_life_insights": [
     {
-      "base": "字节Seed3D 3.0把AI 3D生成从整体建模升级为组件级精修并支持4K/8K细节输出，3D素材生产从“概念稿”走向“可交付资产”。",
-      "borrow": "外投团队可评估用3D生成替代部分商品与门店实拍素材，把菜品、门店空间做成可复用3D资产，降低素材制作与迭代成本，并在投放中测试3D素材的点击与转化表现。"
+      "base": "火山引擎明确Seedance新版本不设首发权、不给折扣，视频模型API从「首发权+折扣绑定客户」转为「以模型能力本身竞争」，同时阿里HappyWan以45秒长视频和低价搅局，视频生成API进入价格与时长双维度竞争。",
+      "borrow": "外投团队可把视频素材生成从单一模型锁定改为多模型比价机制，按「时长×单价×成片率」建立素材成本模型，在长视频剧情化种草与短视频批量投放之间做预算分配，避免被单一供应商的折扣政策绑架。"
     },
     {
-      "base": "火山引擎为PICO注入AI画质增强引擎，把超高清画质增强从云端下沉到XR硬件侧，低码率也能获得高画质。",
-      "borrow": "外投团队在做VR看房、沉浸式门店等素材时，可关注AI画质增强带来的制作与传输成本下降，用更低成本产出高画质沉浸式素材。"
+      "base": "即梦AI的产品方向从「一次性文生视频」转向「可局部修改、可迭代编辑的视频工作流」，目标是让视频像文档一样被反复修改。",
+      "borrow": "外投团队可把素材生产流程从「一次生成、整条重做」改为「生成底稿+局部替换」：门店画面、价格标签、活动信息做成可替换模块，同一底稿快速衍生多版本做A/B测试，显著降低素材返工与审核成本。"
     },
     {
-      "base": "字节与阿里、腾讯寻求SK海力士内存长约至2035年，头部厂商用长期协议锁定存储供应与成本。",
-      "borrow": "外投团队在采购视频与3D生成API时，可参考头部厂商的长期锁定思路，与供应商谈年度框架价，把素材生成成本控制在可预期区间。"
+      "base": "TikTok Creator Next整合打赏、品牌合作、联盟带货等变现工具，叠加黑五创作者带货10亿美元、加拿大站按佣金分成，达人分销基础设施持续加厚。",
+      "borrow": "外投团队可把达人内容纳入投放素材池，用「达人原生内容+挂车/挂店」替代部分纯投流素材，并按佣金分成模式与中腰部达人做效果结算，降低前期素材制作与投流试错成本。"
     }
   ],
-  "insights_intro": "换个视角看，今天字节在3D生成、XR画质增强与存储长约上的底座改造，意味着外投素材的生产成本与画质上限正在被重写，投放团队可提前布局3D与沉浸式素材。",
-  "total_items": 14,
-  "new_vs_yesterday": 14,
-  "compare_date": "2026-12-14",
-  "high_count": 3,
+  "insights_intro": "换个视角看，今天字节系在视频模型定价权、可编辑视频工作流和达人分销基础设施上的底座改造，意味着外投的素材生产将从「整条重做」走向「模块化替换」，投放成本结构将从「纯投流」转向「达人内容+效果分成」。",
+  "total_items": 9,
+  "new_vs_yesterday": 9,
+  "compare_date": "2026-12-15",
+  "high_count": 0,
   "category_counts": {
-    "大厂动向": 7,
-    "观点与深度": 4,
+    "大厂动向": 4,
     "生态动向": 2,
-    "初创动向": 1
+    "初创动向": 1,
+    "观点与深度": 2
   },
   "items": [
     {
-      "title": "字节Seed3D 3.0发布：组件级精修与4K/8K细节",
-      "explanation": "字节Seed团队发布Seed3D 3.0，支持组件级精修与4K/8K细节输出，把AI 3D生成从整体建模推进到可拆分部件级编辑。对电商商品3D展示、游戏与影视资产制作是能力跃迁，也为本地生活商家做3D菜单、门店模型提供更低成本路径。",
+      "title": "豆包iOS更新换3D头像，C端AI入口强化品牌辨识",
+      "explanation": "豆包iOS端16.2.0版本更新并同步更换新版3D头像Logo，面部轮廓更柔和、发丝与围巾织物纹理更清晰，相关话题登上热搜。这是品牌视觉升级，意在强化豆包作为C端AI入口的亲和力。",
       "analysis_points": [
-        "能力变化：从整体生成3D模型升级为组件级精修，可对单个部件单独调整，并输出4K/8K高细节，模型可用性从“概念稿”向“可交付资产”靠拢。",
-        "商业价值：电商与本地生活商家可用更低成本生成商品3D展示、门店空间模型，减少实拍与建模外包费用，适合做菜单、菜品、门店环境的3D化素材。"
+        "产品变化：豆包Logo从扁平硬朗的2D风格升级为3D立体质感，保留棕色短发、红围巾等识别元素，整体更柔和亲切。",
+        "对商家/广告主的价值：豆包作为C端AI入口的品牌形象强化，有助于提升用户停留与信任度，为后续在豆包内做本地生活服务推荐与广告植入积累用户心智。"
       ],
       "category": "大厂动向",
       "type": "fact",
-      "impact": "high",
-      "source": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjlETWRNd0otN1pwdzh6eGhWRHdJZHJtTDF4aFZESUppLTRRNmMxMjFFRkR3SzlCcjdILXVVVzJtTDRGSmZOLTlzcmU1alg4ZHRXSDdxb3RtQkVxR1NVZUFiZlFvS2drQ3poS0dlTXpkNnFaeElCekRFV2RwRFhRODIwZFRMMGhKUjVkdEZzWTRmZw?oc=5",
-      "local_life_hint": "本地生活商家可用Seed3D生成菜品、门店3D素材，替代部分实拍，降低素材制作成本。"
+      "impact": "low",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/460.htm",
+      "local_life_hint": "豆包C端入口品牌强化，可关注其后续是否开放本地生活服务推荐位。"
     },
     {
-      "title": "字节AI三连发：Seed3D 3.0、豆包2.2 Preview、Seedance新版",
-      "explanation": "智东西报道字节AI三连发，Seed3D 3.0亮相、豆包2.2 Preview悄然上线、Seedance新版在路上，形成3D、语言、视频三线并进的模型矩阵。对广告主意味着字节可提供从文案到视频到3D素材的一站式生成能力，投放素材供给进一步丰富。",
+      "title": "TikTok Creator Next上线，创作者变现工具全面整合",
+      "explanation": "TikTok推出Creator Next创作者变现体系，整合打赏、品牌合作、联盟带货等多元收入工具，面向中腰部创作者降低变现门槛。这是TikTok Shop内容电商供给扩容的关键基础设施。",
       "analysis_points": [
-        "产品变化：字节同时推进3D生成、语言模型预览版与视频模型新版，模型矩阵从单点突破转向多模态协同，覆盖文本、图像、视频、3D四类素材生产。",
-        "商业价值：广告主可在巨量引擎体系内用一套模型能力完成多形态素材生产，降低跨平台采购与对接成本，提升素材迭代频率。"
+        "能力变化：创作者从分散使用多种变现工具变为在Creator Next统一入口管理打赏、品牌合作与联盟带货，变现路径更清晰、门槛更低。",
+        "对商家/广告主的价值：中腰部达人供给扩容意味着品牌可用更低成本做达人分销与种草，本地生活商家在海外市场可优先对接新入驻的中腰部创作者做探店内容。"
       ],
       "category": "大厂动向",
       "type": "fact",
-      "impact": "high",
-      "source": "智东西",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ONjAyYWZfUHV1NUdFeVJrNzVUQUREaFh0enNlblRva0NoRkcteDJTRU1PZ0otVlQ0MFZEbVBwWVgwTXdHaVVXbQ?oc=5",
-      "local_life_hint": "外投团队可关注字节多模态模型矩阵，评估一站式素材生产的对接可能。"
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，涉及两款努比亚机型",
-      "explanation": "豆包手机助手团队公告称因功能调整，于12月14日22时下线系统级智能体服务（含图形界面智能体），涉及努比亚M153与NaviX Ultra两款机型，豆包App与语音助手仍可正常使用，并公布补偿方案。这是字节AI手机路线的一次明显收缩。",
-      "analysis_points": [
-        "能力变化：系统级智能体从“接管屏幕、跨App操作”退回为App内功能，跨应用自动化能力被收回，AI手机的核心卖点被削弱。",
-        "商业价值：对依赖系统级Agent做跨App导流与交易的商业模式是利空，广告主与商家需重新评估AI手机作为流量入口的短期可行性。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1590684.htm",
-      "local_life_hint": "本地生活商家暂不宜把AI手机系统级Agent当作新流量入口押注，应观察后续App内合作形态。"
-    },
-    {
-      "title": "AI手机撞上生态墙：豆包手机助手下线系统级智能体",
-      "explanation": "财联社报道豆包手机助手下线系统级智能体服务，指出AI手机碰上“生态墙”，第三方App拒绝开放权限导致屏幕接管式Agent无法闭环。这解释了字节收缩的根因，也预示AI手机竞争将从系统级接管转向App内嵌合作。",
-      "analysis_points": [
-        "行业判断：系统级Agent的瓶颈不在模型能力而在第三方App权限，跨App操作需要应用方配合，单靠手机厂商难以推进。",
-        "商业价值：未来AI手机上的商业化更可能以App内嵌Agent、联合会员等形式落地，商家应关注与App方的合作入口而非系统级导流。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
       "impact": "medium",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PN2ZSSV9jNmROd3JlN0QwSzdrSWlMWUl2OWg5U0NnZkFxVTNTQWhyV0Z5OGhKLWJMWTdremFTZkRSYTJzdWJCbw?oc=5",
-      "local_life_hint": "商家可关注App内嵌Agent的合作形态，作为未来AI手机上的潜在投放入口。"
+      "source": "Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdlAwZ3VXSGpnRl82T1pjd3F6bkZkby1qOHBGV01MUTl2dTRpT2Znd0JSRFA3WkFiakZ0RGpOR0NNdGJfb3ZUOERYNmduZFFUNFNBNjFLR2RMVmF2?oc=5",
+      "local_life_hint": "中腰部达人供给扩容，海外本地生活商家可用更低成本做达人探店分销。"
     },
     {
-      "title": "字节与阿里腾讯寻求SK海力士内存长约至2035年",
-      "explanation": "KeyBanc研报称字节与阿里、腾讯正寻求与SK海力士签订至2035年的内存长约，锁定长期存储供应。AI算力军备竞赛从GPU延伸到存储，长期锁定成本成为头部厂商共同选择，也意味着字节大模型训练的算力投入具备长期规划。",
+      "title": "TikTok Shop定档加拿大2027，创作者按佣金分成",
+      "explanation": "TikTok Shop将加拿大站定档2027年，并采用创作者按佣金分成的模式。这是TikTok电商北美版图的进一步扩张，创作者分销体系被复制到新市场。",
       "analysis_points": [
-        "供应链变化：内存采购从现货转向长约锁定至2035年，头部厂商用长期协议对冲存储价格波动与供应风险。",
-        "商业价值：算力成本结构趋于稳定，有利于字节把模型训练与推理成本控制在可预期区间，为API与广告产品定价提供空间。"
+        "市场扩张：TikTok Shop从美国向加拿大延伸，2027年开站，创作者按佣金分成意味着平台用达人分销作为新市场冷启动的主要抓手。",
+        "对商家/广告主的价值：计划进入加拿大市场的品牌可提前布局达人招募与本地化内容，利用佣金分成模式降低前期投流成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXAycE02UVJXRzNwR3I5cHdIWW1MUmN2VTl3WXYtdnNNcFdGVFlNc2ZIUEhYRmtWcGpFbTUtVVBTTjhQZUNzVVp5c0h2ZmViSHZOVmZUUU9hY0NSb3BSRGp4c2ZDcWdnVUExYnptNjBURDFBLVBwYkZfUXE1VkRQbnlJbDJfdw?oc=5",
+      "local_life_hint": "计划进入加拿大市场的品牌可提前招募本地达人，用佣金分成降低冷启动投流成本。"
+    },
+    {
+      "title": "杨浦与火山引擎签约，燎原社区给2亿元Token补贴",
+      "explanation": "上海杨浦区与火山引擎签约共建「燎原社区」，提供2亿元Token、千企补贴与首年免租。这是火山引擎用Token补贴+区域政策抢占AI创业与产业带入口的典型打法。",
+      "analysis_points": [
+        "生态策略变化：火山引擎从单纯卖API转为「Token补贴+园区政策+企业补贴」组合拳，降低AI创业团队与中小企业的模型使用门槛。",
+        "对商家/广告主的价值：本地生活商家若在杨浦或相关园区，可申请Token补贴与免租政策，降低AI素材生成与智能客服的试错成本。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "medium",
-      "source": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQS0UycjZpUFlHVEV4NVM5NTdXNk1MZ3pOTXo5eFAzNDMya1QzaGJTTU84cDc1R1lZRDQtYndiZDlDbkZaa1l6aGFXdGltT0E0VVJ0V0FHcm5jeDVOLWZ2Rkc0ZlJXRDBRbjBrLXZfWldJLTF5UGFIS2tlLUs4SEJHZ1hkaWFzNVRtTzB2OTROMnpBTHpvVWw2T21Bb3pySEE5bDF4OWhZRnU2T1ByVTl5eE1fSV8xWk50ZElLM0hNa0hFSnJNMFdEbXZGcHpuSkxtOXpjNUFYWjI0bmNWaklzSzhrVWFMSlIxb1A5NldJeGhmWVZHR2MweVBtcUJMajFRSnhjSDYtaUg?oc=5",
-      "local_life_hint": ""
+      "source": "上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjZaa25kSnBsQS1GVm9rLVhOM0xEYmN3a3l3eGl6bkZOMTVyY3l1X09jbkNNZ3RGblBwN18wTVJpMUtkYzFDQjZ2QS1od3RTdlZYLUEtaW4tYXZfOFltYnh6OUlIR2VlTlc5NmJOSW1aTTNxN1NBMVZyS0p1Y1EzUnFQenlRdw?oc=5",
+      "local_life_hint": "园区内本地生活商家可申请Token补贴与免租，降低AI素材与客服试错成本。"
     },
     {
-      "title": "扣子Coze入选六大Agent框架横评",
-      "explanation": "CSDN自费横评LangGraph、Dify、Coze等六大Agent框架，扣子被列为主流方案之一。评测认为扣子在低代码搭建与生态集成上更偏商业化落地，适合非技术团队快速上线Agent应用。",
+      "title": "火山引擎与赛力斯AIVA联合定义车载AI体验",
+      "explanation": "赛力斯赛豆科技AIVA首款车型ME7将于12月21日开启盲订，其车载AI体验由火山引擎联合定义设计，输出豆包大模型与智能座舱技术，支持对话、扫码支付与影像记录。",
       "analysis_points": [
-        "产品定位：扣子以低代码可视化搭建见长，与LangGraph等偏开发者框架形成差异，降低Agent应用的上手门槛。",
-        "商业价值：商家与营销团队可用扣子快速搭建客服、导购、活动类Agent，减少对开发资源的依赖。"
+        "能力变化：豆包大模型从手机/App入口延伸到车载座舱，支持语音对话、扫码支付、影像记录等场景，AI助手开始承担车内交易与内容入口角色。",
+        "对商家/广告主的价值：车载场景的扫码支付与影像记录能力，为本地生活商家打开「车机端到店消费」的新触点，可关注车企合作中的本地服务推荐位。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/042/445.htm",
+      "local_life_hint": "车载扫码支付与影像记录为本地生活打开车机端到店消费新触点。"
+    },
+    {
+      "title": "字节生态创业者用AI打造游戏行业「抖音」",
+      "explanation": "字节生态内的创业者正利用AI搭建游戏行业的「抖音」平台，复制字节的内容分发与创作者生态模式。这反映字节系流量与工具外溢正在催生新的垂直平台创业机会。",
+      "analysis_points": [
+        "模式变化：创业者把字节「内容+算法分发+创作者激励」的范式迁移到游戏垂直领域，用AI降低内容生产与匹配成本。",
+        "对商家/广告主的价值：垂直内容平台兴起意味着新的流量入口与达人资源，本地生活商家可关注这类新兴平台是否开放本地商家入驻与投放位。"
       ],
       "category": "初创动向",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaUjBqVmlYVUF0VjltNTUxT0x1U1VwREFzR3YtYTlLbi1CRVNvaUo2Wk5GakR6NF9hWmdjMmxON1gtNlpvSlJwWVpxeEROM2ZEUUQ5SkJnS283STA3RmRR?oc=5",
-      "local_life_hint": "商家可用扣子低代码搭建导购与客服Agent，降低营销自动化门槛。"
+      "type": "fact",
+      "impact": "low",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Uc3NUemJ2dDVxTllacUhzYXpRX3lNcU1PX1ViV25JUENsV3F4OFRhUWtiZ0k1WklWVnVzeDktbEZGcnN3VV9zaFBpVUZEQ2lhb3NN?oc=5",
+      "local_life_hint": "新兴垂直内容平台若开放本地商家入驻，可作为新流量入口提前关注。"
     },
     {
-      "title": "ADC设立CapCut AI电影制作奖项类别",
-      "explanation": "ADC第106届年度大奖设立CapCut AI Filmmaking类别，把AI电影制作纳入专业创意奖项体系。这是剪映CapCut在专业创作者与品牌营销圈层获得认可的信号，有助于提升其在商业内容生产中的话语权。",
+      "title": "业内：Seedance终遇强劲对手，长叙事竞争刚开始",
+      "explanation": "业内评论认为阿里HappyWan的45秒直出与低价让Seedance遇到真正对手，竞争焦点从单条视频质量转向定价博弈、成片效率与算力分配，长叙事竞争才刚刚开始。",
       "analysis_points": [
-        "品牌变化：CapCut从工具型剪辑软件进入专业创意奖项体系，AI电影制作成为独立评奖类别，专业背书增强。",
-        "商业价值：品牌与代理商可借CapCut AI能力承接创意短片与广告片制作，降低对传统制作团队的依赖。"
+        "竞争格局变化：视频模型竞争从「谁画得更好」转向「谁能更长、更便宜、更快出片」，Seedance需要在时长与定价上给出回应。",
+        "对广告主/商家的价值：模型价格战与时长提升直接降低长视频素材的生成成本，商家可尝试用更长视频做剧情化种草与探店内容。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDSGlSQkZxcFQtbkNuenlVRDFQUnRvaGhCZEp3aHpheWxGZlVNdGJqVFEyeVNhVFctanp5bkphWjBLOVlHcGMxQWFhQU1GZTRFMEwtc0k3ZmNhM0ZQcWpVTng3dkxpdw?oc=5",
+      "local_life_hint": "长视频生成成本下降，商家可尝试剧情化探店与种草内容。"
+    },
+    {
+      "title": "当GPT-6.3开始做视频，Seedance怎么办",
+      "explanation": "36氪讨论当GPT-6.3开始做视频时Seedance的应对之策，反映视频生成赛道正迎来更多通用大模型玩家的跨界竞争，字节需要以差异化能力守住阵地。",
+      "analysis_points": [
+        "竞争态势：通用大模型厂商切入视频生成，Seedance面临的不只是同类视频模型竞争，还有通用模型生态的挤压。",
+        "对广告主/商家的价值：多玩家竞争将推动视频生成能力与价格持续优化，商家可保持多模型比价，选择性价比最高的方案做素材生产。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yZWdLbXdMZklEcGsxQXFPZXZGZFdZek8yQnBkR1dVMkEwNW1GLTJ0cTlPRHJUalBHREdBOXI1MERPUXQ5SHhtcE8wcWJyUQ?oc=5",
+      "local_life_hint": "多模型竞争推动视频生成降价，商家可保持比价选择性价比方案。"
+    },
+    {
+      "title": "2026巨量引擎ECO NEXUS盛典落地长沙，聚焦好内容",
+      "explanation": "2026巨量引擎ECO NEXUS星动奇遇盛典在长沙举办，主题聚焦「好内容」。这是巨量引擎面向广告主与创作者的内容营销年度活动，释放平台对优质内容供给的重视信号。",
+      "analysis_points": [
+        "平台信号：巨量引擎把「好内容」作为年度营销主题，意味着流量分配与商业化资源将向优质内容倾斜，纯投流打法边际效益下降。",
+        "对商家/广告主的价值：本地生活商家应把预算向内容质量倾斜，用达人共创与优质素材提升自然流量占比，而非单纯堆投放。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "medium",
-      "source": "LBB",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV0lKdzNpY1l2MFk2cXlBMWo5T3VoRUtENFlDVDFoMk9fcUtLQk5FZGhrZHBROHpydzdtcHU4Q1ZlaUdCX1BpWThiVnZFZnVjdC0teG1ZTDNWd21Fd0xWUERseTMtRElhLThtN0diRzFieVpZY3oxVFBDRmFsVkM5MUhHU0Z4alBQNmN5QTVKZHhCbGpxR1NlMGlR?oc=5",
-      "local_life_hint": "品牌与本地商家可用CapCut AI制作创意短片，降低广告片制作门槛。"
-    },
-    {
-      "title": "豆包手机助手补偿方案公布，用户权益如何保障",
-      "explanation": "豆包手机助手团队在公告中公布补偿方案，对已购机用户因系统级智能体下线带来的不便致歉并给出补偿。这反映字节在硬件合作上的售后处理方式，也提示AI硬件功能承诺存在变动风险。",
-      "analysis_points": [
-        "用户权益：已购机用户获得补偿，说明系统级功能下线对硬件销售承诺造成实质影响，厂商需承担售后成本。",
-        "商业价值：商家与渠道在推广AI硬件时应避免过度承诺系统级功能，降低后续客诉与退货风险。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "同花顺财经",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56cW0yY21YMmZlcjVFelNQT2tsSVF4MEFaek50UW4xLUJiR2Zwa3dyUDRxX1A0Q1pCYjdBSFVvRF9OcTgzc0pMXzhKU0lMRl95NjdTemlXdF9VSFY3NFp0Uw?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，AI手机难跑通",
-      "explanation": "财新报道豆包手机下线系统级智能体服务，认为“智能体手机”难跑通。核心论据是第三方App权限不开放，系统级Agent无法完成跨应用任务闭环，AI手机商业模式尚未成立。",
-      "analysis_points": [
-        "行业判断：智能体手机的核心能力依赖跨App权限，在生态未开放前难以规模化落地，商业模式尚不成立。",
-        "商业价值：广告主应把AI手机视为长期观察项而非短期投放渠道，避免过早配置预算。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "财新",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40bXI2UWl2UFc0akJwVFNuWWxxSWdOV3FFRTRqeVJtQVBOc2p5bTY5WnI1Z1ljcF9WUTBLRDFPNS0ybkF4WTRIQTFKMWhSQW9ZVXVHN0lnVTBmR0JaUlBrXzBpaFg?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，涉及两款努比亚机型",
-      "explanation": "证券之星报道豆包手机助手下线系统级智能体服务，涉及两款努比亚手机，豆包App与语音助手仍可正常使用。这是同一事件的渠道侧报道，补充了受影响机型与保留功能的信息。",
-      "analysis_points": [
-        "能力变化：系统级智能体下线后，受影响机型仅保留豆包App与语音助手，跨App自动化能力被收回。",
-        "商业价值：渠道与商家在推广相关机型时需更新卖点话术，避免继续宣传已下线的系统级功能。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PaENyQmllQU1qYlVpRHczOC13WnJnSWJtQW9sTzNFTV9TYTJOZ1FLWVJsOTJqTmxmdXVpVmRQbktBSW5OVEt3ZURQcnRCMWpBS3djYjdiQ2hia3JPdi1aTA?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，AI硬件最可惜的一次尝试",
-      "explanation": "爱范儿评论豆包手机官宣下线智能体服务，称这是2026年最可惜的AI硬件。文章认为系统级Agent方向本身有价值，但受制于生态权限与商业闭环，字节选择止损。",
-      "analysis_points": [
-        "观点判断：系统级Agent方向有价值但受制于生态权限，字节止损是务实选择，而非方向性否定。",
-        "商业价值：AI硬件的商业化需先解决权限与分成机制，商家可关注后续App内合作形态的落地节奏。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "low",
-      "source": "爱范儿",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFNBcHBKdWcyZVlXeU9WUU5CWFRFUVpMejJ1TmpJX3pyU2ltNGdaUUkyMWl0akFWcktSTWJXOHBPd09kdE0?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，AI手机碰上生态墙",
-      "explanation": "财联社报道豆包手机助手下线系统级智能体服务，指出AI手机碰上“生态墙”。第三方App拒绝开放权限是直接原因，行业需从系统级接管转向App内合作。",
-      "analysis_points": [
-        "行业判断：生态墙的核心是第三方App权限与利益分配，系统级Agent难以单方面推进。",
-        "商业价值：未来AI手机商业化更可能以App内嵌Agent与联合会员形式落地，商家应关注App方合作入口。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PN2ZSSV9jNmROd3JlN0QwSzdrSWlMWUl2OWg5U0NnZkFxVTNTQWhyV0Z5OGhKLWJMWTdremFTZkRSYTJzdWJCbw?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，官方公布补偿方案",
-      "explanation": "凤凰网科技报道豆包手机助手团队公告，因功能调整下线系统级智能体服务并公布补偿方案。这是官方口径的完整披露，包含下线时间、影响机型与补偿安排。",
-      "analysis_points": [
-        "官方口径：下线时间为12月14日22时，影响两款努比亚机型，豆包App与语音助手保留。",
-        "商业价值：渠道与商家需据此更新产品说明与售后话术，避免因功能变动引发客诉。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56cW0yY21YMmZlcjVFelNQT2tsSVF4MEFaek50UW4xLUJiR2Zwa3dyUDRxX1A0Q1pCYjdBSFVvRF9OcTgzc0pMXzhKU0lMRl95NjdTemlXdF9VSFY3NFp0Uw?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "豆包手机助手系统级智能体下线，涉及两款努比亚机型",
-      "explanation": "BigGo Finance报道豆包手机助手将于22时下线系统级智能体服务，影响两款努比亚机型。这是海外渠道对同一事件的报道，补充了时间点与机型信息。",
-      "analysis_points": [
-        "能力变化：系统级智能体服务下线，受影响机型仅保留App内功能，跨App自动化能力被收回。",
-        "商业价值：海外渠道与商家在推广相关机型时需同步更新卖点，避免继续宣传已下线功能。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4NHNjMnNucGlrVTlMTnl2ZDhYeXlITnBhZENBWGdxcXZFZXlYbWo4ZDIyQWh1bWZHclVrUFJtZl9WR29sWGdTa3M3MWFUVWNaaGV2Sm01WEVaS3dGUHZlRUpOQ0gxbzJOc1BlVnpYOG1Wd194UEE?oc=5",
-      "local_life_hint": ""
+      "source": "CCTV中视网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LRG1rUjFaUFBCQUhqMG5CRzVUYk5vVW96OXNydXRrOWdGZG1lYXhYNFpxY2ZOZHlHQjIyVHlxQUd4ZHUyblM1MGp2X2l3eGhBYU1laXFtQ2luRnBJUlNpRw?oc=5",
+      "local_life_hint": "流量向优质内容倾斜，本地生活商家应提升素材质量而非单纯堆投放。"
     }
   ],
   "mode": "ai"
