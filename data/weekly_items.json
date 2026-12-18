@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T13:42:16.912790+00:00",
-  "week_range": "12.14-12.17",
-  "date_display": "12.14 - 12.17",
-  "editorial_summary": "本周共汇总 46 条 AI 商业要闻，其中高影响 10 条。本周主线包括：54元挑战168元：阿里向字节发起AI视频价格战；字节Seed3D 3.0发布：组件级精修与4K/8K细节；字节AI三连发：Seed3D 3.0、豆包2.2 Pre；豆包手机助手系统级智能体下线，涉及两款努比亚机型；豆包大模型日均Token超400万亿，同比暴增6倍。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-18T07:10:27.993883+00:00",
+  "week_range": "12.14-12.18",
+  "date_display": "12.14 - 12.18",
+  "editorial_summary": "本周共汇总 56 条 AI 商业要闻，其中高影响 11 条。本周主线包括：54元挑战168元：阿里向字节发起AI视频价格战；字节Seed3D 3.0发布：组件级精修与4K/8K细节；字节AI三连发：Seed3D 3.0、豆包2.2 Pre；豆包手机助手系统级智能体下线，涉及两款努比亚机型；豆包大模型日均Token超400万亿，同比暴增6倍。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "字节Seed3D 3.0发布：组件级精修与4K/8K细节",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（20 条），高影响条目占比约 22%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（23 条），高影响条目占比约 20%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节把Seed收归CEO直管、视频模型单价被竞品从168元打到54元，这两件事叠加意味着外投的素材生产成本结构和迭代节奏都在被重写。",
-  "total_items": 46,
-  "high_count": 10,
+  "total_items": 56,
+  "high_count": 11,
   "items": [
     {
       "title": "54元挑战168元：阿里向字节发起AI视频价格战",
@@ -188,6 +188,20 @@
       "source": "IT之家",
       "url": "https://www.ithome.com/1/043/726.htm",
       "local_life_hint": "出海投放需提前评估未成年人保护合规对定向人群与素材审核的约束，避免投放受限。"
+    },
+    {
+      "title": "梁汝波亲管大模型，字节收回各App产研权",
+      "explanation": "报道称梁汝波亲自管理大模型，字节收回各App的产研权。组织从分散试错转向集中决策，避免重复造轮子，但也引发对场景敏捷性的讨论。",
+      "analysis_points": [
+        "能力变化：大模型产研从各App分散推进，转为总部集中管理，资源与算力调度权上收。",
+        "对广告主价值：集中化后模型迭代节奏更统一，广告产品接入新能力的排期更可预期，但定制化需求响应可能变慢。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnVaRWNQYnVpVUZjN3U5U0ZFSFFkdkZfa21kWEVhc29DdXpnalBpeHdjNXlKUk44c3FwMGdUd1N0XzFHSzZhbWpPTDc1YTVQNGVEMXRZek9Oc0w4S24wUGM5NWJkdmRUWk8tc2E1RDFRQWtXZzIzUWlFUFVvNm80RWc1WGFnSTVkU3pYRw?oc=5",
+      "local_life_hint": ""
     },
     {
       "title": "字节推行产品技术职能化管理，提升计算换智能效率",
@@ -692,6 +706,132 @@
       "source": "KrASIA",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWR1Qm4xd0JUdUtWd0REUHVsV2Q4MTZDTGU1T3hMU0kzS1A5QUYtcE9OVl9aOG9ReEVSMEt6OUN6QUV0YTgyOU9yNUNVTGlGQlNPeEJOVHVrbmk2SFllVHoyWmNfMktxbU9vM3lZN3k2TUc0dXIxZmdLUTJyZVBlRTVXdUZCM296NU9N?oc=5",
       "local_life_hint": ""
+    },
+    {
+      "title": "字节把毛巾拧到芯片上：成本哲学贯穿AI全链路",
+      "explanation": "36氪分析字节把“毛巾拧到芯片上”，即通过旧芯片复用、内存长约压价、组织收权三条路径压缩AI单位成本。这是理解字节AI商业化毛利逻辑的关键视角。",
+      "analysis_points": [
+        "能力变化：成本控制从单点采购优化，升级为覆盖芯片、内存、组织的全链路降本体系。",
+        "对广告主价值：单位推理成本下降会逐步传导到API与广告产品定价，广告主可预期更低的AI素材生成单价。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2blBUS2cxSDRwQjItY08zVUk3VTNyamtvX1pvM004T0xQZXdwYXNiVjhXbTZkZFl1M1IzempOd2xoS3NQTFAwVDh2ZDN5QQ?oc=5",
+      "local_life_hint": "成本下降传导到素材生成单价后，可把AI视频素材纳入常规投放测试，降低单条素材试错成本。"
+    },
+    {
+      "title": "梁汝波会是字节AI的局限吗？集中决策引争议",
+      "explanation": "36氪评论质疑梁汝波亲自管大模型、收回各App产研权会否成为字节AI的局限。核心争论是集中决策与场景敏捷之间的取舍，支持方认为能避免重复造轮子。",
+      "analysis_points": [
+        "能力变化：大模型决策权向最高层集中，短期提升资源效率，长期可能牺牲业务线的场景响应速度。",
+        "对广告主价值：若集中化导致广告产品定制化变慢，广告主需更早提出需求并预留接入周期。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TQ09ndmhBSVlneFY0R2wtRm9mOVZPbEFoQjBWbVM5bmE4c0F0R3NzRk9KMFZia295SUx1LV8teXozVlZ6ZmUwMURBMGZ5QQ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "湖北整治涉企网络黑嘴，抖音账号AI造假抹黑车企被罚",
+      "explanation": "湖北网信部门通报整治涉企网络黑嘴成果，抖音账号借助AI技术炮制车企事故视频、恶意拉踩对比被依法关闭或禁言。AI生成内容在营销中的合规边界正在收紧。",
+      "analysis_points": [
+        "能力变化：平台对AI造假内容的治理从被动响应，转为专项行动式清理，账号营利权限可被暂停。",
+        "对广告主价值：使用AI生成素材做对比营销需谨慎，避免触碰恶意拉踩与虚假宣传红线，投放前应做合规审核。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/043/946.htm",
+      "local_life_hint": "本地生活商家用AI生成对比类素材时需规避恶意拉踩与虚假宣传，投放前做合规审核。"
+    },
+    {
+      "title": "TikTok Shop假日季品类赢家：哪些类目在爆发",
+      "explanation": "报道分析TikTok Shop假日季的赢家品类。内容电商的品类结构正在变化，美妆、家居等类目表现突出，为品牌选品与投放预算分配提供参考。",
+      "analysis_points": [
+        "能力变化：TikTok Shop从泛品类铺货，转向按假日季节点做品类聚焦，内容与选品联动更紧密。",
+        "对广告主价值：品牌可参考赢家品类调整假日季投放预算，把素材与达人资源向高转化类目集中。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Marketplace Pulse",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZzRtVUViam11VFBOR2pNOGV2TDBhLXY0WlpZVmE5eHJtQlRkajRaZFZOYnpYNEljM3hLTXpBd2hUa29TNDhPbmxXUUVqRlJESkEweDBYTHlieExxaV8xTDNtaXZVd05EalN1THpYMDIwUFhTZF9QREpPNXlDdW0xZHlzZktCNE83SGJPN2JqcnlpcG9XRGRj?oc=5",
+      "local_life_hint": "本地生活商家可参考假日季赢家品类，把素材与达人资源向高转化类目集中。"
+    },
+    {
+      "title": "字节Seed团队动态更新，多模态能力持续迭代",
+      "explanation": "字节Seed团队发布最新动态，多模态与生成式模型能力持续迭代。Seed作为字节大模型核心团队，其节奏直接影响火山引擎与即梦等产品的商业化供给。",
+      "analysis_points": [
+        "能力变化：Seed团队持续迭代多模态模型，为视频、3D等生成能力提供底层供给。",
+        "对广告主价值：模型迭代节奏决定AI素材生成能力的可用性，广告主可关注新能力上线后的投放窗口。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "字节跳动Seed",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmtaSEZZaVBvSkRsT1dkTE9MeXdxSGdXTFI0VFc4RjNkRzRubm5pc1dkNEk4cWFhM043Q2xKTEtidGw0S2ZRNlY2NEx5Y2R3TUNxU2xoMDhuRkF4MVZ4Mjlsal9PanQ3RnEwZ2o2aElzOWR6cGU0eG9wNFVaWEdhVEt3a2lXdTkzWjNv?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "火山方舟微调模型高可靠部署方案解析",
+      "explanation": "CSDN解析火山方舟如何实现微调模型的高可靠部署。企业级模型服务的稳定性与运维能力成为竞争点，直接影响广告主对AI服务的可用性预期。",
+      "analysis_points": [
+        "能力变化：火山方舟从提供模型调用，升级为支持微调模型的高可靠部署，企业可自建定制模型并稳定运行。",
+        "对广告主价值：品牌可基于自有数据微调模型生成更贴合调性的素材，同时获得更稳定的服务保障。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RYjZlbUlaVWVsOGJfaXhVbEk3WlVVRUt6LXlYRTU3aDhSdS0td3hueXVrOVg2Z2FGRnRLMzUtSG1TejFjUVV6QWZLNnltdWZ6dlRIbEZEdFl0bUVOZzBn?oc=5",
+      "local_life_hint": "品牌可基于自有数据微调模型生成更贴合调性的素材，并借助高可靠部署保障投放期稳定调用。"
+    },
+    {
+      "title": "火山引擎谈豆包应对策略：通用模型进入物理世界",
+      "explanation": "第一财经报道通用模型开始进入物理世界，火山引擎谈豆包的应对策略。具身智能与端侧能力成为豆包的新方向，为车载、硬件等场景的广告与营销打开想象空间。",
+      "analysis_points": [
+        "能力变化：豆包从云端对话模型，向端侧与物理世界交互延伸，覆盖车载、硬件等具身场景。",
+        "对广告主价值：端侧与具身场景带来新的营销触点，品牌可关注车载与智能硬件中的内容与广告位机会。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yNEpZdWNiNEtMZzU2M21XNElOekZheTF3T3hjWUI1RjZxMVlZbzhJYktaRDRmQVl0ZUx5UEh5VS0tOUVlU2VhcTRJUWhPYnp5cUxJ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "从领跑到经营一门好生意：火山引擎的AI多元宇宙",
+      "explanation": "36氪分析火山引擎从技术领跑转向经营一门好生意，构建AI多元宇宙。商业化重心从模型能力展示转向行业落地与收入，企业AI成为核心叙事。",
+      "analysis_points": [
+        "能力变化：火山引擎从卖模型API，转向按行业场景打包解决方案，商业化从技术驱动转为经营驱动。",
+        "对广告主价值：行业解决方案增多意味着广告主可获得更贴合业务的AI能力组合，降低自建成本。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BOE1QTnlzZ2NBRjdQUEQ0d3hEZFN1QUFBd1RHVWR4TDJKZEM1MHFIQjVhU182bkNHRG1KZFNpWkljd0pjUHR2d2ZJWGMzZw?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "即梦AI画布全片制作《归墟》，验证长片生成能力",
+      "explanation": "《归墟》全片由即梦AI画布制作，验证了即梦在长片与连续镜头生成上的能力。AI视频从单条素材走向完整叙事，为品牌短片与内容营销提供新工具。",
+      "analysis_points": [
+        "能力变化：即梦AI画布从单条视频生成，升级为支持全片制作的连续叙事工具，镜头一致性提升。",
+        "对广告主价值：品牌可用即梦制作完整短片或系列内容，降低长视频素材的制作成本与周期。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlTXpGcjUzUktoVDY3c0lmb0tmdUs3a3FyY3pyTEF6a3dnR2FCUS1rMENJbUZyY24tRWc0VTVTOTNoVnY4ZWpDRm5HbTUtS0JHZmowbXp6dzAwTXc?oc=5",
+      "local_life_hint": "品牌可用即梦制作完整短片或系列内容，降低长视频素材的制作成本与周期。"
     }
   ],
   "mode": "ai"
