@@ -1,126 +1,154 @@
 {
-  "generated_at": "2026-12-20T07:04:38.733903+00:00",
+  "generated_at": "2026-12-20T12:47:50.383342+00:00",
   "date_display": "2026年12月20日",
   "date_short": "2026-12-20",
   "weekday": "周日",
-  "editorial_summary": "今天字节系AI商业化最值得关注的是“组织与收入结构”的再调整：字节把短剧出海和商业化推到台前，并给出明年收入破千亿的目标，同时豆包工作上线四个月日活突破1200万，说明企业AI办公正从补贴拉新走向留存验证。产品侧，Seedance 2.6在即梦首发并强调动作、画面与镜头控制，火山引擎则把多模态模型往影视、广告和实体产业链路里推，视频模型竞争从“卷特效”转向“卷可控性与行业交付”。基础设施上，字节一边与联发科洽谈AI数据中心芯片、一边调整内存长约，算力成本仍是商业化节奏的暗线。对广告与本地生活团队而言，最直接的信号是：视频生成正在变成可批量调用的营销素材底座，而豆包工作与企业Agent则在争夺商家侧的工作流入口。",
+  "editorial_summary": "今天字节系AI商业化最值得关注的是组织与收入结构的双重信号：字节将短剧出海与商业化推到台前，明年收入目标破千亿，同时大模型业务ARR已超500亿，豆包工作上线四个月日活突破1200万，企业级AI正从试点走向规模收入。产品侧，剪映宣布重做AI视频创作底座，试图在多模型混战中把创作入口牢牢握在手里；TikTok Shop Cyber 5单季破10亿美元、新增加拿大与韩国站点，电商商业化继续外扩。合规与供应链仍是暗线：欧盟对TikTok开出约20亿美元成瘾性设计罚单，美国议员再度质疑其与字节的独立性，而字节在内存采购与自研芯片上持续降本。整体看，字节正把AI能力从模型层推向企业办公、电商与内容创作三条变现主线。",
   "overview": {
     "new_products": [
-      "即梦首发Seedance 2.6，主打动作、画面与镜头控制，被称“六边形战士”，面向专业视频创作者与广告素材生产，把视频生成从单镜头炫技推进到可控的多镜头叙事。",
-      "豆包工作上线四个月日活突破1200万，火山引擎同步披露豆包大模型日均Token超400万亿，企业AI办公从补贴拉新进入留存与付费验证阶段。",
-      "剪映在多模型混战背景下重做AI视频“创作底座”，把多模型能力收进统一创作链路，降低创作者在模型间切换的成本。"
+      "剪映宣布重做AI视频创作底座，从单一工具升级为可接入多模型的创作平台，面向创作者与商家提供统一的多模型调用与工作流编排能力，降低跨模型切换成本。",
+      "TikTok Shop新增加拿大与韩国两个站点，但佣金条款尚未公布，意味着字节在北美与东亚电商市场继续扩围，商家可提前布局新站点选品与内容。",
+      "豆包工作上线四个月日活突破1200万，定位企业AI办公入口，把大模型能力封装为开箱即用的办公助手，面向中小企业与团队协作场景。"
     ],
     "opinions": [
-      "火山引擎谭待回应视频模型竞争：不存在价格战，并称最近新出的一些模型可能追上了Seedance 2.0的水平，暗示字节靠版本代差而非降价守份额。",
-      "梁汝波公开表示AI短剧并未吃掉全部算力，视频生成仅占推理Token约1.4%，为“短剧吃算力”的市场担忧降温，也说明视频模型的单位成本仍有优化空间。",
-      "多篇分析认为字节把短剧出海与商业化推到台前、明年收入目标破千亿，反映其AI商业化从模型售卖转向“内容+广告+企业服务”多线变现。"
+      "有分析认为字节大模型业务ARR超500亿、豆包日均Token超400万亿，说明其商业化已从烧钱换量转向规模变现，企业级AI成为第二增长曲线。",
+      "针对视频模型竞争，火山引擎总裁谭待明确表示不存在价格战，并强调版权保护是核心，观点指向行业将从拼价格转向拼合规与生态。",
+      "有报道指出字节把短剧出海和商业化推到台前、明年收入目标破千亿，认为组织重心正从内容消费转向商业化变现效率。"
     ],
     "ecosystem": [
-      "视频大模型年末进入混战：阿里、快手、字节轮番上新，竞争焦点从时长与特效转向镜头控制、版权保护与行业交付能力。",
-      "字节在算力侧同时推进联发科AI数据中心芯片合作与内存采购长约调整，说明模型商业化背后是芯片与存储成本的持续博弈。",
-      "企业AI办公市场补贴退潮后进入留存测试，豆包工作1200万日活成为字节在企业侧对标腾讯、阿里的关键筹码。"
+      "视频大模型年末进入多模型混战阶段，剪映选择重做创作底座而非押注单一模型，反映平台方正通过聚合多模型来掌握创作入口与分发权。",
+      "字节在内存采购上寻求更小规模长约、并推进与联发科的AI数据中心芯片合作，显示算力供应链正从囤货转向精细化成本控制。",
+      "TikTok在欧盟面临约20亿美元成瘾性设计罚单、在美国再遭议员质疑独立性，监管压力持续抬升其海外商业化的合规成本。"
     ]
   },
   "category_summaries": {
-    "大厂动向": "字节今天的主线是“收入结构+产品代差”：短剧出海与商业化被推到台前并给出明年破千亿目标，豆包工作日活破1200万验证企业办公留存，Seedance 2.6在即梦首发则继续用版本迭代守住视频模型身位。算力侧与联发科洽谈AI数据中心芯片、调整内存长约，说明字节在把成本控制当成商业化的第二战场。",
-    "初创动向": "本批字节系资讯中缺少独立的AI初创融资或新品条目，相关动态更多体现为字节内部团队与产品线的组织调整，例如把一批90后推上AI牌桌、短剧出海团队被推到台前，反映大厂内部创业式打法的延续。",
-    "生态动向": "视频模型生态进入多模型混战阶段，剪映选择重做AI视频创作底座来承接多模型能力，火山引擎则把多模态模型往影视、广告与实体产业链路推进。与此同时，字节在芯片与存储采购上的动作显示，基础设施成本仍是决定视频模型商业化节奏的关键变量。",
-    "观点与深度": "今天的观点集中在两处：一是谭待否认视频模型价格战、称竞品可能刚追上Seedance 2.0，强调版本代差；二是梁汝波用“视频仅占推理Token 1.4%”回应短剧吃算力的担忧。多篇深度稿则把字节明年的千亿收入目标与短剧出海、企业AI并置，讨论其商业化能否从模型售卖走向多线变现。"
+    "大厂动向": "字节今天的主线是组织与收入：短剧出海和商业化被推到台前、明年收入目标破千亿，大模型ARR超500亿、豆包工作日活破1200万，企业AI与电商成为两条变现主线。产品侧剪映重做AI视频创作底座，TikTok Shop扩至加拿大与韩国，商业化外扩明显。",
+    "初创动向": "今日候选资讯中缺少字节系独立初创融资或新品条目，相关动态主要体现为字节内部团队与业务线的组织调整，暂无可单独归类的初创信号。",
+    "生态动向": "监管与供应链是今天生态侧的两条暗线：欧盟对TikTok开出约20亿美元成瘾性设计罚单、美国议员再质疑其与字节的独立性，同时字节在内存采购与AI数据中心芯片上寻求降本合作。",
+    "观点与深度": "观点集中在视频模型竞争走向：谭待否认价格战、强调版权保护，另有分析认为字节大模型ARR与Token规模已证明其商业化跑通，行业正从拼价格转向拼合规与生态。"
   },
   "local_life_insights": [
     {
-      "base": "即梦首发Seedance 2.6，把视频生成从单镜头炫技升级为动作、画面、镜头可控的多镜头叙事，剪映同步重做AI视频创作底座承接多模型。",
-      "borrow": "外投团队可把“可控多镜头生成”接入素材生产流水线：用同一套提示词批量产出多版本探店/促销视频，在剪映底座内完成比稿，把素材测试从人工拍摄转为模型批量生成，压缩单条素材成本。"
+      "base": "剪映把AI视频创作底座从内置单一模型改为可聚合多模型的创作平台，创作者可在同一工作流中切换与比稿不同模型。",
+      "borrow": "外投团队可借鉴“多模型聚合工作流”思路，把商家素材生产从单工具外包改为平台内批量比稿，降低素材试错成本并提升投放素材的迭代频率。"
     },
     {
-      "base": "豆包工作上线四个月日活破1200万、火山引擎把企业级Agent作为商业化主线，模型能力正嵌入企业工作流。",
-      "borrow": "外投团队可关注企业Agent在商家运营场景的落地，探索把投放素材生成、报表解读、预算调整做成Agent自动化任务，减少商家侧人工操作，提升外投服务的粘性与续费率。"
+      "base": "火山引擎视频生成模型通过复用旧芯片压低推理成本，把价格对标到短剧与广告制作的真实预算池。",
+      "borrow": "外投团队可据此重估AI视频素材的单位成本，把部分实拍与后期预算迁移到AI生成，并用节省的成本扩大投放测试的素材数量。"
     },
     {
-      "base": "字节与联发科洽谈AI数据中心芯片、同步调整内存采购长约，算力与存储成本结构正在被重构。",
-      "borrow": "外投团队在制定明年素材预算时，可把模型调用成本中期走低的预期纳入ROI模型，提前测试视频素材规模化投放，避免在成本下降后仍按高价外包素材生产。"
+      "base": "即梦Seedance 2.6强化动作、画面与镜头控制，使AI生成更接近分镜脚本的可控生产。",
+      "borrow": "外投团队可推动商家按分镜脚本标准化生成素材，减少返工，把镜头控制能力转化为可复用的投放素材模板。"
     }
   ],
-  "insights_intro": "换个视角看，今天字节在视频生成可控性、企业Agent工作流和算力成本结构上的底座改造，意味着外投的素材生产会更快、更便宜、更可批量测试，投放团队应提前把素材中台和成本模型切换到“模型批量生成”模式。",
-  "total_items": 5,
-  "new_vs_yesterday": 5,
+  "insights_intro": "换个视角看，今天字节在创作底座、算力降本与视频可控性上的底座改造，意味着外投的素材生产正从外包实拍转向平台内多模型批量生成，成本结构与迭代节奏都会被重写。",
+  "total_items": 7,
+  "new_vs_yesterday": 7,
   "compare_date": "2026-12-19",
   "high_count": 1,
   "category_counts": {
-    "大厂动向": 2,
-    "生态动向": 1,
-    "观点与深度": 2
+    "大厂动向": 4,
+    "观点与深度": 2,
+    "生态动向": 1
   },
   "items": [
     {
-      "title": "即梦首发Seedance 2.6，主打动作、画面与镜头控制",
-      "explanation": "即梦首发上线Seedance 2.6，被称“六边形战士”，重点死磕动作、画面和镜头控制。视频生成从单镜头炫技转向可控的多镜头叙事，对广告素材批量生产和短剧工业化意义直接。",
+      "title": "剪映重做AI视频创作底座，多模型混战中抢创作入口",
+      "explanation": "在多模型混战的12月，剪映决定重做AI视频的创作底座。这意味着剪映从单一剪辑工具转向可聚合多模型的创作平台，通过统一工作流掌握创作者的模型调用与分发入口。",
       "analysis_points": [
-        "能力变化：Seedance 2.6在动作连贯性、画面稳定性和镜头调度上加强，从“能生成”升级为“可控生成”，更接近专业拍摄流程。",
-        "对广告主：可控镜头意味着品牌可用同一套提示词批量产出多版本素材，降低外投素材测试成本，适合本地生活门店做多场景短视频。"
+        "能力变化：剪映从内置单一模型升级为可接入多模型的创作底座，创作者可在同一工作流中切换模型。",
+        "对商家价值：商家做短视频素材时可在剪映内完成多模型比稿与批量生产，降低外包与试错成本。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "high",
-      "source": "智东西",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XYk03RG82Q0JNMG9jR2NoTE5FWnV6SHRVUGY5YmhNUWRqeFdyaDdjS1I0WkZSQTZpWDg3eVhhdHd5T3hIVDRyRw?oc=5",
-      "local_life_hint": "本地生活商家可用Seedance 2.6批量生成门店探店、菜品展示类短视频，做多版本素材AB测试。"
+      "source": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55aDR6SGZLRk5xUTRoZ0VfbHk4dXpmUU9YUXN6VkNZak5ybmVnV2VpRGgwT0g2N0gzTm1iMi1BcUFhMU01WUpSSG9vSnFuNHI?oc=5",
+      "local_life_hint": "创作底座聚合多模型后，本地商家短视频素材的生产成本与周期有望下降，外投团队可推动商家用剪映批量产出投放素材。"
     },
     {
-      "title": "剪映重做AI视频创作底座，承接多模型混战",
-      "explanation": "在多模型混战的12月，剪映决定重做AI视频的“创作底座”，把多模型能力收进统一创作链路。这意味着剪映从单一工具转向模型聚合层，降低创作者在模型间切换的成本，也强化字节在视频创作入口的控制力。",
+      "title": "TikTok Shop新增加拿大与韩国站点，佣金条款尚未公布",
+      "explanation": "TikTok Shop宣布新增加拿大和韩国两个站点，但佣金条款尚未公开。这标志着字节电商继续向北美与东亚市场扩围，商家面临新站点选品与合规布局的窗口期。",
       "analysis_points": [
-        "产品变化：剪映从单一剪辑工具升级为多模型聚合的创作底座，创作者可在同一工作流调用不同视频模型，减少导出导入的摩擦。",
-        "对广告主：创作底座统一后，品牌素材可在剪映内完成多模型比稿与批量生产，投放团队可把剪映作为素材中台的一部分。"
+        "市场扩张：TikTok Shop从既有市场扩至加拿大与韩国，覆盖更多高消费市场。",
+        "商家动作：佣金条款未公布前，商家可先做选品调研与本地达人储备，待费率明确后快速上线。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
-      "source": "凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55aDR6SGZLRk5xUTRoZ0VfbHk4dXpmUU9YUXN6VkNZak5yZmVnV2lEaDBPSDY3SDNtYjItQXFBaU01WUpSSG9vSnFuNHI?oc=5",
-      "local_life_hint": "本地生活商家可把剪映作为素材生产中台，统一管理多模型生成的探店与促销视频。"
-    },
-    {
-      "title": "TikTok Shop新增加拿大与韩国站点，佣金条款未公布",
-      "explanation": "TikTok Shop新增加拿大和韩国两个站点，但佣金条款尚未公布。这说明字节电商在北美与东亚继续扩站，商家可提前布局新市场，但佣金政策不明也带来成本不确定性。",
-      "analysis_points": [
-        "扩张动作：TikTok Shop从现有市场扩展到加拿大与韩国，站点增加意味着跨境商家可触达新流量池。",
-        "对广告主：新站点佣金未公布，商家应先用小预算测试转化，待佣金政策明确后再放量投放。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
       "source": "Hello Partner",
-      "url": "https://news.google.com/rss/articles/CBMioAFVX3lxTE5xTmEtMVgzQVVKc05kdEx3TEtHOFgza2hweTNobDJCQkgxRnk0ZlMxQWdyRGN3NHZSUERxeFhaQ044RktkVmxhM1V0MzRmZFg5N1oxZ1VOUHgwSmczc2k1VzJrM21FQTJxQloxS2h5LXBaMU9QeTNuZDRILWZ3WEpfcEFxUEF2YjZqeDdmTE1SdXBZdG90WmNpVE9lN0p3RVJY?oc=5",
-      "local_life_hint": "本地生活商家若有跨境业务，可小预算测试加拿大与韩国站点的到店与商品转化。"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcU5hLTFYM0FVSnNOdEx3TEtHOFgza2hweTNobDJCQkgxRnk0ZlMxQWdyRGN3NHZSUERxeFhaQ044RktkVmxhM1V0MzRmZFg5N1oxZ1VOUHgwSmczc2k1VzJrM21FQTJxQloxS2h5LXBaMU9QeTNuZDRILWZ3WEpfcEFxUEF2YjZqeDdmTE1SdXBZdG90WmNpVE9lN0p3RVJY?oc=5",
+      "local_life_hint": "新站点开服初期流量成本较低，外投团队可关注跨境商家在新市场的广告投放需求。"
     },
     {
-      "title": "TikTok直播带货进化：从叫卖到内容化销售",
-      "explanation": "Whatnot、TikTok Shop与QVC的对比显示，直播带货正从叫卖式销售转向内容化、社区化销售。这说明TikTok直播电商的竞争点从流量转向内容质量与主播信任，广告主需调整直播素材策略。",
+      "title": "字节把毛巾拧到芯片上：算力降本成AI商业化关键",
+      "explanation": "报道以“把毛巾拧到芯片上”形容字节在算力上的极致降本，包括复用旧芯片、优化推理效率等。这说明在模型能力趋同的背景下，算力成本控制正成为字节AI商业化的核心竞争力。",
       "analysis_points": [
-        "趋势变化：直播带货从单纯叫卖升级为内容化销售，主播信任与社区互动成为转化关键，而非仅靠低价。",
-        "对广告主：投放直播素材时应更重视内容脚本与主播人设，而非只堆促销信息。"
+        "降本路径：通过复用旧芯片与推理优化压低单位Token成本，提升大模型业务毛利。",
+        "商业意义：算力成本下降为视频生成、企业Agent等高价能力降价留出空间。"
       ],
       "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2blBUS2cxSDRwQjItY08zVUk3VTNyamtvX1pvM004T0xQZXdwYXNiVjhXbTZkZFl1M1IzempOd2xoS3NQTFAwVDh2ZDN5QQ?oc=5",
+      "local_life_hint": "算力降本会传导到AI素材生成价格，外投团队可关注视频生成类工具的成本下降窗口。"
+    },
+    {
+      "title": "猛攻AI，字节把一批90后推上牌桌",
+      "explanation": "报道称字节在AI业务上大胆启用一批90后负责人，把年轻管理者推到核心岗位。这反映字节在AI竞赛中通过组织年轻化来加快决策与产品迭代速度。",
+      "analysis_points": [
+        "组织变化：一批90后被推到AI核心岗位，决策链条更短、迭代更快。",
+        "商业含义：年轻化管理层更贴近内容与创作者生态，可能加快AI产品的商业化试错。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LM3RXVF9RR2plQTJFOTNocEJrQk1zYzhhcFZBR3ZlVmVZdHlvTW9fRHFfaTFHOVFISGFZUWRBOVVfOEpMQXkwalJEYnVUVDBTdC1PRHV2WWVFbGJHR2tXVQ?oc=5",
+      "local_life_hint": "组织年轻化可能带来更激进的AI产品商业化节奏，外投团队可关注新产品的早期流量红利。"
+    },
+    {
+      "title": "火山引擎视频生成商业化：复用旧芯片切入短剧与广告制作预算",
+      "explanation": "报道称火山引擎视频生成模型通过复用旧芯片降低成本，切入短剧与广告制作预算。这说明字节用算力成本优势把视频生成推向内容制作的真实预算池。",
+      "analysis_points": [
+        "成本路径：复用旧芯片降低视频生成推理成本，使价格能对标传统制作预算。",
+        "对广告主：视频生成可替代部分实拍与后期制作，广告主可评估用AI生成降低素材成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PR2I5dThIZ1V0UUVyUy0yRGZ1dmU0bTF0NHNqSGhHa2RPSzlUUlpoZzdkeWxUYzVtNE13TGNOWlhUcXNVbHZubXFLZ0F2MHphaVY1Xw?oc=5",
+      "local_life_hint": "视频生成切入广告制作预算，本地商家可用AI生成替代部分实拍素材，外投团队可推动素材成本优化。"
+    },
+    {
+      "title": "即梦首发Seedance 2.6，死磕动作、画面与镜头控制",
+      "explanation": "即梦首发Seedance 2.6，主打动作、画面和镜头控制能力。这标志着字节视频模型从卷特效转向卷可控性，更贴近广告与短剧的实际制作需求。",
+      "analysis_points": [
+        "能力变化：Seedance 2.6强化动作、画面与镜头控制，提升生成结果的可控性与可用性。",
+        "对创作者：镜头控制能力让AI生成更接近分镜脚本，减少后期返工。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "智东西",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1XYk03RG82Q0JNMG9jR2NoTE5FWnV6SHRVUGY5YmhNUWRqeFdyaDdjS1I0WkZSQTZpWDg3eVhhdHd5T3hIVDRyRw?oc=5",
+      "local_life_hint": "镜头可控性提升后，商家可更精准地生成符合品牌调性的视频素材，外投团队可推动AI素材标准化生产。"
+    },
+    {
+      "title": "直播带货成销售新引擎：TikTok Shop与直播平台打法对比",
+      "explanation": "报道对比Whatnot、TikTok Shop与QVC如何把直播转化为销售。这说明直播电商正从娱乐化走向可复制的销售转化模式，TikTok Shop在其中扮演内容驱动角色。",
+      "analysis_points": [
+        "模式对比：TikTok Shop以内容推荐驱动直播转化，区别于传统电视购物与垂类直播平台。",
+        "对商家：直播转化链路可复制，商家需配置主播、货盘与投流节奏。"
+      ],
+      "category": "生态动向",
       "type": "opinion",
       "impact": "medium",
       "source": "ADWEEK",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2lzQ29fSTl2ZFFkWEJ6aTlkNlkwdWEzdmYxQVN0TC1SV01oWWtERUxsX1JhV3hDWWJ4UEoySHl4b3ZDOG5OQ2lad1FZazJicVV3V3JXdkpUOGxBM2xvT2drNklRdlJ2X3FDN3I4U3R0WTBXck5wY2o4QkE4OE9Bay1WcWk1RXJzOTM0TkFwbXV4N3FKb29rLThackEyU0sw?oc=5",
-      "local_life_hint": "本地生活商家做直播到店时，应强化内容脚本与主播人设，而非只做价格叫卖。"
-    },
-    {
-      "title": "2026年TikTok趋势报告：从优化到“2016”怀旧风",
-      "explanation": "Vogue梳理2026年TikTok趋势，从“优化”转向“2016”怀旧风。这说明平台内容审美正在回摆，品牌素材需跟随趋势调整视觉风格，否则投放素材容易与用户审美脱节。",
-      "analysis_points": [
-        "趋势判断：TikTok内容从过度优化的精致风转向2016怀旧风，反映用户对真实感与复古审美的偏好回升。",
-        "对广告主：投放素材可尝试复古滤镜与真实感叙事，降低过度精修带来的距离感。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "low",
-      "source": "Vogue",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0ZDMlVsMHFYazV5YWk3U1BqTDI5RlREYkQtZXp1Tm5nQlRQOVpEYmwxRHB0azVLTXFZVzNyM2dicXdzQ3I3VG9va05yNkZPYkJEZXBTMVFsNlhkbFRDYWV3QWNScjBpMFF0enZrNTY4Sk5lbjFfTllxZVRXVFllNHlTRXF6cWpBcnpxVFVlZDZOS2YxN1JnMHh0LWl5UQ?oc=5",
-      "local_life_hint": "本地生活商家拍探店素材时可尝试复古滤镜与真实感叙事，贴合平台审美趋势。"
+      "local_life_hint": "直播转化链路可迁移到本地生活团购直播，外投团队可借鉴主播+货盘+投流的组合打法。"
     }
   ],
   "mode": "ai"
