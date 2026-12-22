@@ -1,27 +1,26 @@
 {
-  "generated_at": "2026-12-22T07:58:50.501431+00:00",
+  "generated_at": "2026-12-22T14:32:32.025822+00:00",
   "week_range": "12.21-12.22",
   "date_display": "12.21 - 12.22",
-  "editorial_summary": "本周共汇总 18 条 AI 商业要闻，其中高影响 3 条。本周主线包括：字节调整组织架构，CEO直接负责大模型业务；即梦AI服务1.36亿用户后转向toB，把创作做成企业生；美国参议院拟立法收紧字节获取先进AI芯片。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "editorial_summary": "本周共汇总 18 条 AI 商业要闻，其中高影响 1 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "字节发布Seed3D 3.0，4K几何8K纹理生成3D资产",
       "火山引擎FORCE大会发布Seedance 2.6等全新模型",
-      "火山方舟知识视频Agent上线，低价生成需防重复任务"
+      "火山方舟上线知识视频Agent，低价生成知识类视频"
     ],
     "opinions": [
       "字节把顶级芯片留给语言模型，Seedance走性价比路线",
-      "博主拆解字节盈利逻辑：把用户免费使用时间变现",
-      "Seedance 2.6定价为谷歌视频AI的3.6倍，走高端路线"
+      "字节2026：一个豆包，两种生意，C端流量与企业服务并行"
     ],
     "ecosystem": [
-      "美国参议院拟立法收紧字节获取先进AI芯片",
       "特斯拉中国接入豆包，大模型上车再添头部客户",
-      "OpenCode接入DeepSeek V4 Pro，基于火山方舟API实战"
+      "OpenCode接入DeepSeek V4 Pro，基于火山方舟API实战",
+      "美国参议院法案将字节列为限制获取先进AI芯片对象"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（8 条），高影响条目占比约 17%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（10 条），高影响条目占比约 6%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
     "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。",
@@ -41,55 +40,27 @@
       "borrow": "美团商业化在外投素材生产中应提前建立AI素材版权授权与合规审核机制，把版权保障作为对商家的差异化服务卖点，避免低价素材带来的下架与赔付风险。"
     },
     {
-      "base": "即梦AI从面向个人的内容创作平台升级为企业影像生产线，服务1.36亿用户后明确toB，覆盖短剧、动画等批量生产场景。",
-      "borrow": "外投团队可把即梦企业版纳入素材生产底座，用批量生成替代部分外包拍摄，按“主视觉用旗舰模型、日常素材用低成本档”分层控制单条素材成本。"
+      "base": "火山引擎把视频模型从单点生成工具改造为嵌入影视、广告与实体产业链路的生产线（GenMedia），即梦也把创作工具做成短剧生产线并吸引300家机构入场。",
+      "borrow": "外投团队可把“单条素材生成”升级为“批量素材生产线”：按行业预置脚本-生成-审核-投放的流水线模板，把商家预算从买素材转为买产能，降低单条素材边际成本。"
     }
   ],
   "insights_intro": "换个视角看，今天字节在“技术能力底座”上的改造集中在三处：企业级Agent把模型能力封装成开箱即用的场景工具、算力按ROI分层并压低存储成本、视频模型以版权合规替代价格战。对拿商家预算做外投的团队而言，这意味着未来外投的素材生产会更依赖场景化Agent、成本结构会因分层算力而重构、合规授权将成为素材采购的硬门槛。",
   "total_items": 18,
-  "high_count": 3,
+  "high_count": 1,
   "items": [
     {
-      "title": "字节调整组织架构，CEO直接负责大模型业务",
-      "explanation": "字节调整组织架构，由CEO直接负责大模型业务，短剧出海与商业化被推到台前，明年收入目标破千亿。组织集中化意味着资源向AI商业化倾斜，决策链条缩短。",
+      "title": "字节调整组织架构：CEO直接负责大模型业务，整合分散资源",
+      "explanation": "字节调整组织架构，由CEO直接负责大模型业务并整合分散资源。此举把模型研发与商业化决策收拢到最高层，意味着企业AI与Agent将成为下一阶段资源倾斜重点。",
       "analysis_points": [
-        "组织变化：大模型业务从事业群层级上移至CEO直管，短剧出海与商业化成为并列重点，反映收入压力下的资源重配。",
-        "商业价值：决策集中有利于模型迭代与商业化节奏加快，合作方与广告主可预期更快的产品响应与商务政策调整。"
+        "组织变化：大模型业务从分散条线收拢至CEO直管，决策链条缩短，资源整合力度加大。",
+        "对商业化的意义：组织集中化通常伴随预算与人力向核心业务倾斜，火山引擎与企业AI产品的迭代和销售节奏有望加快。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "high",
       "source": "21财经",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFJmSGxIMk1IZFpuMnpHcVBfQWp6aW5BQmhKLW1kVlFTcm5DRnVqN2RYSVJVRHA1MkJYRUFaUDg3QkZ6YjgySVMzanpKWVZ6RmdaaGZSMEstNEhoajgzSjBKTTRRVnhRcWhESmZ5VFhKUmZkSTRrMzZtNXlKSThjODBTcWlVZjUtTjUyZg?oc=5",
-      "local_life_hint": "组织集中化后，巨量引擎与火山引擎的商务协同可能加强，本地生活广告主可关注打包投放政策。"
-    },
-    {
-      "title": "即梦AI服务1.36亿用户后转向toB，把创作做成企业生产线",
-      "explanation": "即梦AI在服务1.36亿用户后明确toB转向，从内容创作平台升级为企业生产力工具，切入短剧、动画等影像生产链路。这意味着即梦从流量产品变为可计费的生产工具。",
-      "analysis_points": [
-        "产品变化：即梦从面向个人的AI创作平台，扩展为面向企业的影像生产线，覆盖短剧、动画等批量生产场景。",
-        "商业价值：企业生产线意味着按项目/席位计费的可能，广告与内容团队可用即梦批量产出投放素材，降低外包成本。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "TOM",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SdlFzMjZicDFCRUZlVmVOSXN4UDlCTG1IVUg1bWhmZVFuM29ELWE1dHQzUTRuZWZqeURscnlZUm9xUGFFT3pmWU12a09FWXV0OXd6Yg?oc=5",
-      "local_life_hint": "本地生活商家可用即梦企业版批量生成短视频与门店素材，替代部分外包拍摄预算。"
-    },
-    {
-      "title": "美国参议院拟立法收紧字节获取先进AI芯片",
-      "explanation": "美国参议院提出法案，拟收紧阿里、腾讯、字节获取先进AI芯片的渠道。若落地，字节大模型训练的算力供给将受政策约束，进一步强化其推理优化与国产算力替代路径。",
-      "analysis_points": [
-        "政策变化：法案拟限制中国科技公司获取先进AI芯片，字节的海外算力采购与训练扩张面临合规不确定性。",
-        "商业价值：算力受限可能推高模型服务成本，广告主与商家需关注火山引擎定价策略是否随算力政策调整。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "ET Enterprise AI",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQNlZhSjhqTU1NX04wVmFmcVVqTVNSTmhOdEEybVlTYVB0dEsyUHpjdVRhaHJjZlZTSl9kSXZVTFdZUUdXYzVlOXJWQWNPbkhrRWRQbXo4RHM0enl6OWhfcmNWRkhjMXc3b05WYm1tN0c3NE9nd095ekdaMTJvdlVPYmpFTUVNbDZQcGFqNEZlWDdHUTBzRVdzdGFmakctWEtqa2Zra1ZUc21Tbmd4STJOZmpMcS1jb05kN3VidFhLLU41cXlYSE1WU1dlbld1WFE1eHFjREs0TWQwWkFSZDRKZ2RyMjhXeW94LUlTVURSXzFkb015Z1N6R1lNbk5tN0huUGQ3S1N5TXEwajFNNEQ1SHlnRDJURTdJbHNNaDJjdUVoTFhYSXVMVnFiRFNrMkFqbTdxRk8wWk9iLW_SAYQCQVVfeXFMTUJ0UlBQMmp5SXNDRHhsLWZuV2RJRzlpSHpBQTR4aTZNTThscndCWWF4TVBNRDlQRXBnLUhOU2JlMUdOWUkxcUJGWDM2NUdodXJxN19qQW9Wd1Z0emxjdVpnMDRsd1hJZ1kyY3JjcW5hQU1rQW5EaW9xblptQ0w4SDBKOFd6UGlKdmNMOUViSEwyeEVLMDk3dFpZVWJNbVZrZXgwM1YxcEZqVEdEbExzTUd0NWJGcGwzQ0ZTRWJzMm40aTNsd3lhTExSejhZWmdpSDU2Y0ZHWnpid3NuT29Mclh2NGpqNzhTcUpOYm03OWpzRVFsTm1VZkU4SE8zYkR6akhjZlk?oc=5",
-      "local_life_hint": "本地生活广告主应关注算力政策对模型服务价格的影响，提前锁定年度投放预算。"
+      "local_life_hint": "组织收拢后火山引擎ToB销售与产品迭代可能提速，商家可关注其企业Agent方案的更新节奏。"
     },
     {
       "title": "字节发布Seed3D 3.0，4K几何8K纹理生成3D资产",
@@ -218,88 +189,116 @@
       "local_life_hint": "本地生活商家在视频素材采购上应综合评估质量与版权合规，避免只看单价选择低价模型。"
     },
     {
-      "title": "火山方舟知识视频Agent上线，低价生成需防重复任务",
-      "explanation": "火山方舟上线知识视频Agent，可低价生成知识类视频，但需防范重复任务带来的算力浪费。这是火山方舟从模型API向Agent应用层延伸的动作，降低知识内容生产门槛。",
+      "title": "火山方舟上线知识视频Agent，低价生成知识类视频",
+      "explanation": "火山方舟上线知识视频Agent，以低价生成知识类视频，但需防范重复任务与内容同质化。这是火山方舟从模型API向Agent应用层延伸的动作，面向企业批量内容生产。",
       "analysis_points": [
-        "产品变化：火山方舟从提供模型API扩展到知识视频Agent，用户输入主题即可生成知识类视频，单价较低。",
-        "商业价值：知识类内容适合本地生活商家做门店科普、产品讲解，但需设计任务去重机制避免重复扣费。"
+        "产品变化：从提供模型API到提供知识视频Agent，用户输入主题即可批量生成知识类视频，交互从“调模型”变为“提需求”。",
+        "对商家的价值：知识类视频是本地生活商家做科普、探店、产品说明的低成本素材来源，可关注其批量生成与去重能力。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
       "source": "quasa.io",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGRrOUUxR0xHM1BOSUFabTFvU3N6cVItY1Y3M1l4Q29VR3V3YVlCd3NJSnVBalJVTFBNdFBpSFZFeEZwRE1BR0ZHWU9xaUlHUW9POFJDNEdBbFFlQUJOc1hBZ1VKWWdfTThjdjV2cGNzQUFpZ1BEU2Z1eWJIUlkzRzV4Zjd2cDF6TUlpOHRrYjZxTHdValUzenV3MDNtcnh4aTJJNXBXcUZJWWpkc0V3WXd0UQ?oc=5",
-      "local_life_hint": "本地生活商家可用知识视频Agent批量生成门店科普短视频，但需设置去重避免重复计费。"
+      "local_life_hint": "商家可用知识视频Agent批量产出探店、科普类短视频素材，降低内容制作成本。"
     },
     {
-      "title": "AI短剧三国杀：字节加码，视频模型竞争转向生产链路",
-      "explanation": "AI短剧成为腾讯、快手、字节加码的焦点赛道，竞争从模型特效转向短剧生产链路。字节以Seedance+即梦+红果的组合切入，试图把视频模型能力直接对接短剧产能。",
+      "title": "豆包工作接入Kimi K3.2 Flash，多模型聚合服务高频办公任务",
+      "explanation": "豆包工作接入Kimi K3.2 Flash，此前已支持DeepSeek V4.1 Flash、GLM-5.4、MiniMax M4、Seed 2.2 Turbo等多款模型。豆包工作走多模型聚合路线，按任务匹配性能、速度与成本。",
       "analysis_points": [
-        "竞争变化：AI短剧从单点模型比拼转向“模型+平台+分发”全链路竞争，字节以红果短剧作为分发出口。",
-        "商业价值：短剧制作方可用字节工具链降低单集成本，广告主可关注短剧植入与信息流投放的组合机会。"
+        "产品变化：豆包工作从单一模型驱动变为多模型聚合，用户可按高频任务场景选择均衡性能、速度与成本的模型。",
+        "对商家的价值：多模型聚合意味着企业办公Agent可按任务成本动态调度，商家在采购AI办公工具时可关注其模型调度与成本控制能力。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/045/910.htm",
+      "local_life_hint": "多模型调度可降低企业AI办公的单任务成本，商家可关注其在高频客服场景的性价比。"
+    },
+    {
+      "title": "即梦AI把工具做成生产线，300家短剧机构入场",
+      "explanation": "即梦AI吸引300家短剧机构入场，把创作工具做成生产线，并从内容创作平台向生产力工具转型。这标志即梦从C端创作工具向ToB生产链路延伸。",
+      "analysis_points": [
+        "产品变化：即梦从单点创作工具升级为短剧生产线，覆盖从脚本到成片的批量生产流程，面向短剧机构等专业用户。",
+        "对商家的价值：短剧生产线模式可复用到本地生活商家的批量短视频素材生产，商家可关注其批量出片与一致性控制能力。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YRC12UUJ6STZ5amNCcUpTQUNFbkE0VFdpNy1Rejh3ckgyNjJlZnFMbnRGT3M5QVk0UVNUdVZBa1ZDRWxuQldSQmhwTzhTMjlDbGlBX0liajE?oc=5",
+      "local_life_hint": "短剧生产线模式可复用到本地生活商家批量短视频素材生产。"
+    },
+    {
+      "title": "美国参议院法案将字节列为限制获取先进AI芯片对象",
+      "explanation": "美国参议院提出法案，将字节等公司列为限制获取先进AI芯片的对象，扩大对中国获取先进AI芯片的限制。监管与地缘因素持续影响字节AI商业化的海外节奏与算力供给。",
+      "analysis_points": [
+        "监管变化：法案把字节纳入先进AI芯片获取限制对象，限制范围从企业清单扩展到芯片获取环节。",
+        "对商业化的意义：芯片获取受限可能推高算力成本与供给不确定性，火山引擎的海外业务与模型迭代节奏需关注合规与替代方案。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "medium",
-      "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xdjV6QzlYMGZhc2NNdmxsczladE1ZZ1cyajIzczNSZW1nejdTaVhFczdmZXlZRmVwQmJhdWJscEY0bXRFTmxVUw?oc=5",
-      "local_life_hint": "本地生活品牌可尝试短剧植入+信息流组合投放，借助AI短剧的低成本产能扩大曝光。"
+      "source": "Tekedia",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWnNPT1pDVUY4eGNGZFZOdFNEbHBWZ0JkVHRSY0hidjI0Rlp1anI2LVBoMTFPaU1xdGU0R0FJQWY4OHhUeXRTMHkyLVA1QnhudFJaeVBZdHFkcnZBM1pZT3gwLVAzVnQtckpvYnZZVUI3UW9YWEswRktOTWQyMHVXMlc1cWk5TUhkRzByUXVkY2NoZ19uRmpDX0x1a0dwNG9yRlJud2NLLTRoX29QZlJGQVBOXzZPY1BZdjE0OVR2a3E2Y1U4N1ZtcXhkLWVSeDdFQkdlMw?oc=5",
+      "local_life_hint": ""
     },
     {
-      "title": "火山引擎加码企业级智能体，覆盖金融航空物流零售",
-      "explanation": "火山引擎加码企业级智能体应用，覆盖金融、航空、物流、零售等领域。智能体从演示走向行业落地，零售场景与本地生活营销的衔接值得关注。",
+      "title": "TikTok Shop美妆品类生意爆发，内容电商成美妆增长引擎",
+      "explanation": "TikTok Shop美妆品类生意持续爆发，内容电商成为美妆品牌增长引擎。美妆的高视觉、高种草属性与短视频直播天然契合，验证了内容电商在特定品类的转化优势。",
       "analysis_points": [
-        "产品变化：火山引擎企业级智能体从通用能力扩展到金融、航空、物流、零售等行业场景，强调开箱即用。",
-        "商业价值：零售行业智能体可承接客服、导购、营销自动化，本地生活商家可评估其与门店运营系统的对接。"
+        "品类变化：美妆在TikTok Shop形成规模化生意，内容种草到下单的链路被验证，品类打法可复制到其他高视觉品类。",
+        "对商家的价值：美妆品牌可把达人种草与直播转化组合投放，本地生活商家可借鉴其短视频种草+即时转化的素材结构。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "WWD",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
+      "local_life_hint": "本地生活商家可借鉴美妆的短视频种草+即时转化素材结构。"
+    },
+    {
+      "title": "火山引擎加码企业级智能体应用，覆盖金融航空物流零售",
+      "explanation": "火山引擎加码企业级智能体应用，覆盖金融、航空、物流、零售等领域。Agent从通用能力走向行业化落地，零售等场景与本地生活商家运营高度相关。",
+      "analysis_points": [
+        "产品变化：火山引擎企业级智能体从通用能力扩展到金融、航空、物流、零售等行业场景，交付形态更贴近业务流程。",
+        "对商家的价值：零售场景的Agent能力可迁移到本地生活门店的客服、库存、营销自动化，商家可关注行业模板的复用性。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
       "source": "东方财富",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15enNKQUowcDZJZUlqTFcySERrRHBWbTNfWDRRNzlBN2l3SkJkVnFOM2V5VXBMWEFGcXhnS3F4NkliWWdWYVVQampLRTM2Y3RfUlowTnRMQVpNRUE4elJGYg?oc=5",
-      "local_life_hint": "本地生活商家可关注零售行业智能体是否开放导购与营销自动化模块，用于门店私域运营。"
+      "local_life_hint": "零售场景Agent能力可迁移到本地生活门店的客服与营销自动化。"
     },
     {
-      "title": "博主拆解字节盈利逻辑：把用户免费使用时间变现",
-      "explanation": "有博主拆解字节盈利逻辑，认为其核心是把用户免费使用时间变现。这一框架同样适用于豆包、即梦等AI产品：先用免费时长做大使用规模，再通过广告与增值服务变现。",
+      "title": "谭待：新模型可能追上Seedance 2.0，视频模型版权保护成核心",
+      "explanation": "火山引擎总裁谭待回应视频模型竞争，称最近新出的一些模型可能追上了Seedance 2.0的水平，并强调视频模型版权保护成为核心。竞争焦点从能力领先转向版权与合规。",
       "analysis_points": [
-        "观点变化：把字节的盈利模式归纳为“免费时长—注意力—广告变现”，AI产品延续同一路径。",
-        "商业价值：广告主可预期AI产品在积累用户时长后开放更多广告位，提前规划AI场景的投放预算。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "low",
-      "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1Zia3BZVVFNc0hHWThUZV8xRnhOaFczLTg0dEl3WkptYmZwR3pLX3A1RkR4d0JxV3JLYTQxakFhcDdMZC00WHFYR1lKVVUwdVZKSVJkcW9JNG16cGUybUV0bmhDM2ZQbWk2V1NmejlCbC01a05VWEtrZVg1cWQtbUxPUnA?oc=5",
-      "local_life_hint": "本地生活广告主可关注豆包、即梦等AI产品开放广告位的节奏，提前测试AI场景投放。"
-    },
-    {
-      "title": "TikTok在美独立性再遭议员质询，合规风险持续",
-      "explanation": "美国议员再次质疑TikTok与字节跳动的独立性。在TikTok Shop加速扩张的背景下，合规与数据独立性问题仍是其美国商业化路径上的长期变量。",
-      "analysis_points": [
-        "监管变化：议员质疑TikTok与字节的关系，可能推动更严格的数据隔离与运营独立性要求。",
-        "商业价值：品牌在TikTok Shop投放需关注合规审查对广告审核与数据回传的影响，预留政策缓冲。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamxKR0pDeVhYcEFCejZQRjBqSGlqQzVncW9hbnVLNFN4TUpsaEJBcTBydFJHTDRvcVVlRDBGX3hHNTlGOXhVY1pYT2MtR0xfUkFpbnp5NVJmN2xXdDZWVzFESi05bldFejNqZTJyZUtJOUdldWI4QzRZNU8wNUFfWW9fZGRnQ3Nod1A5WEZGaTJCUktyTnBoQmJGLVVHOG5jV1N6ZkRTZ3J0UQ?oc=5",
-      "local_life_hint": "有海外投放计划的本地生活品牌，应关注TikTok合规政策变化对广告账户与数据回传的影响。"
-    },
-    {
-      "title": "Seedance 2.6定价为谷歌视频AI的3.6倍，走高端路线",
-      "explanation": "有分析指出Seedance 2.6定价约为谷歌视频AI的3.6倍，走高端能力路线而非价格竞争。这与火山引擎“不存在价格战”的表态一致，说明字节选择以能力溢价而非低价抢量。",
-      "analysis_points": [
-        "定价变化：Seedance 2.6单价约为谷歌同类产品的3.6倍，定位高端能力而非性价比。",
-        "商业价值：广告主需按场景分层选择模型，高价值创意用Seedance，批量素材可选Flash档控制成本。"
+        "竞争判断：谭待认为新出模型可能追上Seedance 2.0，说明视频模型能力差距在收窄，竞争转向版权与合规。",
+        "对商家的价值：版权保护成为核心意味着商用素材的授权与合规成本上升，广告主需关注生成素材的版权归属与商用许可。"
       ],
       "category": "观点与深度",
       "type": "opinion",
       "impact": "medium",
-      "source": "FourWeekMBA",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXJJQnNRRmFvbnZ0cnBxWUE4djBSMmVUWnFXWW1wMWJBSmlZbmlseDVFbm5UcmVlN19vTW1jOWVHV214d09FTk1WR3E3aFZyUWxobEM4dWZnTmw5N3o5dlBWMXBxRFpKMDQzWTNMaVFub3FNbDd2RlJfLWlFZkx6eXQ0ek1tdk5pbTlVSVp3?oc=5",
-      "local_life_hint": "本地生活商家可将高价值主视觉交给Seedance旗舰版，日常素材用Flash档，平衡质量与成本。"
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80OHlKT21zUDk1RWFKMW8wWjBkSEt6Q2pBWXVmMU5ydzJaOVpQcjBYQXI4TTJzdjhGWmdzSGNmRzhrdGliWmV5MGV4N0NOb2NoeE9pdzcyb0JJUWxtbjdScA?oc=5",
+      "local_life_hint": "商用素材版权合规成本上升，广告主需关注生成素材的版权归属与商用许可。"
+    },
+    {
+      "title": "字节2026：一个豆包，两种生意，C端流量与企业服务并行",
+      "explanation": "36Kr分析字节2026年“一个豆包，两种生意”，即C端流量变现与企业服务并行。豆包既是C端入口也是企业AI底座，双轨模式决定字节AI商业化的收入结构。",
+      "analysis_points": [
+        "模式变化：豆包从单一C端产品扩展为C端流量与企业服务双轨，企业侧通过火山引擎与豆包工作变现。",
+        "对商家的价值：双轨模式意味着豆包生态的广告与Agent入口可能同时向商家开放，商家可关注其流量入口与企业工具的组合价值。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0wWDFqMWlmc3NGTWVPNWxYZzNsRGxwN1VJSEVsRTdCdWktNmt2N3ZSS1VGVWxianU3Z1gtdDAycXA0SWluMzNyZjBnVVluZw?oc=5",
+      "local_life_hint": "豆包生态的广告与Agent入口可能同时向商家开放，可关注其组合价值。"
     }
   ],
   "mode": "ai"
