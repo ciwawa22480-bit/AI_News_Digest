@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-23T07:50:50.451438+00:00",
+  "generated_at": "2026-12-23T14:16:25.287658+00:00",
   "week_range": "12.21-12.23",
   "date_display": "12.21 - 12.23",
-  "editorial_summary": "本周共汇总 26 条 AI 商业要闻，其中高影响 3 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源；豆包工作日活突破1200万，月增50%成字节新爆款；字节被曝向英特尔Crescent Island芯片下大额。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "editorial_summary": "本周共汇总 36 条 AI 商业要闻，其中高影响 6 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源；Intel reportedly lands up to；登记材料造假、入网信息不实等，山西省市场监督管理局公布五；Live shopping has been a big；字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
+      "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
       "字节发布Seed3D 3.0，4K几何8K纹理生成3D资产",
-      "火山引擎FORCE大会发布Seedance 2.6等全新模型",
-      "火山方舟上线知识视频Agent，低价生成知识类视频"
+      "火山引擎FORCE大会发布Seedance 2.6等全新模型"
     ],
     "opinions": [
+      "Intel reportedly lands up to $22 billion",
       "字节把顶级芯片留给语言模型，Seedance走性价比路线",
-      "字节2026：一个豆包，两种生意，C端流量与企业服务并行",
-      "AI视频下半场：即梦带着生产力上桌"
+      "字节2026：一个豆包，两种生意，C端流量与企业服务并行"
     ],
     "ecosystem": [
-      "字节被曝向英特尔Crescent Island芯片下大额采购承诺",
+      "登记材料造假、入网信息不实等，山西省市场监督管理局公布五起“幽灵外卖”典型案例",
       "特斯拉中国接入豆包，大模型上车再添头部客户",
       "OpenCode接入DeepSeek V4 Pro，基于火山方舟API实战"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（13 条），高影响条目占比约 12%，商业化叙事仍由头部驱动。",
-    "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
+    "本周内容重心在「大厂动向」（25 条），高影响条目占比约 17%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
-    "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。",
-    "算力与基础设施投入持续加码，芯片/云侧的博弈直接影响上层模型与应用的成本曲线。"
+    "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
+    "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
+    "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。"
   ],
   "local_life_insights": [
     {
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节在“技术能力底座”上的改造集中在三处：企业级Agent把模型能力封装成开箱即用的场景工具、算力按ROI分层并压低存储成本、视频模型以版权合规替代价格战。对拿商家预算做外投的团队而言，这意味着未来外投的素材生产会更依赖场景化Agent、成本结构会因分层算力而重构、合规授权将成为素材采购的硬门槛。",
-  "total_items": 26,
-  "high_count": 3,
+  "total_items": 36,
+  "high_count": 6,
   "items": [
     {
       "title": "字节调整组织架构：CEO直接负责大模型业务，整合分散资源",
@@ -64,32 +64,63 @@
       "local_life_hint": "组织收拢后火山引擎ToB销售与产品迭代可能提速，商家可关注其企业Agent方案的更新节奏。"
     },
     {
-      "title": "豆包工作日活突破1200万，月增50%成字节新爆款",
-      "explanation": "豆包工作日活突破1200万，DAU月增50%，成为字节又一个超级爆款。办公场景的高频使用说明豆包已从娱乐型助手转向生产力工具，用户粘性和付费潜力同步提升。",
-      "analysis_points": [
-        "能力变化：豆包从通用对话助手扩展为办公生产力入口，工作日活1200万、月增50%，高频办公任务成为增长主引擎。",
-        "对商家/广告主的价值：办公场景用户付费意愿更强，品牌可围绕文档、会议、素材生成等场景做工具型投放与联合营销。"
-      ],
+      "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to want over two million accelerators",
+      "explanation": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants — Alibaba, ByteDance, and Tencent said to wan",
+      "analysis_points": [],
       "category": "大厂动向",
       "type": "fact",
       "impact": "high",
-      "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xVFp2VlhHWU9ZSEx2dllReHB6V2IxbVViNTU3ZjV5UnlaSTZpb2hXbUlmSUlvSWNNd2xLNTN5U2w3WFVGaTBXTHU0dFlycFBQaTRWVkVJeWtZVjZ4ZTN3bw?oc=5",
-      "local_life_hint": "办公人群是本地生活高客单消费主力，可借豆包办公场景做定向触达。"
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEp6S29rdnJqZldUX3RqWk5HQVVDN3hFNklrOUZ4dW9fOUZZNVZkck5DeGRUTG1XaWx6WTNmOWlndnhpbGdXbUt2bjNiQ3ZnRzh0dHZEd3pIMzREZkJHdzJqZHJvYk5COEU4UmdiVjJ1TUp1QWUyX3dXVV9MOVF0azVYUG56RjhoZmdtOE9zZjladFFwcGhTNVNpY3BBbWpXOXpOU3hBY3pQck5rcW5SeVIwUERaa05kMVR5T3B5Vk5qU2xFeEJ4Vy1GdHhvQ3BBamtST1o5VlRiZ2UzME1lallXazF1NmphY183U0lJczc0SnBBNWZ0RDJaZnozbVJjNFM3dU1zUF9RYWpoQ2xzXy1jblpKRmJEVk1SU0lZRExOLU90a0JpMGY3T3M4Ump0SFpIVWxRUGo1dFNJQkhCbHFJT1l1d1lQaEh3Q0c3R3FvUEh3bDM4UXI4VHpDNm1SeXhJdw?oc=5",
+      "local_life_hint": ""
     },
     {
-      "title": "字节被曝向英特尔Crescent Island芯片下大额采购承诺",
-      "explanation": "字节与阿里、腾讯合计向英特尔Crescent Island AI GPU下超200万颗加速器承诺，金额或达220亿美元。算力采购多元化是字节对冲供应链风险的关键动作，也影响其AI推理成本结构。",
+      "title": "登记材料造假、入网信息不实等，山西省市场监督管理局公布五起“幽灵外卖”典型案例",
+      "explanation": "IT之家 12 月 23 日消息，为进一步规范网络餐饮服务经营行为，压实平台及入网商户食品安全主体责任，山西省市场监督管理局公布了一批 2026 年“铁拳”行动暨“幽灵外卖”典型案例。案例聚焦登记材料造假、入网信息不实、平台审查失职等问题。 IT之家附典型案例如下： 一、太原市尖草坪区市场监管局查处",
       "analysis_points": [
-        "能力变化：字节算力采购从单一供应商转向英特尔等多元来源，超200万颗加速器承诺锁定长期供给。",
-        "对商家/广告主的价值：算力供给多元化有助于稳定推理成本，视频与Agent类服务的价格与可用性更可预期。"
+        "IT之家 12 月 23 日消息，为进一步规范网络餐饮服务经营行为，压实平台及入网商户食品安全主体责任，山西省市场监督管理局公布了一批 2026 年“铁拳”行动暨“幽灵外卖”典型案例。案例聚焦登记材料造假、入网信息不实、"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "high",
-      "source": "Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEp6S29rdnJqZldUX3RqWk5HQVVDN3hFNklrOUZ4dW9fOUZZNVZkck5DeGRUTG1XaWx6WTNmOWlndnhpbGdXbUt2bjNiQ3ZnRzh0dHZEd3pIMzREZkJHdzJqZHJvYk5COEU4UmdiVjJ1TUp1QWUyX3dXVV9MOVF0azVYUG56RjhoZmdtOE9zZjladFFwcGhTNVNpY3BBbWpXOXpOU3hBY3pQck5rcW5SeVIwUERaa05kMVR5T3B5Vk5qU2xFeEJ4Vy1GdHhvQ3BBamtST1o5VlRiZ2UzME1lallXazF1NmphY183U0lJczc0SnBBNWZ0RDJaZnozbVJjNFM3dU1zUF9RYWpoQ2xzXy1jblpKRmJEVk1SU0lZRExOLU90a0JpMGY3T3M4Ump0SFpIVWxRUGo1dFNJQkhCbHFJT1l1d1lQaEh3Q0c3R3FvUEh3bDM4UXI4VHpDNm1SeXhJdw?oc=5",
-      "local_life_hint": "推理成本稳定后，视频类广告素材的批量生成价格更可预期。"
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/556.htm",
+      "local_life_hint": "与本地生活/广告营销相关，可评估在投放、素材或商家侧的落地机会。"
+    },
+    {
+      "title": "Live shopping has been a big draw for TikTok Shop holiday users",
+      "explanation": "Live shopping has been a big draw for TikTok Shop holiday users",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUZGOVAyYVRjcWs0bmI3bENMSW1VXzdVQmZsZzFYZFZvaVVNR3JnU1htTllDWlkzTE9wVVdocHp5SVZ6dlE4dFdwS0dBQ0Ezb1FPTjk2VF9CRE16NVhZWEFoYUdJSFphdHNsYTdrR0dqY2pvaEFLNzJmcklzV1h5eGlITG5yU3V6TVNhRE1TM1hCWXpwa0VEVGhlM0V1QW8?oc=5",
+      "local_life_hint": "与本地生活/广告营销相关，可评估在投放、素材或商家侧的落地机会。"
+    },
+    {
+      "title": "字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收入破1000亿",
+      "explanation": "字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收入破1000亿",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCWEdsNG9aS2hjczZuT1NLeF9HZkNwMFV6VXFRMUdsZ3FVLUxpSTRTaWwzMmJKY0F0ZmM5QnduWXZvV2VELTBHTEo4Wk5Id1ptaXdzY3BnS3ZyU3RWQnlwRUpzYkhDSGN5YVJj?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
+      "explanation": "IT之家 12 月 23 日消息，据《科创板日报》报道，面壁智能今日在 TechDay 发布 MiniCPM-o 5.5 模型， 官方将其定义为原生全双工全模态智能体 ，计划当天稍晚开放线上体验，后续开源。 据介绍，该模型采用混合专家架构（IT之家注：MoE）， 总参数量为 350 亿 ，推理时激活",
+      "analysis_points": [
+        "IT之家 12 月 23 日消息，据《科创板日报》报道，面壁智能今日在 TechDay 发布 MiniCPM-o 5.5 模型， 官方将其定义为原生全双工全模态智能体 ，计划当天稍晚开放线上体验，后续开源。 据介绍，该模"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/046/442.htm",
+      "local_life_hint": ""
     },
     {
       "title": "字节发布Seed3D 3.0，4K几何8K纹理生成3D资产",
@@ -330,89 +361,148 @@
       "local_life_hint": "豆包生态的广告与Agent入口可能同时向商家开放，可关注其组合价值。"
     },
     {
-      "title": "Seedance 2.6接入MixVio，模型分发走向多平台嵌入",
-      "explanation": "MixVio AI接入Seedance 2.6与Kling 4.5 Preview，模型家族达50个。视频模型正从自有App走向第三方聚合平台分发，渠道竞争加剧，谁能被更多创作工具默认调用谁就拿到预算。",
-      "analysis_points": [
-        "能力变化：Seedance 2.6从即梦自有平台扩展到第三方模型聚合平台，触达更多海外与专业创作者。",
-        "对商家/广告主的价值：多平台可调用意味着素材生产工具选择更多，广告主可比较不同聚合平台的调用成本与效果。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "The Des Moines Register",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXljc0lLckRNYUxRdFBsUWRRSzVfZWdFZFlxWVlpb0xEbFhnMnJJUDZuNFlLT0txSEEwUi00NzktU1YzcWRyYVZxUFpzWmdKU0p4aE1QZWJQaXBIeGxnbVQtWi1KcFFOWWVWdkFDcGFmZTBFT1NpUzF2emhGUXYxbkEweVdhbFc3Tk9PSDBtVmhrV1hJdGQ4ZE5ZUUJ2WlJPV01Ca0Q2MGljWm9SdEFjdGlxcV9jZ1hISFoyNmUyOHpUbTJja3ptckcwVFJrVkM1THhpbQ?oc=5",
-      "local_life_hint": "广告主可比较不同聚合平台的视频模型调用成本。"
-    },
-    {
-      "title": "AIVA ME7搭载端云双引擎豆包，预售价25万起",
-      "explanation": "AIVA ME7搭载端云双引擎豆包大模型，预售价25万起，座舱可联动股票行情、氛围灯等生态服务。豆包以端侧部署形式规模上车，AI能力向具身智能SUV延伸。",
-      "analysis_points": [
-        "能力变化：豆包从云端调用升级为端云双引擎部署，端侧推理降低延迟并支持离线场景。",
-        "对商家/广告主的价值：端侧AI让座舱内服务推荐更实时，本地生活服务可借车载入口做行程中触达。"
-      ],
+      "title": "ByteDance’s Nubia to Disable AI Agent Services Amid Permission Refusal From Key Apps",
+      "explanation": "ByteDance’s Nubia to Disable AI Agent Services Amid Permission Refusal From Key Apps",
+      "analysis_points": [],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
-      "source": "汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdzYyZGxWSE9NUUFkazBSRnczOWRGVVJlSlRLUS1DSXlZOHA0N0NfWlFmd1p4RzBsOFpjYUl1VG1nTkctNEQ3OWg1VEJ3Xy1Tem1MWDZVcFpuM3c?oc=5",
-      "local_life_hint": "端侧AI让座舱服务推荐更实时，可探索行程中本地服务触达。"
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmM1d3hYOEsydWR6cURaYklLU0xkRzI2SnVTQ1g2U29qdk9JVVJadnlRMGl6bGtrWlE1ZVA0eVVZUlJCemtxZGpZQ3g4amVJbUR3OW8yNGxZb1BaVDVsSWxvRjFCSEpySkhCbzJ6VXIzcjZLeURpUm8zY0Z2c1c0UU83aEZoWjlPTloxRUltTXM1dTBFMnlraC1EOGt3TG5TXzhvbnJEV0YwT1Z1SVF6UWFHTDZEX0k?oc=5",
+      "local_life_hint": ""
     },
     {
-      "title": "英特尔携手火山引擎，释放云边端协同算力价值",
-      "explanation": "英特尔与火山引擎合作推进云边端协同算力，让AI算力各尽其能。算力基础设施的协同优化直接影响推理成本与延迟，是字节AI商业化降本的关键一环。",
-      "analysis_points": [
-        "能力变化：火山引擎算力从单一云端扩展到云边端协同，提升推理效率与资源利用率。",
-        "对商家/广告主的价值：推理成本下降有助于视频与Agent类服务降价，广告主可期待更低的素材生成单价。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "通信世界网",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tZFRNMVdqTzljZnd5Rk1jeC1pOFdoOEdSXzJqRm5FUFRzZi1aUlJDNXNMWlRKUXVaOWhRRVB6V01XYWNXd2VMVWhITXExLUtV?oc=5",
-      "local_life_hint": "推理成本下降有望带动视频素材生成单价走低。"
-    },
-    {
-      "title": "即梦AI toB：从内容创作平台转向生产力工具",
-      "explanation": "即梦AI正从内容创作平台转向生产力工具，toB化成为视频AI下半场的胜负手。工具链深度比单点生成质量更能决定留存与付费，即梦借此切入企业创作预算。",
-      "analysis_points": [
-        "能力变化：即梦从面向C端的内容创作平台升级为面向企业的生产力工具，强调工作流与批量生产。",
-        "对商家/广告主的价值：企业可把即梦嵌入素材生产流程，降低外包制作成本，提升投放素材迭代速度。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "手机网易网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3RFoyNFN1T09uUUo0MnlJZzBhMG84UlBkczNsX1dVcG5BSkZfNVdGMTlNenBGc3VmVzF4aXFhT2Z3NldXT0h0SF93MDkzd0kxc0RoYjIzOUZkVTlvTkU4bm5n?oc=5",
-      "local_life_hint": "商家可把即梦嵌入素材生产流程，降低外包制作成本。"
-    },
-    {
-      "title": "AI视频下半场：即梦带着生产力上桌",
-      "explanation": "分析指出AI视频进入下半场，即梦以生产力工具定位切入。视频模型竞争从生成质量转向工作流与批量生产能力，即梦试图抢占专业创作入口。",
-      "analysis_points": [
-        "能力变化：即梦从娱乐型生成工具转向生产力平台，强调批量与工作流能力。",
-        "对商家/广告主的价值：批量生产与工作流能力直接决定广告素材的迭代效率与成本。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "风闻",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xS3ZtN2dELW9jYWVwNTFwUFg0Y2ZUU0Q1TlpFa3FqY3c4dk9wY0JtTzl6Z1NxTjhPN29kYjZlakVqcHFMbC1HZGc4RG1iSWtTbGtLZzUwLUgzakU?oc=5",
-      "local_life_hint": "批量生产与工作流能力决定广告素材迭代效率。"
-    },
-    {
-      "title": "豆包App图标更新，品牌视觉持续迭代",
-      "explanation": "豆包App图标更新引发网友调侃。品牌视觉迭代背后是豆包持续强化C端认知，为办公与企业服务导流做铺垫。",
-      "analysis_points": [
-        "能力变化：豆包品牌视觉更新，强化C端认知与产品辨识度。",
-        "对商家/广告主的价值：品牌认知提升有助于豆包生态内的广告与联合营销触达更多用户。"
-      ],
+      "title": "TikTok Shop To Launch In Canada And South Korea In 2027",
+      "explanation": "TikTok Shop To Launch In Canada And South Korea In 2027",
+      "analysis_points": [],
       "category": "大厂动向",
       "type": "fact",
-      "impact": "low",
-      "source": "手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT3dOZE55aG41bVJMMUtKaTc0a3J4N01YbUZfYkJWLW9DNWlMV0Y4Vk5Lb192R3pyT3hNdW14LVJSdDZlYUVOV0kwUGhxQ1dIQlBkaTRpTTRDSktEZ1RTRktFNmMtTkRXZmpLVHNCVVpXcW50REZQRWJpeTNYeFNsTGhB?oc=5",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZEE0cE9uaG13NHJ5aHc4eXJYY0xRWThQeDVNVlBSYnJoak5kdTNiMHRnb2hUSE1FRlh5TmFvSkU3RUc1alZ1NWM4V1R6UWdMMzVKZ01QQ3F3WjUyLXYxcDFoS2sydS0xQVJQa2EwTXdJUThGUXBTdEhES0otMzcxZXFSdDEySUNERzBKNDFQMA?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "字节跳动发布多款全新模型及产品",
+      "explanation": "字节跳动发布多款全新模型及产品",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVzUwMW9xZEZlcnNRQXllZEl1ZDVNaF94MzZMMURGb2oxVm90WFlsSWJfNGFFWkZmREpDbUx3d05Cc21XNkxfUE4zdTM3eDlhMFVyS2VhTjhNTEpvZ0pzUGFQcDRPaXl3SzAzZUlSUjZVUQ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热",
+      "explanation": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aNXB2WnQ4UUY4cVg0Z1dkNXpUUXdPM09ydXJGQ3k5U2NPY2pZYUxyWjFkeDlkLXV5SG1oY2hNYlIwSjhsMEpIMENSZ0VXRmlGeEVKMXhqdDhnTUhydHJGclpLajk?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "博主拆解字节跳动盈利逻辑：用户免费使用时间被变现",
+      "explanation": "博主拆解字节跳动盈利逻辑：用户免费使用时间被变现",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX1Zia3BZVVFNc0hHWThUZV8xRnhOaFczLTg0dEl3WkptYmZwR3pLX3A1RkR4d0JxV3JLYTQxakFhcDdMZC00WHFYR1lKVVUwdVZKSVJkcW9JNG16cGUybUV0bmhDM2ZQbWk2V1NmejlCbC01a05VWEtrZVg1cWQtbUxPUnA?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "explanation": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "analysis_points": [],
+      "category": "初创动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Intel wins China AI chip commitments from ByteDance, Alibaba, and Tencent",
+      "explanation": "Intel wins China AI chip commitments from ByteDance, Alibaba, and Tencent",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEhQQ1l4emRzWWV3UUpoSkhDdVkxOW4zdlVDZDRiU2t1OGJfOTU1MGRFMXY3eFBNWWxJS0ViQVNxMDhtX3BDY3laMnhGSUR5Y3hhVmtVbDZlSUEwbXRGaW0wSzVXRUVpWDJsU1VWeEszb0ViT05WbFpBZFA2dkdjU25fNk5yQQ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "ByteDance, Alibaba and Tencent Commit to Over 2M Intel Crescent Island AI Chips Worth $20B+",
+      "explanation": "ByteDance, Alibaba and Tencent Commit to Over 2M Intel Crescent Island AI Chips Worth $20B+",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXpVb09naGZHQWEzX0RkNXF5emgtZUNBYUVHa0ZVVmVweDRYRE5qZF9XakNRNVNVaGxwWnhnaUlBb1UtV3l6bEU5VUt0WHZ1dGZvZXNKYWJRQWFjSnJYeVcwZFhtZ0VxNHlyX3YwM1hZdVJRY0NRZl9hYTBvTHlSNkhjdkNkbGtpRldIWUY3NGp0U0NjbEhuTE9kSTVZSzR2bEZOdXFuVk4?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Nvidia’s China Trouble Is Intel’s $20 Bn Opportunity: ByteDance, Alibaba, Tencent Line Up For AI Chips",
+      "explanation": "Nvidia’s China Trouble Is Intel’s $20 Bn Opportunity: ByteDance, Alibaba, Tencent Line Up For AI Chips",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN29ON2htR2lRbXNUSkxuQTluTHRVSDVpSnVGNGgxZlNrOEtkNDllWkRXbHVTTUl5eFYxaklXTVJqM204dm1kN1MtY0h6UEw4NEhITVlQU1NsYmlBdnlIMTNwWlUzc1dMOHBhSEdQNG9vUy1FRnBTVEdUVDFZbUxuV2s3SmN6bURzdHBIaU1JYm5FU1g1X0FfV3ZPdG5DY2tkTGVMMURMdzJqWlBBZ0hvN0wtbzJLdUdJS18yazE1aWtmdkx3ano5V2VvT1M0UF83Sk9NYVBMRXJwdW_SAeMBQVVfeXFMT2NnUG5qWEEzZ1V5cFdYajhEWFVWUy1HeDIxQlBMVFQ0U1lsNW9VeUktZ1Y2S0xxQmw1Tlc1cTBIMlFwVXFQRzQ0bnZjbDljWklNR2RoNTJxVkVPaHlQM3YwLTZ4ZUZ4TndiNFJhdDJGTWJkdkZyS2tZU3JuTHhETkV5Q2pRUWNJeTktNjg1SkFjWHVDLU84cFNZUnltVFF6UC1XQnh6TzBEbVZwd2pySThuSEZGUEVEUEwxTjNxQzFueF9vWklCYXBSSmhjRHRRWUFWaFZ0Ui1xNTlzT0VxUHBvWVk?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "ByteDance, Alibaba And Tencent Turn To Intel For AI Chips As Nvidia Faces Fresh China Setback",
+      "explanation": "ByteDance, Alibaba And Tencent Turn To Intel For AI Chips As Nvidia Faces Fresh China Setback",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXhPc3FIcUZZUTNabGJ6RmVsSFk3SnpQTUlBZ2U4bDN0SURSdjB5X0c2cW5KTnZTdnNXN1VJYWVjc0EtX2lvb1dQb1dvYldDSjhKdTM4YlZzQ1lUM1lvNzBSNlNMdjlGUUJ3TzkxV3Y0ZzU3SEc2bzVLYUJxTldMVUE2S0ZXOHZmZ3BxQXVBdVFZZmhHNm85bTB3VmxTTjhNTnhDQ3FaV0gxdTJFTUNndkRyc3B1bFBocmIxQXpDbkQ1TmFacnp3Rjc2ZWtpazjSAdQBQVVfeXFMUDNHbDdTVVkzTzJnaGVtQ0FmbTk2SUpySTRDWkhEblJxYm1Id050ZGQ3R3o4NmpldDl2NTZDd1RuR1JDUmlQY2loSm9RNkY2b3d4U3M1U2ZTUlFTUWhuSC13MjdtQnZYdmh3ejZFOU13TTM3a1dMZzVGM3M4aFJlakl2SGZtcUEwbGthTTNfSkY0WUZhYmRnaGJFU0RaVTc3TjkxZjZMNFkybktBSFhRMHZ3dGdYWmpZTWEzSkJBendvN2FJVm1GWDJZUEJiMlU5SGtUMnI?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Lawmakers Challenge TikTok US on ByteDance Relationship",
+      "explanation": "Lawmakers Challenge TikTok US on ByteDance Relationship",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamxKR0pDeVhYcEFCejZQRjBqSGlqQzVncW9hbnVLNFN4TUpsaEJBcTBydFJHTDRvcVVlRDBGX3hHNTlGOXhVY1pYT2MtR0xfUkFpbnp5NVJmN2xXdDZWVzFESi05bldFejNqZTJyZUtJOUdldWI4QzRZNU8wNUFfWW9fZGRnQ3Nod1A5WEZGaTJCUktyTnBoQmJGLVVHOG5jV1N6ZkRTZ3J0UQ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "ByteDance Joins Chinese Tech Rivals in Smart Cockpit Market",
+      "explanation": "ByteDance Joins Chinese Tech Rivals in Smart Cockpit Market",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUh4YnZyNUUxUTYwS1Nrdjd5Qkx5LTcyMFRGbTRzZTBsbVdPY05FNHNsMFNBRUNCZ1NVb1FFMjJkNEtuSVgwZDRjd2g2NGFUT1pLNkRrakJHOUFSN0Q5a2RCMEJzdU83QnlydDVraGRZWWtrRUpEaGtyNUZHb2pLNVUtRl9heXFmYlprUWtSc2tZa09KMElB?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "US lawmakers question TikTok’s operational independence from ByteDance",
+      "explanation": "US lawmakers question TikTok’s operational independence from ByteDance",
+      "analysis_points": [],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Google News中文",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PUjMxM19JLWpVNUgtaC1ReUw3R2twR1dPUGVBTmJOMTgtR0thMkdLOEpWNENpOTlpdXN1QWRLNXNFNkhINEVRQ2tjem1kUDBmM1BWRXpYNXBuNGR0ZDlLaU5jbEJ5S0ROMmtOTWZWRWZuNTFrMHpqNQ?oc=5",
       "local_life_hint": ""
     }
   ],
-  "mode": "ai"
+  "mode": "rule"
 }
