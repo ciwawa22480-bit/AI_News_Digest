@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T14:16:25.287658+00:00",
-  "week_range": "12.21-12.23",
-  "date_display": "12.21 - 12.23",
-  "editorial_summary": "本周共汇总 36 条 AI 商业要闻，其中高影响 6 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源；Intel reportedly lands up to；登记材料造假、入网信息不实等，山西省市场监督管理局公布五；Live shopping has been a big；字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-24T07:52:33.576677+00:00",
+  "week_range": "12.21-12.24",
+  "date_display": "12.21 - 12.24",
+  "editorial_summary": "本周共汇总 50 条 AI 商业要闻，其中高影响 10 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源；Intel reportedly lands up to；登记材料造假、入网信息不实等，山西省市场监督管理局公布五；Live shopping has been a big；字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
@@ -16,16 +16,16 @@
     ],
     "ecosystem": [
       "登记材料造假、入网信息不实等，山西省市场监督管理局公布五起“幽灵外卖”典型案例",
-      "特斯拉中国接入豆包，大模型上车再添头部客户",
-      "OpenCode接入DeepSeek V4 Pro，基于火山方舟API实战"
+      "欧洲对TikTok开出19亿欧元创纪录罚单",
+      "德国敦促TikTok转让至少51%欧洲所有权"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（25 条），高影响条目占比约 17%，商业化叙事仍由头部驱动。",
-    "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
+    "本周内容重心在「大厂动向」（35 条），高影响条目占比约 20%，商业化叙事仍由头部驱动。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
-    "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
-    "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。"
+    "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
+    "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
+    "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。"
   ],
   "local_life_insights": [
     {
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节在“技术能力底座”上的改造集中在三处：企业级Agent把模型能力封装成开箱即用的场景工具、算力按ROI分层并压低存储成本、视频模型以版权合规替代价格战。对拿商家预算做外投的团队而言，这意味着未来外投的素材生产会更依赖场景化Agent、成本结构会因分层算力而重构、合规授权将成为素材采购的硬门槛。",
-  "total_items": 36,
-  "high_count": 6,
+  "total_items": 50,
+  "high_count": 10,
   "items": [
     {
       "title": "字节调整组织架构：CEO直接负责大模型业务，整合分散资源",
@@ -121,6 +121,62 @@
       "source": "IT之家",
       "url": "https://www.ithome.com/1/046/442.htm",
       "local_life_hint": ""
+    },
+    {
+      "title": "火山引擎披露豆包日均Token破400万亿，大模型ARR超500亿",
+      "explanation": "火山引擎公布AI成绩单：豆包日均Token调用量突破400万亿，大模型业务ARR超过500亿元。这是字节首次以规模化收入口径披露大模型商业化进展，标志企业侧AI从试点走向稳定付费。",
+      "analysis_points": [
+        "能力变化：豆包从C端对话产品扩展为日均400万亿Token的企业级调用底座，ARR超500亿元说明Token消耗已转化为可核算的订阅与API收入。",
+        "对广告主/商家的价值：企业AI预算开始按组织收益核算，商家可把豆包能力嵌入客服、内容生产与投放素材环节，用Token成本对比人力成本做ROI测算。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PaTFWNkswdmJBV0VMT2dWQTZCU0o3cEhvR0YyUHJoeGMzVmFvVE14dDB1RDg4eG9odjBTdXRINm9yb2VXWjRQcDFURHJqVlVMMkRlZQ?oc=5",
+      "local_life_hint": "本地生活商家可把豆包API用于门店客服与评价回复，按Token成本核算替代人工的ROI。"
+    },
+    {
+      "title": "字节大模型ARR超500亿，企业AI开始核算组织收益",
+      "explanation": "报道指出字节大模型业务ARR超500亿元，企业客户不再只看模型能力，而是核算AI带来的组织收益。这反映企业采购决策从技术评估转向财务回报评估。",
+      "analysis_points": [
+        "能力变化：企业AI采购从“试用模型”变为“核算组织收益”，豆包的企业侧价值被要求用降本增效数据证明。",
+        "对广告主/商家的价值：商家引入AI工具时需准备可量化的收益口径，如素材产出效率、客服响应时长，便于内部预算审批。"
+      ],
+      "category": "大厂动向",
+      "type": "opinion",
+      "impact": "high",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW9ycDk5ZnpvQTE3UnVjZU9CcjljQWtTWHpIRkQ5MnR6MUkxUzhjeUk3X1dWYTJvOC1XakNsT0UzNGM2MWhpcmc0elJtU2J0ZHZDelpwbHBQV293RFF2VEhkRjhjYlVtQUxUMVRNNGczQlYzalZGNU9DTVlWNUo3VFB5RkNRMEpTWnBlXw?oc=5",
+      "local_life_hint": "本地生活团队对外投AI工具做预算申请时，应准备素材产出效率与转化提升的量化口径。"
+    },
+    {
+      "title": "欧洲对TikTok开出19亿欧元创纪录罚单",
+      "explanation": "欧洲因“成瘾性设计”对TikTok开出19亿欧元创纪录罚单。监管把产品设计纳入合规审查，TikTok在欧洲的推荐算法与互动机制面临调整压力。",
+      "analysis_points": [
+        "能力变化：TikTok的推荐与互动设计从增长优先转向合规约束，成瘾性设计成为监管审查重点。",
+        "对广告主/商家的价值：欧洲投放的素材与互动玩法需评估合规风险，商家应避免过度诱导性设计，预留合规审核时间。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXdoa3ZvOHlPSmtVV1JkUUdPNkdFQUlaTlAwVzQ3WkMwV3JkZXdaWVlYTlhySTg5Q1ExYjhEV3lVY1AydFNRamQ2akRPcW9QcjlOTnhycDktd1BZLWduTXBldllXWktXM2VpbjFxT0k5T0tPZG12cE1Fd2lEOUYzLU9pdGJhb1ppN3dlOENkQkdkbTNha2pZZ1lucWZMTkFJRXRQdWZwM1VULXNzeW5V?oc=5",
+      "local_life_hint": "面向欧洲市场的本地生活投放需避免过度诱导性互动设计，预留合规审核时间。"
+    },
+    {
+      "title": "德国敦促TikTok转让至少51%欧洲所有权",
+      "explanation": "德国媒体部长要求TikTok在2027年第一季度前表明是否愿与欧洲投资者谈判，将欧洲业务至少51%股权转让给欧洲投资者。欧洲监管从罚款升级到股权结构要求。",
+      "analysis_points": [
+        "能力变化：TikTok欧洲业务的所有权结构可能从字节全资转向合资，运营决策与数据治理将受欧洲投资者影响。",
+        "对广告主/商家的价值：欧洲业务股权变动可能影响广告产品与数据政策，投放团队需关注政策过渡期的产品调整。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592384.htm",
+      "local_life_hint": "欧洲投放团队需关注股权变动期的广告产品与数据政策调整。"
     },
     {
       "title": "字节发布Seed3D 3.0，4K几何8K纹理生成3D资产",
@@ -502,7 +558,147 @@
       "source": "Google News中文",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PUjMxM19JLWpVNUgtaC1ReUw3R2twR1dPUGVBTmJOMTgtR0thMkdLOEpWNENpOTlpdXN1QWRLNXNFNkhINEVRQ2tjem1kUDBmM1BWRXpYNXBuNGR0ZDlLaU5jbEJ5S0ROMmtOTWZWRWZuNTFrMHpqNQ?oc=5",
       "local_life_hint": ""
+    },
+    {
+      "title": "豆包大模型词元调用量暴增600%",
+      "explanation": "豆包大模型词元调用量增长600%，显示其API与企业侧调用需求快速放量。调用量增速是判断模型商业化活跃度的先行指标，也意味着推理成本与算力调度压力同步上升。",
+      "analysis_points": [
+        "能力变化：豆包调用量从基数水平跃升600%，说明开发者与企业接入密度显著提高，模型从“可用”走向“高频使用”。",
+        "对广告主/商家的价值：调用量放量通常伴随价格与配额调整，商家应关注豆包API的阶梯定价与并发配额，提前锁定批量素材生成的成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYYmhEejN0Y19Fb1NUeENhU28zRHlHSkwwNWlEclRvc1dOUDhjUUQ2ZFlVYmh1bXBIN2dGUDN6QmhTX3ZiVXpJUk9xQ3l2dGJXSG9WUnBn?oc=5",
+      "local_life_hint": "批量生成门店素材的团队应关注豆包API阶梯定价，提前锁定生成成本。"
+    },
+    {
+      "title": "即梦AI视频生成高性价比搭档，720P低至0.45元/秒",
+      "explanation": "爆赞AI上线Seedance 2.6，720P视频生成低至0.45元/秒。第三方渠道以低价接入字节视频模型，把视频生成成本压到按秒计价，直接对标短剧与广告制作预算。",
+      "analysis_points": [
+        "能力变化：Seedance 2.6通过第三方平台以0.45元/秒的720P价格对外提供，视频生成从按次抽卡变为按秒计价的标准化服务。",
+        "对广告主/商家的价值：商家可按秒核算单条素材成本，把视频生成纳入投放预算表，适合高频测试不同创意版本的本地生活广告。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "中华网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81a3dMOGt2MS1QMThoNFJxRnpybE1NVlp4SmliS3R3QXVTWHZIQ1k0TDJ3Y2RQenI5cHhEbVMtQUFFNGYzd3ltTURSSmlvODA3a0ZDdXNjVm1RYXNUa3ZWVTAzR2VyNmZmM0JQeWRB?oc=5",
+      "local_life_hint": "按0.45元/秒核算单条15秒素材成本约7元，可用于本地生活广告的多版本创意测试。"
+    },
+    {
+      "title": "即梦AI从个人工具延伸至企业生产流程",
+      "explanation": "即梦AI创作从个人工具延伸至企业生产流程，定位从内容创作平台转向生产力工具。这意味着即梦开始承接企业级素材生产需求，与剪映形成创作入口分工。",
+      "analysis_points": [
+        "能力变化：即梦从面向个人的创作工具，扩展为可嵌入企业生产流程的素材生产线，支持批量与流程化产出。",
+        "对广告主/商家的价值：商家可把即梦接入素材生产SOP，由运营按投放计划批量出图出片，减少外包制作环节。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ21zczJYYVFJaTIyUm5ZMlRRcENGN2xOOGRvemhyMTBwU0JFMnk4dXJWUGRhNjlES2xBZjBtNFBnTXlYcEE5eHFlNXBrc1dER0xuY0VzRnNwZDJUaHNCV21QazRqdS1vVWh0M0FR?oc=5",
+      "local_life_hint": "本地生活运营可把即梦接入素材SOP，按投放计划批量出图出片。"
+    },
+    {
+      "title": "即梦AI toB，从内容创作平台到生产力工具",
+      "explanation": "即梦AI加速toB转型，从内容创作平台转向生产力工具。结合企业生产流程的定位，即梦正与剪映形成“生成+剪辑”的企业创作链路，争夺企业素材生产预算。",
+      "analysis_points": [
+        "能力变化：即梦的商业模式从个人订阅转向企业采购，产品形态向可管理、可协作的生产力工具演进。",
+        "对广告主/商家的价值：企业可按团队席位采购即梦能力，把素材生成纳入市场部固定预算，而非按项目外包。"
+      ],
+      "category": "大厂动向",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "手机网易网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3RFoyNFN1T09uUUo0MnlJZzBhMG84UlBkczNsX1dVcG5BSkZfNVdGMTlNenBGc3VmVzF4aXFhT2Z3NldXT0h0SF93MDkzd0kxc0RoYjIzOUZkVTlvTkU4bm5n?oc=5",
+      "local_life_hint": "市场部可按席位采购即梦能力，把素材生成纳入固定预算。"
+    },
+    {
+      "title": "Seedance 2.6加入战局，剪映让对手成了队友",
+      "explanation": "Seedance 2.6加入视频模型战局，剪映以多模型聚合方式让竞争对手成为队友。剪映不再只绑定自家模型，而是把多模型接入创作入口，争夺创作者与商家的使用时长。",
+      "analysis_points": [
+        "能力变化：剪映从单一模型工具变为多模型聚合的创作入口，用户可在同一工作流中切换不同视频模型。",
+        "对广告主/商家的价值：商家无需在多个平台间搬运素材，可在剪映内按成本与效果选择模型，降低多模型测试的切换成本。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS2tYeGc0V3U1Y1NVRWl2M2ZKWlk0MkxpXy1EbS1xWHpVdlZyN3dkNFpKMTVUa0xzVXE1UWhnZ3FNZlBBR0FTX2hlRW5Hd1VtYWNTa0gzTzdDN3VQYVRxS0JWMnhOQXYyd1BQeXlMb2JzZ0tad0gteUxxQjhMOElCSXdYSnZpWUEx?oc=5",
+      "local_life_hint": "商家可在剪映内对比不同模型成本与效果，选择性价比最高的素材生成方案。"
+    },
+    {
+      "title": "东风奕派与火山引擎合作，首款AI原生轿车2027年落地",
+      "explanation": "东风奕派与火山引擎达成战略合作，首款AI原生轿车计划2027年上半年发布。豆包座舱从单点语音功能走向整车AI定义，火山引擎在汽车业的渗透进一步加深。",
+      "analysis_points": [
+        "能力变化：豆包从车机语音助手升级为参与整车定义的AI原生座舱，覆盖更多车内底层调用。",
+        "对广告主/商家的价值：车企与火山引擎的合作会带动车机内服务与内容分发，本地生活服务可关注车载场景的到店与导航入口。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcllweGJmYTBYX1lQMEhiaEFOdzJiTnRhYkM2YXUwVlJfak0wQmdOM1dIZlVwWVE3czdNT3o3M1lHVi1Mdnc1UEUwM09BcW5NVURWQ1V4NTdkeDZnY3d2MTJ4Q1cyVTNsLXF2VG9DN2lOdlpPSU45ODV3aC1FUTRuODBjSXFjajVFaEk4Qg?oc=5",
+      "local_life_hint": "本地生活可关注车载导航与到店入口，提前布局车机场景的服务分发。"
+    },
+    {
+      "title": "AIVA ME7预售25万起，豆包接管车内底层功能",
+      "explanation": "AIVA ME7开启预售，价格区间25万至35万元，豆包大模型接管车内底层功能，可结合网络与车外信息做深度定制体验。豆包上车从演示走向量产交付。",
+      "analysis_points": [
+        "能力变化：豆包可结合网络与车外信息调用车内底层，如根据股票行情调节氛围灯，从被动应答变为主动服务。",
+        "对广告主/商家的价值：车载AI带来新的服务分发场景，本地生活商家可关注车机内的餐饮、充电与停车服务推荐入口。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
+      "local_life_hint": "车机内的餐饮、充电与停车推荐是本地生活可提前布局的新入口。"
+    },
+    {
+      "title": "字节发布豆包世界模型Seed-World 1.0 Preview",
+      "explanation": "字节发布豆包世界模型Seed-World 1.0 Preview。世界模型可生成可交互的虚拟环境，为视频生成、具身智能与游戏场景提供底层能力，是字节模型矩阵的新拼图。",
+      "analysis_points": [
+        "能力变化：字节从视频生成扩展到可交互世界生成，Seed-World 1.0 Preview提供环境级生成能力。",
+        "对广告主/商家的价值：可交互世界模型未来可用于虚拟门店与沉浸式展示，商家可关注其在营销场景的落地节奏。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "VR陀螺",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53VDhOelNWQTMxY0swSnNMZk9IQnJrTm5yY0lmd05PV0VKOXQ1SDljRnROVTl0eWhTWFFmcTZucTFzT1lvNXc?oc=5",
+      "local_life_hint": "虚拟门店与沉浸式展示是本地生活可关注的世界模型营销场景。"
+    },
+    {
+      "title": "字节Seed Audio 1.5发布，支持视频参考音与分轨生成",
+      "explanation": "字节发布Seed Audio 1.5，支持视频参考音、分轨生成与六分钟长音频。音频模型从配音工具升级为可参考画面生成音效与分轨的生产工具，补齐视频创作的声音环节。",
+      "analysis_points": [
+        "能力变化：Seed Audio 1.5可参考视频生成匹配音效，并输出分轨与六分钟长音频，从单条配音变为可编辑的声音素材。",
+        "对广告主/商家的价值：商家可为探店与产品视频自动匹配音效与背景音乐，减少版权音乐采购与后期配音成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "CineD",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzVVSFlTS0xwc1Q1elhaT216ZVVoU3FpTEs0NE9nRlB4VDUwY2RCVDV0U2NidDFsMlVqNk9uVUJBU29nYWZTYXlsdjdUR2hHd1BHYmtndVhpbVFud2dhd0R5WEJwazJobmM5Rnp3c0d4YzYtcS1PdDFySE9XTFpFTXZhSWhiaHV5ZUZwVjN3V1JWcUVKNU81aVZLak5pTzZFNC00WEFIWE1DZGxtT2c?oc=5",
+      "local_life_hint": "商家可用Seed Audio 1.5为探店视频自动匹配音效，减少版权音乐采购成本。"
+    },
+    {
+      "title": "字节Seedance 2.6接入MixVio，模型分发扩至50个模型家族",
+      "explanation": "MixVio AI接入Seedance 2.6，平台模型家族达到50个。Seedance通过第三方聚合平台扩大分发，视频模型的分发渠道从自有产品扩展到多模型市场。",
+      "analysis_points": [
+        "能力变化：Seedance 2.6进入第三方多模型聚合平台，开发者可在同一平台对比调用不同视频模型。",
+        "对广告主/商家的价值：多模型聚合平台降低了商家测试不同视频模型的接入成本，可按效果与价格灵活切换。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXljc0lLckRNYUxRdFBsUWRRSzVfZWdFZFlxWVlpb0xEbFhnMnJJUDZuNFlLT0txSEEwUi00NzktU1YzcWRyYVZxUFpzWmdKU0p4aE1QZWJQaXBIeGxnbVQtWi1KcFFOWWVWdkFDcGFmZTBFT1NpUzF2emhGUXYxbkEweVdhbFc3Tk9PSDBtVmhrV1hJdGQ4ZE5ZUUJ2WlJPV01Ca0Q2MGljWm9SdEFjdGlxcV9jZ1hISFoyNmUyOHpUbTJja3ptckcwVFJrVkM1THhpbQ?oc=5",
+      "local_life_hint": "商家可在聚合平台按效果与价格灵活切换视频模型，降低测试成本。"
     }
   ],
-  "mode": "rule"
+  "mode": "ai"
 }
