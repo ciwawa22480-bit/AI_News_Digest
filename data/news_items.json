@@ -1,252 +1,210 @@
 {
-  "generated_at": "2026-12-24T14:17:20.059500+00:00",
-  "date_display": "2026年12月24日",
-  "date_short": "2026-12-24",
-  "weekday": "周四",
-  "editorial_summary": "今天字节系AI商业化最值得关注的是火山引擎披露的硬核成绩单：豆包日均Token调用量破400万亿、大模型业务ARR超500亿元，标志着字节AI从技术投入正式进入规模化变现阶段。与此同时，Seedance 2.6在即梦首发并快速接入LibTV、爆赞AI等第三方渠道，720P低至0.45元/秒的定价策略显示字节正用性价比抢占视频生成市场份额，且过半收入来自海外。组织层面，吴永辉在Seed AI交接后即将离职，梁汝波亲掌大模型后的整合仍在持续。此外，即梦从个人工具向企业生产流程延伸、豆包大模型密集上车（AIVA ME7预售、东风奕派合作），说明字节正把AI能力从内容创作向产业场景纵深渗透。",
+  "generated_at": "2026-12-25T08:04:55.777590+00:00",
+  "date_display": "2026年12月25日",
+  "date_short": "2026-12-25",
+  "weekday": "周五",
+  "editorial_summary": "今天字节系AI商业化最值得关注的是三条主线。第一，Seedance 2.6 的海外收入占比过半、国内短剧客户占比不高，说明字节视频模型的商业化重心已从国内短剧转向海外广告与内容市场，这对外投团队意味着视频素材的供给端正在全球化。第二，字节把视频生成推理成本压到只占整体推理Token的1.4%、复用五年前芯片，说明视频生成正在从“炫技”走向“可规模化投放”，单条素材的边际成本会持续下探。第三，AI办公赛道字节、腾讯、阿里每月投放两亿重启烧钱大战，豆包在C端与B端双线抢入口，广告投放本身已成为字节AI产品的增长引擎。叠加吴永辉离职、Seed团队一年流失近70人，字节AI组织在CEO直管后进入整合期，短期产品节奏可能更集中、更偏商业化落地。",
   "overview": {
     "new_products": [
-      "火山引擎披露豆包大模型日均Token调用量突破400万亿，大模型业务ARR超500亿元，豆包工作日活用户突破1200万，成为企业AI办公首选，标志着字节AI商业化进入规模化变现阶段。",
-      "Seedance 2.6在即梦首发上线并接入LibTV、爆赞AI等第三方平台，720P低至0.45元/秒，支持视频参考音效、分轨输出和六分钟长生成，视频模型从卷特效转向卷表演能力。",
-      "Seed Audio 1.5接入即梦和剪映，支持视频参考音效、独立分轨和最长六分钟音频生成，补齐字节视频创作链路的音频短板。"
+      "字节Seedance 2.6首发即梦并上线LibTV，综合能力保持业界领先，支持动作、画面与镜头控制，面向短剧、广告与内容创作人群，视频生成从“能出片”升级为“可控出片”。",
+      "火山引擎GenMedia模型矩阵（声音、图像到可交互世界）深度嵌入专业创作链路，把单点模型能力打包成覆盖专业生产流程的工具链，面向影视、广告与内容机构。",
+      "CapCut（剪映海外版）AI功能与批量导出、自动化脚本实践被系统梳理，自动字幕到素材批处理形成完整流程，面向跨境内容创作者与中小商家。"
     ],
     "opinions": [
-      "字节Seedance过半收入来自海外，国内短剧客户占比不高，说明字节视频模型商业化路径与国内短剧热潮存在错位，海外开发者市场才是当前主力付费方。",
-      "即梦AI从个人创作工具向企业生产流程延伸，被解读为字节视频AI从C端流量逻辑转向B端生产力逻辑的关键信号，短剧到动画的工业化生产成为核心场景。",
-      "吴永辉在Seed AI负责人交接后即将因个人原因离职，外界关注梁汝波亲掌大模型后字节AI组织整合的持续性与稳定性。"
+      "有分析指出视频大模型进入技术收敛期，Seedance独占窗口收窄，渠道与场景成为竞争关键，论据是各家视频模型能力差距缩小、客户更看重分发与落地场景而非单点画质。",
+      "字节Seedance过半收入来自海外、国内短剧客户占比不高，说明视频模型的付费主力在海外广告与内容市场，国内短剧并非核心收入来源。",
+      "字节把视频生成推理成本压到整体推理Token的1.4%并复用五年前芯片，观点认为视频生成已具备规模化商业化的成本条件，价格战并非唯一路径。"
     ],
     "ecosystem": [
-      "火山引擎密集与东风奕派、嘉环科技、映江湖等企业签署合作协议，豆包大模型加速向汽车座舱、企业智能体、AI全链路生态渗透，B端生态扩张明显提速。",
-      "德国敦促TikTok在2027年Q1前表态是否将欧洲业务至少51%股权转让给欧洲投资者，TikTok欧洲监管压力持续升级，可能影响其欧洲商业化节奏。",
-      "火山引擎GenMedia模型矩阵深度嵌入专业创作链路，AI视频云从工具向生产基础设施演进，视频AI进入工业化落地阶段。"
+      "AI办公赛道重启烧钱大战，字节、腾讯、阿里每月投放约两亿抢入口，说明大模型C端获客已进入高投放、高消耗阶段，投放效率成为胜负手。",
+      "字节AI组织在CEO直管大模型后持续整合，Seed团队一年流失近70人、吴永辉离职，反映头部大模型团队进入组织收敛与人才再分配期。",
+      "视频模型竞争从技术领先转向渠道与场景卡位，即梦、LibTV、剪映多入口并行，生态位从“模型供给”转向“创作入口+分发渠道”争夺。"
     ]
   },
   "category_summaries": {
-    "大厂动向": "火山引擎披露豆包日均Token调用量破400万亿、大模型ARR超500亿元，商业化规模验证；Seedance 2.6首发即梦并快速铺开第三方渠道，以0.45元/秒低价抢占视频生成市场；豆包大模型密集上车，AIVA ME7预售、东风奕派合作落地，汽车场景成为字节AI新增长极。",
-    "初创动向": "本日无字节系初创融资类核心动态，相关生态合作以火山引擎与嘉环科技、映江湖等企业签署智能体及大模型接入协议为主，体现字节B端生态扩张节奏。",
-    "生态动向": "德国要求TikTok欧洲业务至少51%股权转让给欧洲投资者，监管压力持续；火山引擎与英特尔合作释放云边端协同算力价值，AI视频云向生产基础设施演进；Seedance 2.6接入LibTV、爆赞AI、MixVio等多平台，模型分发渠道多元化。",
-    "观点与深度": "Seedance过半收入来自海外、国内短剧客户占比不高，引发对字节视频模型商业化路径的讨论；即梦从个人工具向企业生产流程延伸被视为AI视频下半场生产力竞争信号；吴永辉离职引发对字节AI组织整合稳定性的关注。"
+    "大厂动向": "字节今天的主线是视频模型商业化与组织整合并行：Seedance 2.6在即梦与LibTV双入口首发，海外收入占比过半；同时CEO直管大模型后Seed团队持续失血，吴永辉离职、一年流失近70人。豆包大模型首次实现车端侧部署，AIVA ME7预订价25万起，把大模型从云端推向车机端侧。",
+    "初创动向": "今天字节系初创相关资讯较少，主要是离开字节的90后创业者三年做出215亿规模的案例，反映字节AI人才外溢正在形成新的创业生态，但与本轮商业化主线关联度有限。",
+    "生态动向": "AI办公投放战重启，字节、腾讯、阿里每月砸约两亿抢入口，获客成本高企；视频模型进入技术收敛期，渠道与场景成竞争关键，即梦、LibTV、剪映多入口并行卡位创作入口。",
+    "观点与深度": "核心观点集中在两点：一是Seedance过半收入来自海外、国内短剧占比不高，视频模型付费主力在海外；二是字节把视频推理成本压到整体Token的1.4%、复用旧芯片，视频生成已具备规模化商业化的成本条件，价格战并非唯一路径。"
   },
   "local_life_insights": [
     {
-      "base": "Seedance 2.6将720P视频生成价格压至0.45元/秒，并接入LibTV、爆赞AI等第三方渠道，视频生成从高价特效工具变为低成本批量素材生产线。",
-      "borrow": "外投团队可将AI视频生成纳入素材生产预算，用0.45元/秒的成本批量测试不同门店/菜品/场景的短视频素材，把素材测试从'拍一条测一条'改为'批量生成多版本AB测试'，显著降低素材制作与迭代成本。"
+      "base": "字节把视频生成推理成本压到整体推理Token的1.4%，并复用五年前芯片完成Seedance推理，视频素材生成的单位成本从“高门槛”变为“可规模化批量生产”。",
+      "borrow": "外投团队可把视频素材生产从“按条外包”改为“按批次自生成”，用低成本批量产出多版本创意做A/B测试，把预算从制作环节前移到投放与优化环节。"
     },
     {
-      "base": "火山引擎AI视频云从模型API升级为端到端视频生产基础设施，GenMedia模型矩阵覆盖声音、图像到可交互世界，创作链路被封装为云服务。",
-      "borrow": "外投团队可评估将素材生产链路（脚本生成、画面生成、配音配乐、后期剪辑）整体迁移到火山引擎AI视频云，减少多工具采购与集成成本，把节省的预算转向投放测试与优化。"
+      "base": "Seedance收入过半来自海外、国内短剧客户占比不高，说明视频模型的付费主力在海外广告与内容市场，模型能力已在海外投放场景中被验证。",
+      "borrow": "做跨境或本地生活外投的团队可直接复用海外验证过的视频生成能力，优先用Seedance产出适配海外投放规格的素材，减少本地拍摄与翻译成本。"
     },
     {
-      "base": "豆包大模型密集上车（AIVA ME7、东风奕派AI原生轿车），座舱从语音助手升级为理解车内环境与用户意图的物理AI，可主动推荐沿途服务。",
-      "borrow": "外投团队可提前研究车载座舱作为本地生活服务新触点的可能性，探索'导航到店''车内点餐'等场景的广告位与推荐机制，为未来车载流量入口的投放布局做准备。"
+      "base": "火山引擎GenMedia把声音、图像到可交互世界的模型能力打包成矩阵式工具链，嵌入专业创作链路，素材生产从“多工具拼接”变为“一站式生成”。",
+      "borrow": "外投团队可把配音、画面、字幕的生成收敛到同一平台，压缩素材制作链路与协作成本，把节省的时间用于投放策略迭代。"
     }
   ],
-  "insights_intro": "换个视角看，今天字节在视频生成成本（0.45元/秒）、创作链路云化（GenMedia/AI视频云）和车载座舱入口上的底座改造，意味着外投的素材生产将更便宜、更批量，投放触点将从手机屏向车内屏延伸。",
-  "total_items": 14,
-  "new_vs_yesterday": 14,
-  "compare_date": "2026-12-23",
-  "high_count": 4,
+  "insights_intro": "换个视角看，今天字节在视频生成成本（推理占比1.4%）、分发渠道（LibTV/聚合平台）与多模态工具链（GenMedia）上的底座改造，意味着外投素材的生产成本会继续下探、生产入口会更多元，投放团队应把预算从“制作”转向“测试与优化”。",
+  "total_items": 11,
+  "new_vs_yesterday": 11,
+  "compare_date": "2026-12-24",
+  "high_count": 1,
   "category_counts": {
-    "大厂动向": 8,
-    "生态动向": 5,
-    "观点与深度": 1
+    "生态动向": 4,
+    "观点与深度": 2,
+    "大厂动向": 5
   },
   "items": [
     {
-      "title": "火山引擎披露AI成绩单：豆包日均Token破400万亿，ARR超500亿",
-      "explanation": "火山引擎首次系统披露豆包大模型商业化数据：日均Token调用量突破400万亿，大模型业务ARR超500亿元，豆包工作日活用户突破1200万。这是字节AI从技术投入转向规模化变现的关键里程碑，验证了大模型B端商业模式的可持续性。",
+      "title": "AI办公投放战重启：字节腾讯阿里每月砸约两亿",
+      "explanation": "字节、腾讯、阿里在AI办公赛道重启烧钱大战，每月投放约两亿元抢入口。这说明大模型C端获客已进入高投放阶段，投放效率与素材迭代速度成为胜负手。",
       "analysis_points": [
-        "豆包大模型日均Token调用量从早期水平跃升至400万亿量级，ARR超500亿元，说明企业级API调用已成为字节AI收入的核心支柱，而非单纯C端流量变现。",
-        "对广告主和商家而言，豆包生态的规模化意味着更多企业级AI应用（智能客服、营销文案、数据分析）将基于豆包构建，商家可优先接入火山引擎API降低AI应用成本。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "虎嗅网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RY19CRVlnTFhzRVg4Slc0NkszRGM3N0ZiOTBWM2pFT01yV3dMaDBacmJrUk41eG1VNmUxYTlwbHFySm1QQy15M0Ewa1IzR0VmUmc?oc=5",
-      "local_life_hint": "本地生活商家可关注豆包API在企业营销场景的落地，评估接入火山引擎智能体方案降低客服与内容生产成本。"
-    },
-    {
-      "title": "Seedance 2.6首发即梦并接入LibTV，720P低至0.45元/秒",
-      "explanation": "字节新一代视频生成模型Seedance 2.6在即梦平台首发，同时接入LibTV、爆赞AI等第三方渠道，720P定价低至0.45元/秒。模型从卷特效转向卷表演能力，支持视频参考音效、分轨输出和六分钟长生成，视频AI进入性价比竞争阶段。",
-      "analysis_points": [
-        "Seedance 2.6从单纯画面生成升级为支持表演能力、镜头控制和长视频分轨输出，720P低至0.45元/秒的定价大幅拉低视频生成门槛。",
-        "广告主和本地生活商家可用极低成本批量生成短视频素材，LibTV等第三方渠道接入意味着素材生产工具链更丰富，可探索AI视频用于门店推广、菜品展示等场景。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "中华网",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81a3dMOGt2MS1QMThoNFJxRnpybE1NVlp4SmliS3R3QXVTWHZIQ1k0TDJ3Y2RQenI5cHhEbVMtQUFFNGYzd3ltTURSSmlvODA3a0ZDdXNjVm1RYXNUa3ZWVTAzR2VyNmZmM0JQeWRB?oc=5",
-      "local_life_hint": "本地生活商家可用Seedance 2.6低成本生成门店短视频素材，0.45元/秒的定价使批量测试投放素材成为可能。"
-    },
-    {
-      "title": "即梦AI从个人工具延伸至企业生产流程，toB转型加速",
-      "explanation": "即梦AI正从个人创作工具向企业生产流程延伸，覆盖短剧到动画的工业化生产场景。这标志着字节视频AI从C端流量逻辑转向B端生产力逻辑，即梦正在成为企业内容生产的底层工具。",
-      "analysis_points": [
-        "即梦从个人创作工具升级为企业生产流程工具，支持短剧、动画等工业化内容生产，意味着字节视频AI开始切入企业内容预算而非仅靠C端订阅。",
-        "广告公司和本地生活商家可将即梦纳入素材生产流程，用AI批量生成门店宣传视频、菜品展示动画，降低外包制作成本。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "人民网财经",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ21zczJYYVFJaTIyUm5ZMlRRcENGN2xOOGRvemhyMTBwU0JFMnk4dXJWUGRhNjlES2xBZjBtNFBnTXlYcEE5eHFlNXBrc1dER0xuY0VzRnNwZDJUaHNCV21QazRqdS1vVWh0M0FR?oc=5",
-      "local_life_hint": "本地生活商家可将即梦纳入日常素材生产流程，用AI生成门店宣传视频和菜品展示内容，替代部分外包制作。"
-    },
-    {
-      "title": "豆包大模型密集上车：AIVA ME7预售，东风奕派合作落地",
-      "explanation": "赛力斯与字节联手打造的AIVA ME7开启预售，搭载豆包大模型实现车内AI交互；东风奕派与火山引擎签署战略合作，首款AI原生轿车计划2027年上半年发布。豆包大模型正加速向汽车座舱场景渗透。",
-      "analysis_points": [
-        "豆包大模型从手机端扩展到汽车座舱，AIVA ME7实现车内AI交互，东风奕派合作锁定2027年量产，字节AI的硬件落地场景从手机转向汽车。",
-        "汽车座舱成为新的AI流量入口，本地生活服务（如导航到店、车内点餐、停车缴费）未来可能通过豆包座舱实现，商家可关注车载场景的营销机会。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "high",
-      "source": "经济观察网",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UR3BraHhkS1RZd3RxWE81THN4bl93X1VzQnBLYXgtZFZZRmhQR1VOV2RCUk9NZWo3WmdPRnRhdnN6UmtoaUlMVnBhdEM5QnFhNmQxTFNSXzU?oc=5",
-      "local_life_hint": "车载豆包座舱可能成为本地生活服务新入口，商家可提前关注车内点餐、导航到店等场景的营销布局。"
-    },
-    {
-      "title": "吴永辉在Seed AI交接后即将离职，字节AI组织整合持续",
-      "explanation": "知情人士透露，两周前卸任字节AI部门负责人的吴永辉即将因个人原因离开公司，其Seed AI负责人一职已由CEO梁汝波接任。这是字节AI组织架构调整后的后续人事变动，引发外界对AI团队稳定性的关注。",
-      "analysis_points": [
-        "吴永辉在Seed AI负责人交接后即将离职，梁汝波亲掌大模型后的组织整合仍在持续，字节AI管理层进入新一轮调整期。",
-        "对合作伙伴和广告主而言，字节AI组织调整可能影响火山引擎与豆包的产品节奏，需关注后续模型发布与商业化政策是否变化。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592478.htm",
-      "local_life_hint": ""
-    },
-    {
-      "title": "Seed Audio 1.5接入即梦和剪映，支持六分钟分轨音频生成",
-      "explanation": "字节Seed Audio 1.5正式接入即梦和剪映，支持视频参考音效、独立分轨输出和最长六分钟音频生成。这补齐了字节视频创作链路的音频短板，使即梦和剪映具备从画面到声音的一站式AI生产能力。",
-      "analysis_points": [
-        "Seed Audio 1.5从基础配音升级为支持视频参考音效、分轨输出和六分钟长音频，即梦和剪映用户可一站式完成视频画面与音频生成。",
-        "广告主制作短视频素材时可直接用剪映/即梦生成配乐和音效，减少版权音乐采购成本，提升素材制作效率。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmRVbTlZNVN6OTdjZ19KeG5ZdWdOOXlRZFZKaDBQVkhPTURxaEZfUUJac3Z1Y2xRMC1HZ1NyRW5NMnpVQ1paRlFRRU1YUEFoMnNxdGtCMVJCaDM1dGUyZkNoclNEM3p4Z2U0RHJRSFV6LWV1R1hfVDMxU1praHl2VVdQUEx2V2VHUXBndC13?oc=5",
-      "local_life_hint": "本地生活商家用剪映制作推广视频时可直接生成配乐音效，降低版权音乐采购成本。"
-    },
-    {
-      "title": "德国敦促TikTok转让至少51%欧洲所有权，监管压力升级",
-      "explanation": "德国媒体部长要求TikTok在2027年第一季度前表态是否愿意与欧洲投资者谈判，将其欧洲业务至少51%股权转让给欧洲投资者。这是继美国之后，TikTok在欧洲面临的最严厉监管要求，可能影响其欧洲商业化节奏。",
-      "analysis_points": [
-        "德国要求TikTok欧洲业务至少51%股权转让给欧洲投资者，且设定2027年Q1表态期限，TikTok欧洲监管压力从美国扩展到欧盟核心国家。",
-        "若股权转让落地，TikTok欧洲业务的广告投放政策和商业化团队可能重组，面向欧洲市场的广告主需关注政策变化对投放的影响。"
+        "AI办公获客从“自然增长”变为“高投放驱动”，单月投放规模达两亿量级。",
+        "对广告主意味着AI办公类广告位竞争加剧，投放素材与落地页转化效率更关键。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "high",
-      "source": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592384.htm",
-      "local_life_hint": ""
+      "source": "CBNData-第一财经商业数据中心",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TM1E5M1RwYU1vMXZxcWZkbk42UU1GZEI1M0RNUWRQeV9BNlgycFpwbzhwNk1XTUhxalJMVHlIRndpTG9FZVNwM29KWVdNaEg4ZmxzQw?oc=5",
+      "local_life_hint": "本地生活商家投AI办公类信息流时，需注意同类广告扎堆导致CPM抬升，应提前锁定预算与素材差异化。"
     },
     {
-      "title": "火山引擎与东风奕派合作，首款AI原生轿车2027年落地",
-      "explanation": "东风奕派与火山引擎签署战略合作，布局豆包座舱，首款AI原生轿车计划2027年上半年发布。这是火山引擎在汽车领域的又一重要合作，显示字节AI正从软件能力向整车定义渗透。",
+      "title": "视频大模型进入技术收敛期，Seedance独占窗口收窄",
+      "explanation": "分析指出视频大模型进入技术收敛期，各家能力差距缩小，Seedance的独占窗口正在收窄，渠道与场景成为竞争关键。这提示视频模型的竞争重心从画质转向分发与落地场景。",
       "analysis_points": [
-        "东风奕派与火山引擎合作布局豆包座舱，首款AI原生轿车2027年落地，火山引擎从提供AI能力升级为参与整车AI定义。",
-        "AI原生轿车意味着车内交互、导航、娱乐全面AI化，本地生活服务（餐饮、停车、充电）可通过座舱AI触达车主，商家可提前布局车载场景。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcllweGJmYTBYX1lQMEhiaEFOdzJiTnRhYkM2YXUwVlJfak0wQmdOM1dIZlVwWVE3czdNT3o3M1lHVi1Mdnc1UEUwM09BcW5NVURWQ1V4NTdkeDZnY3d2MTJ4Q1cyVTNsLXF2VG9DN2lOdlpPSU45ODV3aC1FUTRuODBjSXFjajVFaEk4Qg?oc=5",
-      "local_life_hint": "AI原生轿车座舱可能成为本地生活服务新触点，商家可关注车载点餐、停车缴费等场景的营销机会。"
-    },
-    {
-      "title": "火山引擎与嘉环科技共建企业智能体联合解决方案",
-      "explanation": "嘉环科技与火山引擎签署合作协议，共建企业智能体联合解决方案。这是火山引擎企业级智能体生态的又一落地案例，显示字节正通过合作伙伴加速智能体在行业场景的渗透。",
-      "analysis_points": [
-        "嘉环科技与火山引擎共建企业智能体联合解决方案，火山引擎通过合作伙伴将豆包大模型能力输出到行业场景，加速B端渗透。",
-        "企业智能体方案落地意味着商家可通过合作伙伴获取基于豆包的定制化AI工具，降低自建AI团队的门槛。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBseHhGeGlvbmQtOHc4X2tvYURYdVFjeFBSRk9nbWMteG0zSXd0dzFzMlp3WkxnT0hWNWs1a09LMWZGUFFhNE1hWm15Wko5MUV1d0FlcjJKVUZpRFNYUnNuWg?oc=5",
-      "local_life_hint": "本地生活商家可通过火山引擎合作伙伴获取定制化智能体工具，降低自建AI客服和营销工具的门槛。"
-    },
-    {
-      "title": "映江湖与火山引擎合作，豆包大模型接入寰狮AI全链路生态",
-      "explanation": "映江湖与火山引擎签署合作协议，将豆包大模型接入寰狮AI全链路生态。这是豆包大模型在垂直行业生态的又一接入案例，显示火山引擎正通过生态合作扩大模型调用规模。",
-      "analysis_points": [
-        "映江湖将豆包大模型接入寰狮AI全链路生态，豆包从通用模型向垂直行业全链路渗透，火山引擎的生态合作模式持续复制。",
-        "垂直行业生态接入意味着豆包在特定场景（如营销、内容生产）的能力被封装为行业工具，商家可直接使用而非从零开发。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "驱动之家",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxSzVDV0FJaXZ5eGducWR6MDJkOFRpbHc2OU15c0p2MjJ5cEJ4ekJ6YVB6V0VGTVJvQWVEWmVsQnR0eVl1b3FhN1pCZG5KMEQ2ajhHUlpldTQ?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "火山引擎AI视频云：让视频AI真正走进生产",
-      "explanation": "火山引擎AI视频云方案聚焦让视频AI真正走进生产环节，从模型能力向生产基础设施演进。这显示字节视频AI的商业化重心正从模型API调用转向提供端到端的视频生产云服务。",
-      "analysis_points": [
-        "火山引擎AI视频云从提供模型API升级为端到端视频生产基础设施，覆盖从素材生成到后期处理的全流程，降低企业使用AI视频的门槛。",
-        "广告主和内容机构可通过火山引擎AI视频云一站式完成视频生产，减少多工具采购和集成成本，适合批量制作营销素材。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "InfoQ.cn",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XS1V3WHI1MVFNWTRlUGR3NU1fajlEWEFnckZ2SDhwck52aUNRUlpzWENvemdTNkhFNEd1UEtjTnpsR2xURU9zTF9HcE5IN1YwaG5NbHZpMVFzazA3QWc?oc=5",
-      "local_life_hint": "本地生活商家可通过火山引擎AI视频云一站式完成营销视频生产，减少多工具采购和集成成本。"
-    },
-    {
-      "title": "英特尔携手火山引擎释放云边端协同算力价值",
-      "explanation": "英特尔与火山引擎合作，聚焦云边端协同算力释放。这是字节在算力基础设施层面的又一合作，显示火山引擎正通过多元芯片合作降低AI算力成本，支撑豆包和Seedance的规模化调用。",
-      "analysis_points": [
-        "英特尔与火山引擎合作释放云边端协同算力，火山引擎通过多元芯片合作降低AI算力成本，支撑豆包400万亿Token/日的调用规模。",
-        "算力成本下降可能传导至API定价，商家使用豆包和Seedance的成本有望进一步降低，适合扩大AI应用规模。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "通信世界网",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tZFRNMVdqTzljZnd5Rk1jeC1pOFdoOEdSXzJqRm5FUFRzZi1aUlJDNXNMWlRKUXVaOWhRRVB6V01XYWNXd2VMVWhITXExLUtV?oc=5",
-      "local_life_hint": "算力成本下降可能传导至API定价，本地生活商家使用豆包和Seedance的成本有望进一步降低。"
-    },
-    {
-      "title": "火山引擎与AIVA共创AI默契座舱，物理AI上车进行时",
-      "explanation": "火山引擎与AIVA合作共创AI默契座舱，将物理AI能力融入汽车座舱交互。这是豆包大模型在汽车场景的深度应用，从语音助手升级为理解车内环境与用户意图的默契座舱。",
-      "analysis_points": [
-        "火山引擎与AIVA共创AI默契座舱，豆包从语音助手升级为理解车内环境与用户意图的物理AI，座舱交互从被动响应转向主动服务。",
-        "默契座舱可主动推荐沿途餐饮、停车、充电等本地生活服务，商家可关注车载场景的主动推荐营销机会。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "上观",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jLS1OU0tFUWtwaXQ4cWRqSDBYdUVRRTQyQ0I0UVlJazZzb2UtUmxLVi1uUzBhWmptMlpnTldRMW1sNTVta2k0di1aVTJDU3JaUVhPMFNtRmthU1RE?oc=5",
-      "local_life_hint": "默契座舱可主动推荐沿途餐饮、停车、充电等本地生活服务，商家可关注车载场景的主动推荐营销机会。"
-    },
-    {
-      "title": "即梦AI toB：从内容创作平台到生产力工具",
-      "explanation": "即梦AI正从内容创作平台向生产力工具转型，覆盖短剧到动画的工业化生产。这标志着字节视频AI的商业化重心从C端创作者订阅转向B端企业生产预算，即梦正在成为企业内容生产的底层工具。",
-      "analysis_points": [
-        "即梦从内容创作平台升级为生产力工具，覆盖短剧、动画等工业化生产场景，字节视频AI开始切入企业内容预算而非仅靠C端订阅。",
-        "广告公司和本地生活商家可将即梦纳入素材生产流程，用AI批量生成门店宣传视频、菜品展示动画，降低外包制作成本。"
+        "视频模型竞争从“单点画质领先”变为“渠道+场景卡位”，技术差距被拉平。",
+        "对广告主意味着选型不再只看模型画质，而要看模型背后的分发渠道与场景适配度。"
       ],
       "category": "观点与深度",
       "type": "opinion",
       "impact": "medium",
-      "source": "手机网易网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3RFoyNFN1T09uUUo0MnlJZzBhMG84UlBkczNsX1dVcG5BSkZfNVdGMTlNenBGc3VmVzF4aXFhT2Z3NldXT0h0SF93MDkzd0kxc0RoYjIzOUZkVTlvTkU4bm5n?oc=5",
-      "local_life_hint": "本地生活商家可将即梦纳入素材生产流程，用AI批量生成门店宣传视频和菜品展示动画，降低外包制作成本。"
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yWmJUQzl5TG5SdjVaODBWcTA5RDJiWFRIbWpyb19xR3dYRjlIYWo5NGNZZ2c2Wm81NUU0S1dSbVFSVFhrbG5OY2NSOE53QjFBUWc?oc=5",
+      "local_life_hint": "外投选视频模型时，应把“能否直接对接投放渠道与素材规格”纳入评估，而非只看生成效果。"
+    },
+    {
+      "title": "豆包大模型上车，车机AI交互进入端侧时代",
+      "explanation": "多篇报道聚焦豆包大模型首次上车，车机AI交互从云端语音助手升级为端侧大模型驱动。这标志着字节大模型在汽车场景的落地从合作意向进入量产车型阶段。",
+      "analysis_points": [
+        "车机交互从“固定语音指令”变为“端侧大模型自然对话”，理解与执行能力提升。",
+        "对广告主意味着车内场景的语音推荐与本地服务导流成为可能，可探索车机端投放。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1INnNnLVR3ajVReERhX2dnUkgxcm9BSWNadDZUbjVRb0YxM2RpSGpqQ0RUd3htNFFvaHhyTmcyMmRzZmIxMEJDbVo2SHZUdDd2LXIxYnVjZXJFTk0?oc=5",
+      "local_life_hint": "本地生活服务（餐饮、加油、停车）可探索通过车机端语音助手做场景化推荐。"
+    },
+    {
+      "title": "字节大调整：梁汝波亲掌大模型，90后支颖站到C位",
+      "explanation": "字节进行组织大调整，梁汝波亲自掌管大模型业务，90后支颖走到核心位置。这显示字节把大模型提升到CEO直管层级，同时加速年轻管理者上位。",
+      "analysis_points": [
+        "管理架构从“部门分管”变为“CEO亲掌大模型”，资源整合与决策效率提升。",
+        "对广告主意味着大模型相关产品迭代可能更快，需关注新负责人带来的产品方向变化。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Xek1wclhQeWM3cGdPUWNqNGZGNzBVVjZWc2cxSkdCRncwWEQ4UmoySi13UEZhVElEZDdJY3g1ajhPTWVZd25xa0VHclktR3o5NmQtSjhYMzNJbnd5RmVxUA?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "AI ToB这场仗，字节到底要怎么打？",
+      "explanation": "深度分析字节AI ToB的打法，探讨其在企业服务市场的策略与挑战。这为理解字节大模型商业化从C端向B端延伸的路径提供了框架。",
+      "analysis_points": [
+        "商业化重心从“C端流量变现”向“B端企业服务”延伸，ToB成为大模型收入新增长点。",
+        "对广告主意味着字节可能推出更多面向企业的营销与智能体工具，可关注企业级投放产品。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHpZUHpaOG1Pei00c05LWEQ2cTFsZjJuZXFXY0lqVXBibFpYLWx1VUZ0NlFsOGJDVFZ3c1Y4VTQ3a2ZtX1cyelRPM2dFRmhtVnJQcmZBdkM4dThzMmJCLWJRVVdOYi1ES1oxUDA0NE5kVWM1N0xZemE0dGIyTEZjMURTY0ZXSTZScm1fNg?oc=5",
+      "local_life_hint": "本地生活商家可关注字节ToB智能体工具，用于自动生成投放素材与客服话术。"
+    },
+    {
+      "title": "即梦AI谈影像创作变化：从短剧到动画",
+      "explanation": "即梦AI分享影像创作的变化趋势，从短剧延伸到动画等更多内容形态。这说明即梦正从单一短剧场景向多元内容创作扩展，覆盖更广的创作者人群。",
+      "analysis_points": [
+        "创作场景从“短剧为主”变为“短剧+动画+多元内容”，覆盖更多内容形态。",
+        "对广告主意味着可用即梦生成动画风格广告素材，拓展创意形式。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONXd2U2NUX1h1UVpGVTlsOUs0dnNoX204d2ZWb1BlMUFZSmdmdFlfZFl3WXRuSV9kYUdFWnJmVjFLWGUxUEdhZE5NbFB6alVacnM4amZKS3Q1VHZldzA0NHVreEttOG9UNmRCN2hGMFVoZElTWTQ3ajVqaURjanRsNFpNWFlFOWN5N0pOSg?oc=5",
+      "local_life_hint": "本地生活商家可用即梦生成动画风格的门店宣传片，降低实拍成本。"
+    },
+    {
+      "title": "CapCut实战：从自动字幕到素材批处理的完整流程",
+      "explanation": "系统梳理CapCut（剪映海外版）从自动字幕到素材批处理的完整流程，涵盖AI功能与自动化脚本实践。这为跨境内容创作者与中小商家提供了可复用的批量生产方法。",
+      "analysis_points": [
+        "剪辑流程从“逐条手动处理”变为“自动字幕+批量导出+脚本自动化”，生产效率提升。",
+        "对广告主意味着可批量产出多语言字幕素材，适配跨境投放的本地化需求。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xRF95bTBKSWVWOW9LZjFCeVZtMjkxQm1rS29aTUkzcnRYd2FyWDJ5d1pjOEtOSGJSbUhXZmVLWkJGZnNQbUZnZzkxc1NHT1NlSjdXSFIwTW0wWThLd2VUVG8?oc=5",
+      "local_life_hint": "本地生活商家做多门店短视频时，可用CapCut批量加字幕与导出，提升素材产能。"
+    },
+    {
+      "title": "CapCut免费剪辑全指南：AI功能与自动化脚本实践",
+      "explanation": "另一篇CapCut指南聚焦免费视频剪辑全流程，涵盖AI功能、批量导出与自动化脚本实践。与上条互补，强调零成本完成批量剪辑的可行路径。",
+      "analysis_points": [
+        "工具能力从“付费专业剪辑”变为“免费+AI自动化”，降低中小创作者门槛。",
+        "对广告主意味着可用零成本工具完成基础素材生产，把预算集中在投放而非制作。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52T01HMGtNckhfODRJdFhKMk13akNncjJyQ082cDJzNTdhRWpMLWttNmUxMl9hQnJtbTNPYlZLVWw0LTlGdFB3MUVBQ1ZhOXBMWWxudHFsazBJTjdYZEtB?oc=5",
+      "local_life_hint": "预算有限的小商家可先用CapCut免费AI功能做素材，再决定是否加大投放。"
+    },
+    {
+      "title": "MixVio AI接入Seedance 2.6，模型家族达50个",
+      "explanation": "MixVio AI平台新增Kling 4.5预览与Seedance 2.6，模型家族达到50个。这说明Seedance正通过第三方聚合平台扩大触达，成为多模型平台的标准选项之一。",
+      "analysis_points": [
+        "模型分发从“单一平台”变为“聚合平台多模型并列”，Seedance进入更多创作工具链。",
+        "对广告主意味着可在聚合平台对比不同模型效果，按场景选择最优视频模型。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXljc0lLckRNYUxRdFBsUWRRSzVfZWdFZFlxWVlpb0xEbFhnMnJJUDZuNFlLT0txSEEwUi00NzktU1YzcWRyYVZxUFpzWmdKU0p4aE1QZWJQaXBIeGxnbVQtWi1KcFFOWWVWdkFDcGFmZTBFT1NpUzF2emhGUXYxbkEweVdhbFc3Tk9PSDBtVmhrV1hJdGQ4ZE5ZUUJ2WlJPV01Ca0Q2MGljWm9SdEFjdGlxcV9jZ1hISFoyNmUyOHpUbTJja3ptckcwVFJrVkM1THhpbQ?oc=5",
+      "local_life_hint": "商家可在聚合平台做多模型对比测试，选出最适合本地生活场景的视频模型。"
+    },
+    {
+      "title": "TikTok Shop回顾2026：创作者无处不在",
+      "explanation": "TikTok Shop回顾2026年，强调创作者生态无处不在。这说明TikTok Shop的增长引擎已从货架电商转向创作者内容带货，创作者成为核心分发节点。",
+      "analysis_points": [
+        "增长模式从“货架陈列”变为“创作者内容带货”，达人分销成为主引擎。",
+        "对广告主意味着应把预算向达人合作与内容种草倾斜，而非单纯投流。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Digiday",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd014WEpxcy0tQzVTNmEwTmVZQ3BsUEZ6Z0ZqNC1IVnIxcGwwd0VoV2NhbHdMS3NaNUk0N2VSMEEzbDBUbHlBV2s2UldGWFhWYmhMVWFpLTZNMXNTN3JzY0hnNnAxa2NXX21KWGFwbXpCbDhCaWloQVVHcmtzaUpjVWxDck1uZkFnay1kWmJYQTMwendE?oc=5",
+      "local_life_hint": "本地生活商家做内容电商时，可优先与本地达人合作种草，而非只投信息流。"
+    },
+    {
+      "title": "TikTok Shop邀请制仓储权益：需5个整柜才能加入",
+      "explanation": "TikTok Shop推出邀请制仓储权益，商家需达到5个整柜规模才能加入。这说明平台正用仓储门槛筛选头部商家，强化履约能力与供应链深度。",
+      "analysis_points": [
+        "商家权益从“普惠开放”变为“邀请制+规模门槛”，头部商家获得履约优势。",
+        "对广告主意味着大商家可借仓储权益提升履约体验，中小商家需评估是否达标。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemJFdkFnQ05rRUVFcURWMXRvZjI2eERtc0NIVzFCUkkybWdCMjItT3pyemFwMWhtUWo3MGVLSW1MNEl1M18tUmttN2YxVVdCYmIyUUR5bmJ4Q21GS3ZZdGtQeFgyemxQdlhrN1k2VDBISmEtUXNWTFlxWDVqZ1BQWldpRW1WTHNfd3lobmp4aUVGanZqWklv?oc=5",
+      "local_life_hint": ""
     }
   ],
   "mode": "ai"
