@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T07:46:37.910425+00:00",
+  "generated_at": "2026-12-27T13:52:37.316669+00:00",
   "week_range": "12.21-12.27",
   "date_display": "12.21 - 12.27",
-  "editorial_summary": "本周共汇总 84 条 AI 商业要闻，其中高影响 16 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源；Intel reportedly lands up to；登记材料造假、入网信息不实等，山西省市场监督管理局公布五；Live shopping has been a big；字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "editorial_summary": "本周共汇总 85 条 AI 商业要闻，其中高影响 17 条。本周主线包括：字节调整组织架构：CEO直接负责大模型业务，整合分散资源；Intel reportedly lands up to；登记材料造假、入网信息不实等，山西省市场监督管理局公布五；Live shopping has been a big；字节跳动重新组织自己:短剧出海和商业化被推到台前,明年收。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "面壁智能发布 MiniCPM-o 5.5 全模态智能体，后续开源",
@@ -11,8 +11,8 @@
     ],
     "opinions": [
       "Intel reportedly lands up to $22 billion",
-      "字节把顶级芯片留给语言模型，Seedance走性价比路线",
-      "字节2026：一个豆包，两种生意，C端流量与企业服务并行"
+      "欧盟对TikTok成瘾设计开出19.1亿欧元罚单",
+      "字节把顶级芯片留给语言模型，Seedance走性价比路线"
     ],
     "ecosystem": [
       "登记材料造假、入网信息不实等，山西省市场监督管理局公布五起“幽灵外卖”典型案例",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（48 条），高影响条目占比约 19%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（50 条），高影响条目占比约 20%，商业化叙事仍由头部驱动。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节在“技术能力底座”上的改造集中在三处：企业级Agent把模型能力封装成开箱即用的场景工具、算力按ROI分层并压低存储成本、视频模型以版权合规替代价格战。对拿商家预算做外投的团队而言，这意味着未来外投的素材生产会更依赖场景化Agent、成本结构会因分层算力而重构、合规授权将成为素材采购的硬门槛。",
-  "total_items": 84,
-  "high_count": 16,
+  "total_items": 85,
+  "high_count": 17,
   "items": [
     {
       "title": "字节调整组织架构：CEO直接负责大模型业务，整合分散资源",
@@ -249,18 +249,34 @@
       "local_life_hint": "视频生成成本低意味着本地生活商家可低成本批量产出多版本投放素材，做精细化A/B测试。"
     },
     {
-      "title": "豆包工作正式发布：从生成内容转向Agent完成任务",
-      "explanation": "字节正式发布豆包工作，核心逻辑从AI生成内容升级为Agent自动完成多步骤办公任务，标志豆包从对话助手向生产力Agent转型，是字节争夺AI办公入口的关键产品。",
+      "title": "梁汝波罕见公开定调：AI就是生产力本身",
+      "explanation": "字节跳动CEO梁汝波罕见现身分享，提出「AI就是生产力本身」，把字节的AI叙事从模型参数转向经营效率。这是CEO直管大模型后的首次公开定调，对判断字节AI商业化的优先级有风向标意义。",
       "analysis_points": [
-        "产品能力从“生成文本/内容”变为“理解任务并自动执行多步骤办公流程”，交互方式从问答转向任务委托。",
-        "面向企业办公人群，商家与广告主可关注其自动化报表、素材整理等场景，探索用Agent替代重复性运营工作。"
+        "定调变化：从「模型能力领先」转向「AI即生产力」，强调AI要落到业务效率与收入，而非停留在技术展示。",
+        "对广告主/商家的含义：字节后续AI产品会更强调可量化的经营结果（降本、提效、转化），而非单纯的功能炫技。",
+        "可做动作：广告销售可把豆包/即梦/火山引擎的卖点从「模型强」改写为「帮你省多少人力、提多少转化」。"
       ],
       "category": "大厂动向",
+      "type": "opinion",
+      "impact": "high",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MTGZBSl9NREE4aUNOd3pWb01lNnppdU1mWWJYb2lGSm1jdkJZSXctektjLWl6TVJNc3NmUl9VT1l5V0Q1OXdZOTV2d0ZCMzJISVIzamtWZU1wVTBoaXhSVw?oc=5",
+      "local_life_hint": "本地生活商家对「AI提效」的感知远强于「模型参数」，销售话术应转向可量化的经营结果。"
+    },
+    {
+      "title": "欧盟对TikTok成瘾设计开出19.1亿欧元罚单",
+      "explanation": "欧盟委员会对TikTok的无限滚动成瘾设计开出19.1亿欧元（约20.4亿美元）罚单，称其让15%的未成年人每天使用超过4小时。TikTok回应称监管把屏幕时间误认为伤害，监管与商业化的博弈升级。",
+      "analysis_points": [
+        "监管变化：欧盟以成瘾设计为由对TikTok开出19.1亿欧元罚单，指向无限滚动等产品机制。",
+        "对平台的含义：TikTok需调整推荐与时长机制，可能影响用户停留与广告库存。",
+        "对广告主的含义：监管趋严可能带来投放合规要求变化，跨境广告主需关注政策更新。"
+      ],
+      "category": "生态动向",
       "type": "fact",
       "impact": "high",
-      "source": "CSDN",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54VHotRkVXanduc0djeVRaSEQ2R2RONkVRTnEtWmI2SnlDckZqUlV0WW1IVUs4MWN1bWVieFA1S19fY1BsZ2NPMkRBWmJuZDY4R25NVkFpNkRNTVZVRDFn?oc=5",
-      "local_life_hint": "本地生活商家可关注豆包工作能否自动生成投放素材、整理门店数据，降低小商家运营门槛。"
+      "source": "The Rundown",
+      "url": "https://www.therundown.ai/articles/tiktok-endless-scroll-costs-2b",
+      "local_life_hint": "跨境投放团队需关注欧盟对TikTok的监管变化，评估对广告库存与投放合规的影响。"
     },
     {
       "title": "字节发布Seed3D 3.0，4K几何8K纹理生成3D资产",
@@ -1064,116 +1080,124 @@
       "local_life_hint": "即梦生产力能力可用于广告素材工业化生产，本地生活商家可评估纳入素材生产流水线。"
     },
     {
-      "title": "南开教授受邀参加火山引擎FORCE原动力大会",
-      "explanation": "南开大学教授受邀参加2026年火山引擎FORCE原动力大会，显示火山引擎持续通过行业大会扩大生态影响力，产学研合作成为其企业服务品牌建设的一部分。",
+      "title": "火山引擎关联公司换帅，AI云业务组织再调整",
+      "explanation": "火山引擎关联公司换帅，显示字节在AI云与企业服务板块的组织调整仍在继续。结合CEO直管大模型、广告商业化高管外流，字节AI商业化正进入组织换挡期。",
       "analysis_points": [
-        "火山引擎通过FORCE大会链接高校与研究机构，强化其在AI基础设施与企业服务领域的技术品牌。",
-        "对商家与广告主而言，大会通常伴随产品发布与优惠政策，可关注后续模型服务降价或新能力开放。"
+        "组织变化：火山引擎关联公司换帅，AI云与企业服务板块管理层调整，反映字节对B端商业化的重视。",
+        "对客户的含义：组织调整期可能带来合作对接人变化，企业客户需关注服务连续性。",
+        "可做动作：与火山引擎合作的企业客户应主动确认对接团队与合同履约安排。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmVRazRlaVZiMFpVcExzTHVSRkFWQmNBSS1LLWZBdW5lMC1ybFFxLUg0Um52aEUxYnJWS2lwYlJaOVd6UGxKRnFVZFBzd1FUZHpYSXBHNXpCaFZTMl9NdXdDb3ZsenZwNFh5d3NRV2FyaFlFcjVVWEtFekhXbW42SUhhQ0VRYU1sWm4wUQ?oc=5",
+      "local_life_hint": "本地生活服务商若使用火山引擎能力，需关注组织调整期的服务对接与履约连续性。"
+    },
+    {
+      "title": "原巨量引擎广告商业化副总裁加入网龙任合资公司CEO",
+      "explanation": "原巨量引擎广告商业化副总裁加入网龙，出任合资公司CEO。这是字节广告商业化人才外流的又一案例，反映巨量引擎培养的广告商业化方法论正被外部资本争抢。",
+      "analysis_points": [
+        "人才流动：巨量引擎广告商业化副总裁转投网龙任合资公司CEO，字节广告商业化人才被外部资本争抢。",
+        "对行业的含义：巨量引擎的广告商业化方法论外溢，可能影响其他平台的投放策略与团队建设。",
+        "对广告主的含义：熟悉巨量引擎打法的操盘手流向外部，广告主可关注其新平台的产品与政策。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRFJuVVJtTURaNXJiaFZsMXcxaFVUZ3duQUw0SDNzTzE0T3ZWcTVGM2t3ZU1MRTNnR19CckVqTF94UzRwbDdObVVIeENqYzRaUFJqRjFxUkRrVTNJdnc?oc=5",
+      "local_life_hint": "巨量引擎广告商业化方法论外溢，本地生活广告主可关注其新平台的产品与政策变化。"
+    },
+    {
+      "title": "TikTok Shop安全指南：哪些该买、哪些该退",
+      "explanation": "TikTok Shop安全指南梳理了哪些商品该买、哪些该退，反映平台在快速扩张后对消费者信任与售后体验的重视。内容电商的信任建设正成为平台竞争的新维度。",
+      "analysis_points": [
+        "平台动作：TikTok Shop推出安全购买指南，明确该买与该退的品类，强化消费者信任。",
+        "对商家的价值：售后与信任建设成为内容电商竞争新维度，商家需重视退货率与口碑管理。",
+        "可做动作：商家可对照指南优化选品与售后政策，降低退货率与差评。"
       ],
       "category": "生态动向",
       "type": "fact",
-      "impact": "low",
-      "source": "南开大学新闻",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LMEdrRlFseWRJZzMzdlVnUWtucUVuVW5ZTk9KWmtGZXVpUC1iUHNyNncxUlNaR1Q3V2NCZUdaMExaUXZXYlVQX0F0Q2o0SVRCYWVyQ01rQ2hDcVBjQVlRd0I1QVJwOGNWUThPdk9hN3YxVTA?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "TikTok Shop节日营销：Loacker用威化饼搭圣诞村",
-      "explanation": "Loacker在TikTok Shop推出节日营销活动，用威化饼搭建圣诞村并邀请明星参与，显示TikTok Shop正成为品牌节日营销与内容电商的重要阵地。",
-      "analysis_points": [
-        "品牌从传统货架电商转向TikTok内容电商，用创意短视频+直播带货组合触达节日消费人群。",
-        "对本地生活商家意味着节日节点可借TikTok Shop做主题内容营销，用场景化短视频带动到店或下单。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "ContentGrip",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vTnRqczNrVU85Nzc2WktkOTRxdVVEZ3gtNnU0MlVoYVB2UXVVSjBFQXItNEJpOFdmeVBfeGpSMVNWeVFVTFUyQUpFdFIxWjd2SGJUeWxSZG1MbEt4UHo4WEdveXdVblk5RFJYOFR3?oc=5",
-      "local_life_hint": "本地生活商家可借节日主题短视频+直播组合做TikTok Shop营销。"
-    },
-    {
-      "title": "Loacker携手Giada De Laurentiis登陆TikTok Shop",
-      "explanation": "Loacker与明星厨师Giada De Laurentiis合作在TikTok Shop推出节日活动，显示品牌借助名人效应与TikTok内容电商结合，提升节日销售转化。",
-      "analysis_points": [
-        "品牌营销从传统广告转向名人+短视频+直播的TikTok Shop组合，缩短种草到转化路径。",
-        "对商家意味着可探索与本地KOL合作，用TikTok Shop直播直接承接节日流量。"
-      ],
-      "category": "生态动向",
-      "type": "fact",
-      "impact": "medium",
-      "source": "Food & Beverage Magazine",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0hkTi00QmpfSXcybk5UVUs3d2c2M2IwbDQ1dDd3SElKVzhBcy1HQzNSdUpwb3VwLUJMZGRxSE8yblhQOFIwNEpmWFFJUUxUdFVMT2ZVV3hEb0tzXzRTS3Jrd25SZV93bW9NMUZURldCUmliTG9FbHRCYVBYZzZDUXB6NkVnWXpyU3I4UEV5cnE?oc=5",
-      "local_life_hint": "本地商家可与本地KOL合作，用TikTok Shop直播承接节日流量。"
-    },
-    {
-      "title": "TikTok创作者收益实测：千次播放从3.55美元跌至0.1美元",
-      "explanation": "有创作者实测TikTok单千次播放收益从3.55美元骤降至0.1美元，显示平台创作者分成波动大，品牌与商家应把TikTok当流量入口而非稳定收益渠道。",
-      "analysis_points": [
-        "创作者收益从较高水平骤降，说明平台分成机制不稳定，单纯依赖播放收益不可持续。",
-        "对商家意味着TikTok更适合做品牌曝光与引流，变现应靠直播带货或站外转化而非创作者分成。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "SQ Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UOUNWZDFPTUh2WVN4R2Q3MDJ0SmhtZ2hpX193aF94YmRvdTI5LTVxUG51VXMtd3EyNi1KY1M1eV9wel92YVZacDNrUUZSQk1nOW9Lb0prUzBwMU9WWXBB?oc=5",
-      "local_life_hint": "本地生活商家应把TikTok当引流入口，变现靠团购或直播而非播放分成。"
-    },
-    {
-      "title": "TikTok Shop安全吗？买什么、跳过什么、退什么",
-      "explanation": "有媒体发布TikTok Shop购物指南，讨论哪些商品值得买、哪些应跳过、如何退货，反映消费者对TikTok Shop信任度与售后体验的关注上升。",
-      "analysis_points": [
-        "消费者从尝鲜转向理性评估，关注商品质量与退货体验，平台信任度成为复购关键。",
-        "对商家意味着需重视商品描述真实性与售后，避免因体验差影响店铺评分与流量。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
       "impact": "low",
       "source": "Digital Boom",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKMDhsV21KQ09HY0x5b25mdk4tTG1uaS1EUWlRYWVPanMtV05mbVZkZmwxUzNlTEZWd0ZJOWI0UnJPc203RzEzWEVKQTIxejNQZ1ZuNTJ6TFFRbXdaQ3hwbUVB?oc=5",
-      "local_life_hint": "本地生活商家在TikTok Shop需重视商品真实描述与售后，保护店铺评分。"
+      "local_life_hint": "本地生活商家可对照TikTok Shop安全指南优化选品与售后政策，降低退货率与差评。"
     },
     {
-      "title": "TikTok个人主页添加链接教程，商家引流新入口",
-      "explanation": "Shopify发布TikTok个人主页添加链接教程，帮助商家在主页放置外链引流，显示TikTok主页外链仍是商家站外转化的重要入口。",
+      "title": "TikTok个人简介加链接教程：商家引流新入口",
+      "explanation": "Shopify发布TikTok个人简介加链接教程，教商家如何在TikTok Bio中放置引流链接。这是内容电商基础设施的细节优化，直接影响商家从内容到转化的链路效率。",
       "analysis_points": [
-        "商家可通过主页链接把TikTok流量导向独立站或团购页，缩短转化路径。",
-        "对本地生活商家意味着可在主页挂门店预约或团购链接，把内容流量直接转为到店订单。"
+        "功能变化：TikTok个人简介支持加链接，商家可在Bio中直接放置引流入口。",
+        "对商家的价值：内容到转化的链路缩短，达人合作与自播引流的效率提升。",
+        "可做动作：商家可把Bio链接指向TikTok Shop店铺或独立站，配合短视频做引流测试。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "low",
       "source": "Shopify",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZSTItS0Zzd2VXVUE5Q0FzSnpqOXpBcVpFN085Y2FJV0FYVENFM2E0bHpTRC1RQTB1WWhfclpoN0FkVHdHSTNGek5oUFpsVjBzdGttbXY1VldfbWl3Y1UxdmdhcUNwVEVpdlVVd0tB?oc=5",
-      "local_life_hint": "本地生活商家可在TikTok主页挂团购或预约链接，直接承接内容流量。"
+      "local_life_hint": "本地生活商家可把TikTok Bio链接指向团购页或店铺，配合短视频做引流测试。"
     },
     {
-      "title": "原巨量引擎广告商业化副总裁加入网龙任合资公司CEO",
-      "explanation": "原巨量引擎广告商业化副总裁加入网龙出任合资公司CEO，显示字节广告商业化人才外溢，其经验可能影响其他平台的广告产品与商业化策略。",
+      "title": "南开教授受邀参加2026火山引擎FORCE原动力大会",
+      "explanation": "南开大学教授受邀参加2026年火山引擎FORCE原动力大会，显示火山引擎正通过高校合作扩大AI生态影响力。FORCE大会是火山引擎年度旗舰活动，是观察其AI商业化路线的重要窗口。",
       "analysis_points": [
-        "字节广告商业化核心人才流向其他公司，反映行业对巨量引擎商业化方法论的认可。",
-        "对广告主意味着可关注其在新平台带来的产品变化，但短期内巨量引擎体系仍稳定。"
-      ],
-      "category": "大厂动向",
-      "type": "fact",
-      "impact": "low",
-      "source": "DoNews",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRFJuVVJtTURaNXJiaFZsMXcxaFVUZ3duQUw0SDNzTzE0T3ZWcTVGM2t3ZU1MRTNnR19CckVqTF94UzRwbDdObVVIeENqYzRaUFJqRjFxUkRrVTNJdnc?oc=5",
-      "local_life_hint": ""
-    },
-    {
-      "title": "即梦AI原创剧《白沙下的梦》上线，AI制作长内容",
-      "explanation": "原创剧《白沙下的梦》由即梦AI制作，讲述托梦寻埋尸地故事，显示即梦AI已能支撑完整剧集级内容生产，AI视频从短片向长内容延伸。",
-      "analysis_points": [
-        "即梦AI从生成短片段升级为支撑完整剧集制作，覆盖剧本、画面与叙事连贯性。",
-        "对内容机构与广告主意味着AI可承担更长内容生产，商家可探索用即梦做系列化品牌短剧。"
+        "生态动作：火山引擎FORCE原动力大会邀请高校教授参与，通过产学研合作扩大AI生态影响力。",
+        "对客户的含义：大会通常是火山引擎发布新产品与商业化政策的关键节点，企业客户可关注。",
+        "可做动作：企业客户可关注FORCE大会的新品与政策发布，提前规划合作。"
       ],
       "category": "生态动向",
       "type": "fact",
+      "impact": "low",
+      "source": "南开大学新闻",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LMEdrRlFseWRJZzMzdlVnUWtucUVuVW5ZTk9KWmtGZXVpUC1iUHNyNncxUlNaR1Q3V2NCZUdaMExaUXZXYlVQX0F0Q2o0SVRCYWVyQ01rQ2hDcVBjQVlRd0I1QVJwOGNWUThPdk9hN3YxVTA?oc=5",
+      "local_life_hint": "本地生活服务商可关注火山引擎FORCE大会的新品与政策发布，提前规划合作。"
+    },
+    {
+      "title": "爱范儿明日产品榜：Seedance 2.5入选AI类别",
+      "explanation": "爱范儿发布2026年「明日产品榜单」，Seedance 2.5入选人工智能类别，与OpenClaw、Codex等并列。这是第三方媒体对字节视频生成能力的认可，有助于提升Seedance在创作者与广告主中的品牌认知。",
+      "analysis_points": [
+        "品牌认可：Seedance 2.5入选爱范儿明日产品榜AI类别，与头部AI产品并列，提升品牌认知。",
+        "对广告主的价值：第三方榜单背书可作为素材生产工具选型的参考依据。",
+        "可做动作：广告主在选型视频生成工具时，可把第三方榜单作为参考维度之一。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "爱范儿",
+      "url": "https://www.ifanr.com/1704142?utm_source=rss&utm_medium=rss&utm_campaign",
+      "local_life_hint": "本地生活广告主选型视频生成工具时，可把第三方榜单作为参考维度之一。"
+    },
+    {
+      "title": "从视频到拍戏：阿里与字节争夺AI导演权",
+      "explanation": "36Kr报道阿里与字节在AI视频生成领域争夺「AI导演权」，从单条视频生成走向完整影视制作流程。这标志着视频大模型竞争从模型能力转向工作流与生产管线。",
+      "analysis_points": [
+        "竞争变化：视频大模型竞争从单条生成转向完整影视制作流程，字节与阿里争夺「AI导演权」。",
+        "对短剧机构的价值：工作流竞争意味着机构可期待更完整的端到端生产工具。",
+        "可做动作：短剧与广告制作团队可关注字节在端到端工作流上的产品发布。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
       "impact": "medium",
-      "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ISmVOX0haY0JKTzVVNmhja2RJQ0ROSE5vTEVTalFrUmhiYlA3TTMyVEdoMnFqTzhFTV9ILW9aRWgzMlBudEhzZWI0djYxSzVZc2Zxakdkd2wwcFhtaE5pNTFrek9mWmZ0?oc=5",
-      "local_life_hint": "本地生活品牌可探索用即梦制作系列化短剧做门店故事营销。"
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrRXZwRG13TzVwNEItRXN1ODlPSjczMjRjUWFJdVZ1Y0pBaHhoZ0tjTmxrVzJRRWJBVWlzRkw0aW9neGd4cXU3NlZiWDhzUQ?oc=5",
+      "local_life_hint": "本地生活内容团队可关注字节端到端视频工作流产品，降低短剧与广告制作门槛。"
+    },
+    {
+      "title": "新一代视频模型Seedance 2.6发布，综合能力保持业界领先",
+      "explanation": "央广网报道Seedance 2.6发布，综合能力保持业界领先。官方媒体背书有助于Seedance在广告主与机构客户中建立信任，是视频模型商业化的重要背书。",
+      "analysis_points": [
+        "产品变化：Seedance 2.6综合能力保持业界领先，官方媒体背书提升品牌信任度。",
+        "对广告主的价值：官方背书可作为素材生产工具选型的信任依据。",
+        "可做动作：广告主可把Seedance 2.6纳入视频素材生产的候选工具清单。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "央广网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PWkxZUzBCdENsMXlpVzFEb3RLcTd6SVBuUFFFdGRFVjl3eHBBaGJCRXlwOTJHaWczYlh1WW1iMFR1di10NFBMZ3NUeFd6eS14d29uWWMyOGFyMENlX3JCUExVdkE5akZRZmRyVWZnRHM?oc=5",
+      "local_life_hint": "本地生活广告主可把Seedance 2.6纳入视频素材生产的候选工具清单。"
     }
   ],
   "mode": "ai"
