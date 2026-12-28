@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T08:51:37.598165+00:00",
-  "week_range": "12.28-12.28",
-  "date_display": "12.28 - 12.28",
-  "editorial_summary": "本周共汇总 10 条 AI 商业要闻，其中高影响 1 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-28T17:10:14.233087+00:00",
+  "week_range": "12.28-12.29",
+  "date_display": "12.28 - 12.29",
+  "editorial_summary": "本周共汇总 21 条 AI 商业要闻，其中高影响 1 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "豆包App推「小豆」激活4.19亿月活用户",
@@ -11,18 +11,21 @@
     ],
     "opinions": [
       "Seedance 2.6拒绝价格战，主打能力溢价",
-      "豆包如何帮新汽车公司卖出25万元的车"
+      "豆包如何帮新汽车公司卖出25万元的车",
+      "复盘火山引擎Force大会，字节释放三个信号"
     ],
     "ecosystem": [
-      "字节大模型团队全员会：朱文佳吴永辉首度同台聊目标"
+      "字节大模型团队全员会：朱文佳吴永辉首度同台聊目标",
+      "火山引擎联合IBM、徐工共建供应链Agent评测体系",
+      "IBM与火山引擎签署战略合作备忘录"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（5 条），高影响条目占比约 10%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（9 条），高影响条目占比约 5%，商业化叙事仍由头部驱动。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
+    "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
     "视频生成模型密集迭代，本周多条资讯聚焦文生视频/数字分身能力升级，行业进入'素材工业化'阶段。",
-    "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
-    "AI 广告与营销侧渗透加深，从素材生成到人群定向，广告链路的 AI 化贯穿本周多条动态。"
+    "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。"
   ],
   "local_life_insights": [
     {
@@ -36,10 +39,14 @@
     {
       "base": "火山方舟接入DeepSeek V4 Pro等第三方模型，云平台从自研单模型转向多模型分发，推理成本与模型选择权向企业客户转移。",
       "borrow": "外投团队在选型AI素材/文案生成工具时，可优先选择支持多模型切换的平台，按素材类型匹配性价比最高的模型，把推理成本从固定支出变为可调变量。"
+    },
+    {
+      "base": "豆包大模型ARR突破500亿元、日均Token达400万亿，火山引擎推理规模进入企业级生产负载区间，模型调用单位成本具备继续下降空间。",
+      "borrow": "外投团队在智能客服、评价回复、素材文案生成等高频调用场景可重新测算豆包/火山引擎的单位成本，把此前因成本搁置的批量素材生成、投放文案A/B测试等动作重新纳入预算。"
     }
   ],
   "insights_intro": "换个视角看，今天字节在「AI视频企业级流水线」「多模型云平台」「AI营销方案打包」三处改造了技术能力底座，意味着未来外投的素材生产将从外包拍摄转向平台化批量生成，投放与素材的耦合会更紧，单条素材成本与推理成本都将变成可调变量。",
-  "total_items": 10,
+  "total_items": 21,
   "high_count": 1,
   "items": [
     {
@@ -181,6 +188,160 @@
       "source": "News.QQ.com",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxTjZuN1hQUzVLYk4xVXJqUExHVzUwR1NQOGF0bHFUbk0zWHNBbTFyR0FVc0JyUFZiTWE0dkN5NnNDdTFFUGt1cGw1ZEFwakU1aVhPRmNn?oc=5",
       "local_life_hint": "本地生活素材团队可在即梦内对比多模型生成效果，按门店素材类型选择性价比最高的模型。"
+    },
+    {
+      "title": "火山引擎联合IBM、徐工共建供应链Agent评测体系",
+      "explanation": "火山引擎与IBM、徐工集团签署战略合作并共建供应链Agent评测体系，把大模型Agent能力从通用对话推进到工业供应链场景的标准化评测。这标志字节toB打法从卖模型转向联合行业龙头定义标准、卖行业解决方案。",
+      "analysis_points": [
+        "能力变化：火山引擎的Agent能力从通用对话扩展到供应链场景，并通过与IBM、徐工共建评测体系来定义行业标准，而非单纯提供API。",
+        "对商家/广告主价值：行业标准共建意味着火山引擎在制造、物流等垂直行业的可信度提升，相关企业客户采购大模型Agent时有了可参照的评测基准。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iaXd4d3dnU08xd3VRVU43NnRtZm4wcWVYZDJwcE1tVDdQc0N0cGlOTXdIUUZYVXVfM3NjWUh0ZmNZdFBpRkdfalNKbVdSY0xsTkwwM1RCN1NfRkdkaVJmOEh3?oc=5",
+      "local_life_hint": "本地生活服务商可借鉴“联合行业龙头共建评测标准”的toB获客思路，用行业案例背书替代单纯价格竞争。"
+    },
+    {
+      "title": "IBM与火山引擎签署战略合作备忘录",
+      "explanation": "IBM与火山引擎签署战略合作备忘录，双方将在企业级AI与云服务领域展开合作。这是字节AI云在toB生态上的又一重要背书，说明火山引擎正通过与国际IT巨头结盟来获取企业客户信任。",
+      "analysis_points": [
+        "合作变化：火山引擎从独立提供模型与云服务，转向与IBM这类企业级IT厂商结盟，借助其行业客户资源与交付能力拓展企业市场。",
+        "对商家/广告主价值：企业级AI采购决策链长，国际厂商背书有助于降低火山引擎在大型企业客户中的信任门槛，间接推动豆包生态在企业侧渗透。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81YUR3T29NTXlOVEZ2a3JFNThpYUVpcVhhSk5pb0Z3cnQ1UXBSaTNENmYtWHBZRW50SHJxQjFDUzM5Ri1lM0JwcG9ZQjk2UjhMeHA5ZjB6RmhpVFY4dzEzcG9rQQ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "复盘火山引擎Force大会，字节释放三个信号",
+      "explanation": "21财经复盘火山引擎Force大会，认为字节释放三个信号：AI云从卖算力转向卖模型与Agent、行业解决方案优先于通用能力、生态合作成为toB获客主路径。这为判断字节AI云商业化方向提供了清晰框架。",
+      "analysis_points": [
+        "信号一：火山引擎从卖算力转向卖模型与Agent，意味着收入结构从基础设施租赁向高附加值服务迁移。",
+        "信号二：行业解决方案优先于通用能力，生态合作（IBM、徐工等）成为toB获客主路径，企业客户采购逻辑从比价转向比方案。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY0JXSEZrd0VDbXN2UExBTm5ldkNhM001Ny1BX3pzTmVBcnJ4TzdYNEdTdTBiaWVSUHFJRE5OUTkzcU5JRWRnd1pyMWRxak1hQTFrTXFRV1g2aUhVSm80UXU0REd1MGlsazRtbnVnLUpkakdEbnRhVkRXRVBjZ2ZsU2NKRl9PbEVGa1Aybg?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "字节AI一号位离职，CEO接管Seed两周后生变",
+      "explanation": "PYMNTS报道字节AI负责人吴永辉在CEO接管Seed部门两周后离职。这一时间线说明组织调整与人事变动高度相关，外界关注字节大模型战略是否会出现方向性调整。",
+      "analysis_points": [
+        "时间线：CEO接管Seed两周后AI负责人离职，说明组织调整与人事变动高度相关，大模型部门处于重组期。",
+        "对生态影响：大模型部门重组期间，外部合作伙伴与广告主对豆包/Seedance能力路线图的预期可能趋于谨慎，需关注后续官方口径。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFYxTXZWaHdwb2tYcEtaTUdCWWxnUGIyOWp2TERCbVZUZ1pOSHhRNnNTRFh5STZOUEVSbUdWajdETVZLTjk5ZTd2M1BhTjNXY1FTQ1dMYW5KQk9VcGFpaEVVYVdSUlBabENsVTVxOE1IODg4MmdKbFhaZk45VDJpeWxYcng2VWNITVM5NUlrMUI3QnBUZHpWbjJWejR1MGVkbjUtaG9WcWtsYjN2d250Tmc4R1dJOEpFOTVTbg?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "字节AI模型负责人重组后辞职，财新报道",
+      "explanation": "财新报道字节AI模型负责人在组织重组后辞职。这是对吴永辉离职事件的另一信源确认，进一步说明字节大模型部门正处于组织调整期，外界关注其对Seedance与豆包迭代的影响。",
+      "analysis_points": [
+        "信源确认：财新报道与多家媒体相互印证，字节AI模型负责人辞职属实，组织重组是直接背景。",
+        "对商业化影响：模型负责人变动可能影响短期迭代节奏，但豆包大模型ARR 500亿元的商业化基础已建立，企业客户采购决策更多看交付而非个人。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Caixin Global",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcTVLcHRyNWNla0ozZG81WVVkQ0xjX2l4ZllKTnkxV2RKazJoS0dMZjdDczBJNlRtSF9IRjZxSlFVRDdQSDdMekpZLTF2Sk9jeFBmM1RPaXFhZ1Y1Nnl1UEVtbjJfYjY1TktYc2IwalNmaS1tczRibktrTlJzOXhaNWJhWmU3Ml9xSGhyZUZEdnF0Ym53VHJCeHBxSTU4c0RFY2ROWnJpYm1RbHVQ?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "字节押注微短剧，打造下一个全球爆款",
+      "explanation": "The Information报道字节跳动正押注微短剧，试图打造下一个全球爆款。微短剧已在中国验证，字节通过PineDrama等应用向海外复制，这是其内容出海战略的重要一环，也为TikTok生态提供新的内容形态。",
+      "analysis_points": [
+        "战略变化：字节从短视频出海扩展到微短剧出海，PineDrama等应用承担内容试验田角色，验证海外用户对连载式短剧的付费与观看习惯。",
+        "对广告主价值：微短剧若在海外跑通，将为TikTok生态增加高粘性内容场景，广告主可提前布局短剧植入与贴片广告形式。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNF9GdGZjb2lFR09OQ19VMDdIbHlPMEJ4WWVlbXluYlpuTTh5aU9oclBGTG5DcDltREp1ZkRDTnY3YVllZ2daRkhJQlM5VGxXS25zZTN0VTNqOTFvRU1EZDdGMFh6aEt1M2pvQWlWVE1FSlU4MGVmMVVrVHBITkVCaE9ZczkwMExhbFE?oc=5",
+      "local_life_hint": "有海外业务的本地生活品牌可关注微短剧出海带来的新广告位与内容营销机会。"
+    },
+    {
+      "title": "字节押注微短剧，PineDrama月活约5000万",
+      "explanation": "cnBeta报道字节跳动押注微短剧，推出PineDrama应用满足海外市场需求，月活约5000万。微短剧每集数分钟、悬念结尾，题材覆盖爱情、超自然、惊悚，是字节内容出海的新抓手。",
+      "analysis_points": [
+        "产品形态：PineDrama以连载式竖屏短剧为核心，每集数分钟、悬念结尾，适配海外用户碎片化观看习惯。",
+        "对广告主价值：短剧的高完播率与强情节适合品牌植入，广告主可与短剧制作方合作定制剧情广告。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/movie/1592944.htm",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Loacker借TikTok Shop节日营销，联名主厨带货",
+      "explanation": "Loacker在节日季上线官方TikTok Shop，并与主厨Giada De Laurentiis合作做联名营销，还搭建威化圣诞村内容。这是品牌借TikTok Shop做节日节点营销的典型案例，展示内容+电商+达人联名的组合打法。",
+      "analysis_points": [
+        "营销打法：Loacker用节日节点+主厨联名+创意内容（威化圣诞村）组合，在TikTok Shop完成从内容种草到小店转化的闭环。",
+        "对商家价值：本地生活商家可借鉴节日节点+达人联名的组合，在TikTok/抖音小店做限时套餐与联名内容。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Food & Beverage Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0hkTi00QmpfSXcybk5UVUs3d2c2M2IwbDQ1dDd3SElKVzhBcy1HQzNSdUpwb3VwLUJMZGRxSE8yblhQOFIwNEpmWFFJUUxUdFVMT2ZVV3hEb0tzXzRTS3Jrd25SZV93bW9NMUZURldCUmliTG9FbHRCYVBYZzZDUXB6NkVnWXpyU3I4UEV5cnE?oc=5",
+      "local_life_hint": "本地生活商家可复制节日节点+达人联名+创意内容的组合，在抖音小店做限时套餐与联名活动。"
+    },
+    {
+      "title": "TikTok竞价机制引争议：用户拍到不想要的商品",
+      "explanation": "USA Today评论文章称用户在TikTok上竞拍到不想要的商品，认为这是平台竞价机制的设计结果。文章从消费者视角质疑TikTok电商竞价与推荐机制，对广告主理解平台流量分配逻辑有参考价值。",
+      "analysis_points": [
+        "机制争议：TikTok的竞价与推荐机制被指诱导用户参与竞拍并成交不想要的商品，反映平台在转化效率与用户体验之间的平衡问题。",
+        "对广告主启示：广告主在TikTok投放时需关注平台机制对用户信任的影响，避免过度依赖诱导性竞价素材损害品牌长期口碑。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeEpDNXktampVdGx2czhyYXFlUjRfbmtaV19aRERBcF9RU19lRHJTTEYzZW9MS19xTjg5VkNlMTlWaHlHeGM2dVRMcF92cURBUVlFWVFQcDNuQjZSNlRqVjlUakxRcGlqamVydWtMeGdFSW41ODBfVHJBVENFaHhOZ3BvVEtIdFVLLVhDdUVRU2dEeHR1THptbm42S3FtYktSajE3V3ZEaXUtTmdUam1ZVjJfYw?oc=5",
+      "local_life_hint": "本地生活商家在抖音/TikTok投放时应避免诱导性竞价素材，优先用真实体验内容建立用户信任。"
+    },
+    {
+      "title": "字节UI-TARS桌面端MCP服务曝未授权命令执行漏洞",
+      "explanation": "安全机构披露字节UI-TARS-desktop的MCP服务在所有网卡上暴露未授权命令执行漏洞，建议限制访问。这是字节AI Agent产品在安全侧的负面事件，提醒企业客户在部署Agent工具时需关注权限与网络隔离。",
+      "analysis_points": [
+        "安全问题：UI-TARS-desktop的MCP服务默认在所有网卡暴露且未做鉴权，存在未授权命令执行风险，需限制访问。",
+        "对企业客户启示：企业部署AI Agent工具时应做网络隔离与权限校验，避免因默认配置暴露内网风险。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Rescana",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMUpraFhQMVpHOFdQV1I4Rjc1OTdPRnVDMUlqSzg3cWpPMFpHeGtUNlk4enMyRFRtc0JQZ1ljaExtcER4WEp3SlRDZ25YaTA0Um44UFhsQWhqNHpPaE90bS1kdUhBWGpKZ0JmNmZKeXc3VjdwNUxmbzFFQjNVRUNYQ0pKZXRfVnl2a1FqS1VhVU9TRUo3VzBsakEtRmlKamNqcWZ3WThDMldIOVBYVUxJaThmdmJ1aGFtQXBPTmdlZm8ySVJQM1RiaVFmcjdfMlRw?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "Pluto Security披露UI-TARS命令执行漏洞利用细节",
+      "explanation": "Pluto Security披露字节UI-TARS命令执行漏洞的利用细节，进一步确认该漏洞的可利用性。这是对UI-TARS安全事件的补充，提醒使用字节Agent工具的企业客户尽快排查与加固。",
+      "analysis_points": [
+        "漏洞细节：Pluto Security确认UI-TARS存在可被利用的命令执行漏洞，攻击者可在未授权情况下执行命令。",
+        "对客户启示：使用UI-TARS或类似Agent工具的企业应尽快升级版本、限制网络暴露面，并做权限最小化配置。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbG1pRVpvVTIzUWgwM2tJTy1hczJMR1l4b21NazZ6Mno5SHd2NXdVUEo5NzUwekgzSTFpb0FwOWJMaHUxcGZiQUZkSUFNT3B2amRnUFFWSWtpOUtDcE9oaEtaamtuZGNKNDFfNGxsQjRXSnJkUDBpX0pqaTJaMW5EaXBTQzcxekJDV1NULUs4UnJvZw?oc=5",
+      "local_life_hint": ""
     }
   ],
   "mode": "ai"
