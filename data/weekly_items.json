@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T15:22:28.317213+00:00",
-  "week_range": "12.28-12.29",
-  "date_display": "12.28 - 12.29",
-  "editorial_summary": "本周共汇总 24 条 AI 商业要闻，其中高影响 4 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户；字节发布SeedWorld世界模型，支持4D场景与多视角；豆包装车量突破700万辆，上汽大众新车型首发豆包2.0；字节押注微短剧，PineDrama冲进美国免费榜前五。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2026-12-30T08:36:15.588819+00:00",
+  "week_range": "12.28-12.30",
+  "date_display": "12.28 - 12.30",
+  "editorial_summary": "本周共汇总 29 条 AI 商业要闻，其中高影响 7 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户；字节发布SeedWorld世界模型，支持4D场景与多视角；豆包装车量突破700万辆，上汽大众新车型首发豆包2.0；字节押注微短剧，PineDrama冲进美国免费榜前五；Seedance 3.0曝光：参数前所未见，强化Agen。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "豆包App推「小豆」激活4.19亿月活用户",
@@ -15,13 +15,13 @@
       "华创证券：FORCE大会推动AI进入生产交付阶段"
     ],
     "ecosystem": [
+      "UI-TARS曝CVSS 10.0满分漏洞，npm包仍未修复",
       "DeepZero携手BytePlus推出海外TikTok AI营销方案",
-      "字节大模型团队全员会：朱文佳吴永辉首度同台聊目标",
-      "IBM与火山引擎签署战略合作，共拓企业级AI市场"
+      "字节大模型团队全员会：朱文佳吴永辉首度同台聊目标"
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（11 条），高影响条目占比约 17%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（14 条），高影响条目占比约 24%，商业化叙事仍由头部驱动。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节在「AI视频企业级流水线」「多模型云平台」「AI营销方案打包」三处改造了技术能力底座，意味着未来外投的素材生产将从外包拍摄转向平台化批量生成，投放与素材的耦合会更紧，单条素材成本与推理成本都将变成可调变量。",
-  "total_items": 24,
-  "high_count": 4,
+  "total_items": 29,
+  "high_count": 7,
   "items": [
     {
       "title": "豆包App推「小豆」激活4.19亿月活用户",
@@ -104,6 +104,48 @@
       "source": "cnBeta",
       "url": "https://www.cnbeta.com.tw/articles/movie/1592944.htm",
       "local_life_hint": "本地商家可关注微短剧中的场景植入与本地化剧情营销机会。"
+    },
+    {
+      "title": "Seedance 3.0曝光：参数前所未见，强化Agent能力",
+      "explanation": "据晚点报道，字节计划2027年春节前后推出Seedance 3.0，参数规模在视频生成模型中“前所未见”，并重点强化Agent功能。这是字节在视频生成赛道从“能力领先”转向“生产力工具”的关键一步。",
+      "analysis_points": [
+        "产品能力：Seedance 3.0从单纯视频生成升级为具备Agent能力的创作模型，意味着模型可自主拆解任务、编排多步生成流程，而非只响应单条提示词。",
+        "商业价值：Agent化后视频生成可嵌入企业生产流程，从“按条售卖”转向“按工作流售卖”，为火山引擎打开企业级订阅与API调用空间。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/808.htm",
+      "local_life_hint": "本地生活商家做短视频素材时，Agent化视频模型可自动完成脚本、分镜到成片，降低中小商家内容生产门槛。"
+    },
+    {
+      "title": "UI-TARS曝CVSS 10.0满分漏洞，npm包仍未修复",
+      "explanation": "字节开源项目UI-TARS-desktop的MCP服务器因缺少身份验证，存在CVSS 10.0严重漏洞，攻击者可未授权远程执行系统命令，且已被野外利用，npm三个包仍未同步修复。",
+      "analysis_points": [
+        "风险本质：MCP服务器以HTTP模式运行时默认监听所有网络接口且无鉴权，run_command等工具可被直接调用，属于架构级安全缺陷。",
+        "对企业的动作：使用UI-TARS做本地Agent部署的团队需立即隔离网络、关闭HTTP模式或升级到已修复版本，避免生产环境被远程控制。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/807.htm",
+      "local_life_hint": ""
+    },
+    {
+      "title": "字节Seedance 3.0强化Agent，视频生成进入工作流时代",
+      "explanation": "晚点独家报道Seedance 3.0参数更大并强化Agent能力，同时披露Seedance收入增长放缓。这组信息共同指向视频生成从“单点能力”向“工作流工具”转型。",
+      "analysis_points": [
+        "能力变化：Agent能力让模型可自主完成多步视频创作任务，从“生成一段视频”变为“完成一个创作项目”。",
+        "商业含义：收入放缓背景下，Agent化是提升单客户价值的关键路径，可支撑更高定价与更深的客户绑定。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "high",
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hSmk4X2JQX1VJQXhyME1YdC15MU1kbjBKX3dVV09MQ1pOSm5xc3pWZXRzSXJiM2hZZGFRaE83UXZZWmlnOVAzdjQ5c19wc2IwUm9rNXg0WG94ZHdRZUcxNFZ2YlZvQTdybFdlMzVMRGRlZw?oc=5",
+      "local_life_hint": "Agent化视频工具可让商家用一句话生成整套投放素材，外投团队可提前设计适配Agent的素材模板。"
     },
     {
       "title": "PICO Space Pro头显现货开售，15999元起",
@@ -384,6 +426,34 @@
       "source": "凤凰网",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42NHZ1R1NoOS14MTFWVG5NYlNHUXZoM3RPLWdxMXYyTDNKMmpEYzdRZUp5WFZwY0tjVVhCRTNtVEU2SWhuT01ibzZHOEs?oc=5",
       "local_life_hint": "本地文旅与商圈可复制抖音IP联动+打卡传播的玩法，撬动到店客流。"
+    },
+    {
+      "title": "中兴申启纪元独立运作，推进豆包手机助手新品",
+      "explanation": "中兴旗下申启纪元完成工商变更并独立运作，倪飞出任CEO，明确以个人智能体为核心布局AI终端，并透露正与豆包持续推进搭载豆包手机助手的新产品。",
+      "analysis_points": [
+        "入口变化：豆包手机助手从软件功能走向手机厂商的系统级预装合作，AI助手正争夺终端入口。",
+        "商业价值：系统级智能体可承接搜索、推荐、交易等场景，为字节在手机端建立除App之外的流量入口。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/710.htm",
+      "local_life_hint": "系统级助手若接入本地服务推荐，将成为本地生活新的分发入口，值得提前关注合作模式。"
+    },
+    {
+      "title": "字节禁止员工经营性求职辅导，明确红线",
+      "explanation": "字节跳动发内部通知，禁止员工从事任何形式经营性求职辅导，不得出借内部工作账号、不得在社交媒体披露内部信息。这是继三季度辞退86人后的纪律强化。",
+      "analysis_points": [
+        "规则变化：从个案处理升级为明确禁令，收费或引流一律禁止，员工利用“字节身份”变现的灰色空间被压缩。",
+        "管理含义：反映字节对内部信息外泄与身份背书风险的高度敏感，尤其在AI竞争加剧背景下。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593282.htm",
+      "local_life_hint": ""
     }
   ],
   "mode": "ai"
