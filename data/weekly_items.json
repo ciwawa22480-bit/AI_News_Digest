@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:34:29.298716+00:00",
+  "generated_at": "2026-12-31T14:51:13.705337+00:00",
   "week_range": "12.28-12.31",
   "date_display": "12.28 - 12.31",
   "editorial_summary": "本周共汇总 43 条 AI 商业要闻，其中高影响 7 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户；字节发布SeedWorld世界模型，支持4D场景与多视角；豆包装车量突破700万辆，上汽大众新车型首发豆包2.0；字节押注微短剧，PineDrama冲进美国免费榜前五；字节否认Seedance年化收入近45亿美元，称推理用老。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（19 条），高影响条目占比约 16%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（25 条），高影响条目占比约 16%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -134,18 +134,18 @@
       "local_life_hint": "本地生活商家可提前规划“目标驱动”的素材生产流程，为Seedance 3.0 Agent化能力落地做准备。"
     },
     {
-      "title": "TikTok将在美国推出直播购物",
-      "explanation": "报道称TikTok将在美国推出直播购物功能，把直播电商能力带入美国市场。这是TikTok电商商业化的重要一步，对商家直播带货与广告投放都有直接影响。",
+      "title": "TikTok Shop将在美上线直播购物，墨西哥同步开站",
+      "explanation": "TikTok计划在美国推出直播购物，TikTok Shop同步推进墨西哥开站。直播电商闭环在海外继续加密，对跨境商家与广告主意味着新的内容带货与投放场景。",
       "analysis_points": [
-        "TikTok从短视频电商扩展到美国直播购物，能力从内容种草延伸到实时成交闭环。",
-        "对商家意味着美国市场新增直播带货入口，可提前布局直播素材与达人合作，本地生活商家可借鉴直播转化模式。"
+        "TikTok Shop从短视频挂车扩展到美国直播购物，交易闭环从内容种草走向实时成交，商家可提前准备直播货盘与达人合作。",
+        "墨西哥开站意味着拉美市场进入TikTok电商版图，跨境商家可评估新站点入驻与本地化投放预算。"
       ],
-      "category": "生态动向",
+      "category": "大厂动向",
       "type": "fact",
       "impact": "high",
       "source": "Mashable",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSHByQ2lhamFvVE04Y05DYXlsaDJZTHlMbEkzaWhIM1Y4UTNLLXY5N1JhYW10SDh1Q3BxVFJaU3BWWW03UGtQMlNuYmo1TC01ZDVNYzd4dUxYcUVkV0ZkQnZ5QmhCc2pwVjVTNHhwQzRjT0pGZHQtQTNZcGpNcWJGV2R3?oc=5",
-      "local_life_hint": "本地生活商家可借鉴直播购物闭环，提前布局直播素材与达人合作。"
+      "local_life_hint": "本地生活商家可关注直播购物在海外跑通后的模式，反哺国内抖音本地直播团购玩法。"
     },
     {
       "title": "PICO Space Pro头显现货开售，15999元起",
@@ -540,116 +540,116 @@
       "local_life_hint": "本地生活商家可关注短剧流量池的广告位与内容植入机会。"
     },
     {
-      "title": "TRAE Agent Team支持本地运行，直连文件与多设备",
-      "explanation": "TRAE Agent Team正式支持本地运行，可直连本地文件、工具与多设备，兼顾隐私与协同。这降低了企业私有化智能体的使用门槛，是字节在开发者工具链上的重要补强。",
+      "title": "TikTok Creator Next变现体系成熟，创作者商业化路径清晰",
+      "explanation": "TikTok Creator Next体系在2026-2027年持续完善，为创作者提供打赏、订阅、品牌合作等多元变现工具。创作者变现能力增强，意味着平台内容供给与广告库存同步扩张。",
       "analysis_points": [
-        "TRAE Agent Team从云端协同扩展到本地运行，能力从在线调用变为直连本地文件与工具，隐私与多设备协同兼顾。",
-        "对企业和开发者意味着可在本地环境部署智能体，减少数据外泄顾虑，广告技术团队可借鉴其本地化思路搭建私有投放分析工具。"
+        "Creator Next把创作者变现从单一广告分成扩展为打赏、订阅与品牌合作组合，提升创作者留存与内容产出。",
+        "广告主可借助创作者变现体系更精准匹配达人，把品牌合作与效果投放结合，降低内容采买成本。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zdlAwZ3VXSGpnRl82T1pjd3F6bkZkby1qOHBGV01MUTl2dTRpT2Znd0JSRFA3WkFiakZ0RGpOR0NNdGJfb3ZUOERYNmduZFFUNFNBNjFLR2RMVmF2?oc=5",
+      "local_life_hint": "本地生活商家可参考创作者订阅与打赏机制，设计达人长期合作而非一次性投放。"
+    },
+    {
+      "title": "TRAE Agent Team支持本地运行，直连文件与多设备",
+      "explanation": "TRAE Agent Team正式支持本地运行，可直连本地文件、工具与多设备，兼顾隐私与协同。字节把AI编程协作从云端推向本地，降低开发者使用门槛。",
+      "analysis_points": [
+        "TRAE Agent Team从云端协作扩展到本地运行，开发者可在本地文件与工具链上直接调用智能体，隐私与协同兼得。",
+        "对技术型广告与营销团队，本地化Agent可承接素材脚本生成、数据处理等重复工作，减少云端调用成本。"
       ],
       "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
       "source": "SmartHey",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeG5UNUZyQ1NhaGpueXBLMVYzOEw4MVdISkpKY05qVmFCYkZJSGV0QUZpRnVTbGpYQTVnS2c5YVdpcUpQYUZ6cVEzOE8xQmFtZEUzRzNnOURFWDdZYlE?oc=5",
-      "local_life_hint": "广告技术团队可借鉴本地化Agent思路，搭建私有投放数据分析与素材管理工具。"
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeG5UNUZyQ1NhaGpueXBLMVYzOEw4MVdISkpKY05qVmFCYkZJSGV0QUZpUnVTbGpYQTVnS2c5YVdpcUpQYUZ6cVEzOE8xQmFtZEUzRzNnOURFWDdZYlE?oc=5",
+      "local_life_hint": "营销技术团队可用本地Agent处理素材脚本与数据清洗，降低外投素材生产的人力成本。"
     },
     {
-      "title": "一线创作者调查：Seedance不再一家独大",
-      "explanation": "一线创作者AI视频模型调查显示，Seedance不再一家独大，HappyWan正快速崛起。这反映视频生成赛道竞争加剧，创作者选择更分散，对字节视频模型的商业化构成压力。",
+      "title": "字节连发新模型，火山方舟总榜飙升21名",
+      "explanation": "字节连发新模型带动火山方舟总榜排名飙升21名，模型供给密度提升。对开发者与企业客户而言，火山方舟的模型选择与性价比正在增强。",
       "analysis_points": [
-        "创作者对视频模型的选择从集中使用Seedance转向多模型并用，HappyWan快速崛起，Seedance的市场份额优势被稀释。",
-        "对广告主意味着视频素材生产可组合多模型，按镜头需求选择性价比更高的工具，降低单一模型依赖。"
+        "火山方舟通过连续上新模型提升榜单排名，模型货架从单一主力扩展到多尺寸、多模态组合。",
+        "企业客户可在火山方舟上按场景选型，降低单一模型依赖，广告与营销场景可测试多模型素材生成效果。"
       ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3TkktcHoyT0RHOVVUcllndmVpcU1GMVU0OEtwelI1MlZMZW5NVlVhelJhZVg5eU1hWDRELU9MZGFFdHJZdzNpVzNyNzRJNFNQbUFOY2tR?oc=5",
-      "local_life_hint": "外投视频素材可多模型组合生产，按镜头需求选择性价比更高的工具。"
-    },
-    {
-      "title": "TikTok Shop美妆生意持续爆发",
-      "explanation": "WWD报道TikTok Shop美妆品类生意持续爆发，显示该平台在美妆等高毛利品类上的电商转化能力增强。对商家而言，TikTok Shop正成为美妆品类的重要增量渠道。",
-      "analysis_points": [
-        "TikTok Shop美妆品类从试水走向规模化增长，平台电商能力在垂直品类上得到验证。",
-        "对美妆商家意味着可加大TikTok Shop投入，本地生活美业商家可借鉴其内容加电商的转化路径。"
-      ],
-      "category": "生态动向",
+      "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
-      "source": "WWD",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmZlWWZMWlZwSEw5V1picjFWYm5ndG13OW1QT0UzS1ZIczYzc1FjX1lqcUtINldtX29SR3BpNXMzd05WeEhta2FkeGtSZVA2MVFSMkYwTVJXaFNJeHdTOXUzSVFCYktaTzdXMlQ3TGtKUGVDdV9NRTRjZ1ZQZlNlbDUtSE1ETmd3bzBNREdiR2FHcTVQQVBCQmdnU3hzSFd4NGxDNHdmS1hHYWY1?oc=5",
-      "local_life_hint": "美业等本地生活商家可借鉴TikTok Shop美妆的内容加电商转化路径。"
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUNwSXUzQkVrdDVGV3VTTXJvU3hXdjY2WlNKMzZIbDBuWnZ2dGFtSWRwX09xRGtPd3JfN1ZlYkFjMnVYTGlpQU9xUlQwNXhrUF9tNDRtTURGV2pGT3B5NEp6NF9CeUMwSXJWR0N5SkUtNjVkT1JHNnJQZnM1NGVRVElIYVc4LVhn?oc=5",
+      "local_life_hint": "本地生活外投团队可在火山方舟上做多模型素材A/B测试，择优沉淀素材生产管线。"
     },
     {
-      "title": "希腊全面禁止15岁以下儿童使用社交媒体",
-      "explanation": "希腊自2027年1月1日起禁止15岁以下儿童使用社交媒体，成为欧盟首个全国性禁令，TikTok等平台在列，违规最高罚全球营业额6%。这对TikTok欧洲用户与广告合规有直接影响。",
+      "title": "字节SeedWorld可编程世界模型：文字视频生成可交互4D世界",
+      "explanation": "字节SeedWorld支持把文字和视频变成可交互4D世界，连重力都能模拟，并支持运动与事件分离控制。世界模型从生成走向可编程交互，为内容与广告素材打开新形态。",
       "analysis_points": [
-        "希腊要求平台负责年龄验证，TikTok等需调整注册与内容分发机制，合规成本上升。",
-        "对广告主意味着欧洲市场青少年触达受限，外投定向需更谨慎，本地生活商家出海需关注年龄合规。"
+        "SeedWorld从静态视频生成升级为可交互4D世界，支持运动与事件分离控制，创作者可编程式搭建场景。",
+        "对广告与本地生活，可交互场景意味着沉浸式门店展示与虚拟体验素材的早期探索空间。"
       ],
-      "category": "生态动向",
+      "category": "大厂动向",
       "type": "fact",
       "impact": "medium",
-      "source": "IT之家",
-      "url": "https://www.ithome.com/1/050/237.htm",
-      "local_life_hint": "出海投放需关注年龄合规，调整青少年定向策略。"
+      "source": "新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzUjkxS04xem5yVlZxNTlpLVdfSWJWRVVuUGlXSElJaExFTTlGWjN3ZWx1VUpyWWptdzc1ZndXTm1hUllCdmM4WW9jcm5mMEVhamcya2UwUlpubFBRYktRMENGUQ?oc=5",
+      "local_life_hint": "本地生活商家可关注可交互场景素材，用于门店虚拟体验与沉浸式种草内容。"
     },
     {
-      "title": "加州青少年社媒新法获放行，TikTok阻止请求被驳回",
-      "explanation": "美国联邦法官驳回Google、Meta和TikTok阻止加州青少年社媒新法生效的请求，该法旨在降低16岁以下儿童对社媒成瘾风险。TikTok在美面临更严合规环境。",
+      "title": "中兴仍推进豆包AI智能体设备，未因大App受挫止步",
+      "explanation": "中兴旗下单元在主要App合作受挫后仍推进豆包AI智能体设备。字节AI智能体从手机向专用设备延伸，硬件入口探索继续。",
       "analysis_points": [
-        "加州新法要求平台降低青少年成瘾风险，TikTok需调整产品设计与内容推荐机制。",
-        "对广告主意味着美国青少年触达受限，外投定向与素材需更注重合规，本地生活商家出海需评估影响。"
+        "中兴在系统级智能体下线后仍推进豆包AI智能体设备，说明字节AI入口从手机向专用硬件扩散。",
+        "专用设备若形成规模，可能带来新的语音交互与本地服务推荐场景，值得本地生活商家关注。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcFRlYldFUlZXai1tc210eWlHRExHN0pHTVl6V1JOby02c2lBTDN5SjFhOXNqMnVwenlRM2ZOVVlqMUx5QU1Mb1FBWlRTcEFSdkQ2MmNWRW9Tbll6QXQ4b2VGTXc5WWkyMDN0U0xyS0JGRUJFV1d5azhhWldROG93ZU4xVmVaUW1wZFNVYkgxTWh4RTcyZVExekxna0JHSjlnSkpVY3BkbGpRU3Fz?oc=5",
+      "local_life_hint": "本地生活商家可关注专用AI设备的语音推荐入口，提前准备门店信息结构化。"
+    },
+    {
+      "title": "加州青少年社媒新法放行，TikTok阻止生效请求被驳回",
+      "explanation": "美国联邦法官驳回Google、Meta和TikTok阻止加州青少年社交媒体新法生效的请求。该法旨在降低16岁以下儿童对社媒平台成瘾风险，TikTok海外合规压力上升。",
+      "analysis_points": [
+        "加州新法要求平台降低青少年成瘾设计风险，TikTok的推荐与广告定向将面临更严年龄合规约束。",
+        "面向青少年的广告主需调整定向与素材策略，避免触碰年龄合规红线。"
       ],
       "category": "生态动向",
       "type": "fact",
       "impact": "medium",
       "source": "cnBeta",
       "url": "https://www.cnbeta.com.tw/articles/tech/1593470.htm",
-      "local_life_hint": "美国市场投放需关注青少年合规，调整定向与素材策略。"
+      "local_life_hint": "本地生活外投若涉及青少年客群，需提前核查年龄定向与素材合规。"
     },
     {
-      "title": "字节的2026：一个豆包，两种生意",
-      "explanation": "21财经分析字节2026年围绕豆包展开两种生意，显示豆包正从单一助手扩展为多业务入口。这反映字节AI商业化从产品层向生意层延伸。",
+      "title": "飞书CEO谢欣转岗，继续兼任首席顾问",
+      "explanation": "消息称飞书CEO谢欣转岗，将继续兼任首席顾问。飞书管理层调整，字节办公与协作业务的组织架构再变化。",
       "analysis_points": [
-        "豆包从单一AI助手扩展为承载多种生意的入口，能力从对话扩展到商业化场景。",
-        "对广告主意味着豆包生态可能成为新的流量与转化入口，本地生活商家可关注豆包内商业化机会。"
+        "谢欣从飞书CEO转岗并兼任首席顾问，飞书管理层调整可能影响其AI办公产品节奏与商业化策略。",
+        "对使用飞书的企业客户，需关注后续产品路线与AI功能更新节奏是否变化。"
       ],
-      "category": "观点与深度",
-      "type": "opinion",
-      "impact": "medium",
-      "source": "21财经",
-      "url": "https://news.google.com/rss/articles/CBMijAFVX3lxTE9qZVM3cDVhbHdxSXBvNHFiTWtCRThDZDljUElhTzk4LTVXbmc5VDY0Wk1VNHlUcTBkRTY3eXZLNW00YmpiOUlOSzdYT1g5bDA3NEN5U0JfVXJoaFd5amZIOFJZeWVXWjJJbjIyRTRsd2MyR2NHYzlKckdsWEQ2R3dFSEV4TDhZRjhVVGgzag?oc=5",
-      "local_life_hint": "关注豆包生态内的商业化入口，评估本地生活外投机会。"
-    },
-    {
-      "title": "看懂豆包AI大棋局，卡位下一个十年",
-      "explanation": "分析文章梳理豆包AI的整体布局，认为其正在卡位下一个十年。这反映豆包在字节AI战略中的核心地位，对理解字节AI商业化方向有参考价值。",
-      "analysis_points": [
-        "豆包从单一产品扩展为字节AI战略的核心入口，布局覆盖多场景与多终端。",
-        "对广告主意味着豆包生态的流量与商业化机会值得持续跟踪，本地生活商家可关注其入口价值。"
-      ],
-      "category": "观点与深度",
-      "type": "opinion",
+      "category": "大厂动向",
+      "type": "fact",
       "impact": "low",
-      "source": "QQ News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LYU9LMjV5M2dZSEpkQUNoQ2dnNlFiRUJkSUM5UVJHWkhaUFFOQVZmRElrcXFzNnRlYzcxVTlkam5aZ21tWWt3ZXg2UGpTaTM5Y1A5dWh3?oc=5",
-      "local_life_hint": "持续跟踪豆包生态入口价值，评估外投机会。"
+      "source": "DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pQ29fMlVPZVNkR3R5SXA0ZTZ3bmVFU21PR3JxVUd3aFRURTEyNEFHMDBOV0o4cWc3aFJIWHJZazdzajI1aEVXNkV4WkRyWHVRSWhrbnRWdUlVbk9rM2c?oc=5",
+      "local_life_hint": "使用飞书做商家运营的本地生活团队，应关注飞书AI办公功能更新节奏。"
     },
     {
-      "title": "卷不过Seedance，AI视频独角兽进厂拧螺丝",
-      "explanation": "36Kr报道第一批AI视频独角兽因卷不过Seedance等模型而转向做落地服务。这反映视频模型竞争加剧，头部模型挤压中小玩家生存空间，行业进入洗牌期。",
+      "title": "火山引擎入局汽车AI生态，重塑产业权力结构",
+      "explanation": "财联社年终盘点指出火山引擎强势入局汽车AI智能生态，重塑产业权力结构。字节从云与模型侧切入车企供应链，汽车AI竞争加剧。",
       "analysis_points": [
-        "AI视频独角兽从模型竞争转向落地服务，行业从技术比拼进入商业化洗牌阶段。",
-        "对广告主意味着视频生成服务商选择增多，可关注服务商转型带来的性价比与交付能力变化。"
+        "火山引擎以模型与云能力切入汽车AI生态，从供应商角色向生态组织者延伸，车企合作模式从单点采购转向联合开发。",
+        "对广告主，汽车AI生态扩张意味着车机内容与语音推荐位可能成为新的品牌曝光场景。"
       ],
-      "category": "观点与深度",
+      "category": "生态动向",
       "type": "opinion",
       "impact": "medium",
-      "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SS1FHZDlKNFVGQWtIcXlma2QwRGwzalNKeDlGc25tS1VraXpPX1dkX3VzV2ROTWNFUnJSaUNXa3F6aW0waEEyTzViZWpudw?oc=5",
-      "local_life_hint": "关注视频服务商转型带来的性价比与交付能力变化。"
+      "source": "财联社电报",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3M3FQdEJ0S2pjYUZzVlh6SEtWejhWV2dLNElxMzU0SnVDT1pJRld5dW92Uk5Nb3dtRlJISGZ5d2I0ckR4ZlE?oc=5",
+      "local_life_hint": "本地生活品牌可关注车机语音推荐位，作为到店与充电服务的品牌曝光新场景。"
     }
   ],
   "mode": "ai"
