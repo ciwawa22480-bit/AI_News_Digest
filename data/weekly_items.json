@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T15:17:58.255124+00:00",
-  "week_range": "12.28-01.01",
-  "date_display": "12.28 - 01.01",
-  "editorial_summary": "本周共汇总 56 条 AI 商业要闻，其中高影响 8 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户；字节发布SeedWorld世界模型，支持4D场景与多视角；豆包装车量突破700万辆，上汽大众新车型首发豆包2.0；字节押注微短剧，PineDrama冲进美国免费榜前五；字节否认Seedance年化收入近45亿美元，称推理用老。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
+  "generated_at": "2027-01-02T08:27:43.262220+00:00",
+  "week_range": "12.28-01.02",
+  "date_display": "12.28 - 01.02",
+  "editorial_summary": "本周共汇总 65 条 AI 商业要闻，其中高影响 9 条。本周主线包括：豆包App推「小豆」激活4.19亿月活用户；字节发布SeedWorld世界模型，支持4D场景与多视角；豆包装车量突破700万辆，上汽大众新车型首发豆包2.0；字节押注微短剧，PineDrama冲进美国免费榜前五；字节否认Seedance年化收入近45亿美元，称推理用老。整体看，头部大厂在产品能力与商业化上继续领跑，生态侧的合作、融资与基础设施投入同步升温。对像美团商业化这类'拿商家预算做外部广告投放(外投)'的团队而言，本周值得沉淀的不是单条新闻，而是这些公司在'技术能力底座'上的改造——它决定了未来外投的素材生产、定向投放与成本结构会怎么变，具体借鉴见文末'外投团队的借鉴'。",
   "overview": {
     "new_products": [
       "豆包App推「小豆」激活4.19亿月活用户",
@@ -21,7 +21,7 @@
     ]
   },
   "commonality": [
-    "本周内容重心在「大厂动向」（31 条），高影响条目占比约 14%，商业化叙事仍由头部驱动。",
+    "本周内容重心在「大厂动向」（38 条），高影响条目占比约 14%，商业化叙事仍由头部驱动。",
     "火山引擎 / 豆包 / 扣子 / 即梦等字节系产品线密集发声，To B 商业化路径进一步清晰。",
     "模型调用成本持续下探、开源与闭源同步内卷，'千商千面'的定制生成在成本上开始可行。",
     "大厂 To B / 生态合作案例增多（尤其火山引擎侧），表明 AI 商业化从单点产品转向绑定客户预算。",
@@ -46,8 +46,8 @@
     }
   ],
   "insights_intro": "换个视角看，今天字节在「AI视频企业级流水线」「多模型云平台」「AI营销方案打包」三处改造了技术能力底座，意味着未来外投的素材生产将从外包拍摄转向平台化批量生成，投放与素材的耦合会更紧，单条素材成本与推理成本都将变成可调变量。",
-  "total_items": 56,
-  "high_count": 8,
+  "total_items": 65,
+  "high_count": 9,
   "items": [
     {
       "title": "豆包App推「小豆」激活4.19亿月活用户",
@@ -160,6 +160,20 @@
       "source": "微博",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12UnF5bUdPNTl4SlhBbHA1RVotSEZVNXZkU3VmNGJ2dE1kSWVERTlydXN6TlBOb0V0aFE4Q2N6dFZwUFhuWjhNcjZlRDdpWnZmbVdtZnN3?oc=5",
       "local_life_hint": "本地生活商家可关注豆包工作在企业经营中的落地，探索用AI助手承接客服、评价回复与营销素材初稿，降低小团队运营成本。"
+    },
+    {
+      "title": "特斯拉中国接入豆包，大模型选型引关注",
+      "explanation": "汽车之家报道特斯拉中国接入豆包大模型，并讨论为何在众多大模型中选择豆包。这显示豆包在车企客户中的竞争力，也强化了其作为车机AI供应商的市场地位。",
+      "analysis_points": [
+        "特斯拉中国车机AI从自研或他选转为接入豆包，豆包成为其座舱能力供应方。",
+        "车企与广告主可关注豆包在车机场景的生态位，评估联合营销机会。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NFc3dFRnNWFaTzZjMl9yZFBVTUVMZHBBaE5QR3lVRWtUNUJPcjR2bzV5N0dEZmdnOGNONWxNMWhHX005WmJINkprLXVtQU1jb01sRUxyQ3NsREhJbGc?oc=5",
+      "local_life_hint": "本地生活商家可关注车企与豆包合作带来的联合营销资源。"
     },
     {
       "title": "PICO Space Pro头显现货开售，15999元起",
@@ -832,6 +846,118 @@
       "source": "腾讯新闻",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LYU9LMjV5M2dZSEpkQUNoQ2dnNlFiRUJkSUM5UVJHWkhaUFFOQVZmRElrcXFzNnRlYzcxVTlkam5aZ21tWWt3ZXg2UGpTaTM5Y1A5dWh3?oc=5",
       "local_life_hint": "本地生活团队可把豆包视为潜在AI入口，提前研究其企业服务与内容生态中的门店曝光机会。"
+    },
+    {
+      "title": "豆包APP上线华住会福利，AI助手切入住宿消费",
+      "explanation": "豆包APP与华住会合作上线新年旅行福利活动，把AI对话入口与酒店住宿权益打通。这是豆包从工具型助手向消费服务入口延伸的尝试，对本地生活与出行场景的商业化具有示范意义。",
+      "analysis_points": [
+        "豆包从单纯问答助手变为可承载品牌福利与预订权益的服务入口，交互上通过对话领取住宿福利。",
+        "酒店与本地生活商家可关注AI助手内的权益分发位，作为低成本获客与会员激活的新渠道。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "亿欧",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0Mm5MdTB1NXhNQ0hULW5TX1ExbTl0S3hSMFZyXzFwNlo1Nl9VNEN4Tk9ZNExwYy1QSmdvVlFwRWsyV3A1RDlHOERydkJFZVNjeWt3Ng?oc=5",
+      "local_life_hint": "本地生活商家可探索在AI助手内投放权益券，承接对话式流量。"
+    },
+    {
+      "title": "豆包澄清：Seedance推理主要用老旧型号芯片",
+      "explanation": "针对外界关于Seedance推理使用国产算力的猜测，豆包方面澄清推理主要由老旧型号芯片完成。这一回应揭示了视频模型推理的成本结构，也说明字节在算力选择上以成本控制为先。",
+      "analysis_points": [
+        "Seedance推理算力从外界猜测的国产新卡澄清为老旧型号芯片，反映成本优先的推理策略。",
+        "对广告主而言，推理成本结构影响视频生成定价与供给稳定性，可关注其价格与配额变化。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHQybFZ4TVdxQi1teVlxV0wyTFpJVlhZZVJvZ1JoZS1sRUk4cUo4VEs3OFVCaC03VW1ac1N3Y0c4eTdlMFVweXJuODQza1U3akIyd1FKWlE3YTFkNGEyM1VselRwWXQ5bkhHUDFkMkc5TU5pSGlaYzFORWoxVzNQd2lvdjVUNXMyZ1NvRkEwdE9KVmxCZ0F6UGp6WE9lSFRY?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "抖音、小红书等密集布局互动内容，供需矛盾显现",
+      "explanation": "虎嗅报道抖音、小红书、B站、快手密集布局互动内容，但供给爆发与需求不足的矛盾开始显现。对字节而言，互动内容是提升用户时长与广告库存的方向，但商业化效率仍待验证。",
+      "analysis_points": [
+        "平台互动内容供给快速增加，但用户需求增长未同步，出现供需错配。",
+        "广告主可关注互动内容广告位的实际转化效率，避免盲目追新形式。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5d3VhTXIyOUtJMjJIZVFPRnNEZXBObXluMDk0Rk13d04wN3gzSlF2MlBEYkFBVndJQzQ2UnFNd3MxZ2ZEZHlfNDk1MEpwS3ZweE5UbQ?oc=5",
+      "local_life_hint": "本地生活广告主可先小预算测试互动内容广告位，验证转化再放量。"
+    },
+    {
+      "title": "即梦AI全片制作《地球十大禁地》内容",
+      "explanation": "腾讯新闻报道《地球十大禁地》全片由即梦AI制作，展示了即梦在长视频内容生产上的能力。这类案例说明即梦正从工具走向可交付完整内容的生产平台，对内容团队有参考价值。",
+      "analysis_points": [
+        "即梦从单片段生成扩展到全片制作，能力覆盖完整内容生产流程。",
+        "内容与广告团队可参考其全片制作流程，评估AI视频用于品牌短片的可行性。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zc1hOZnpwbkMyLVFWZENqWVl4V2NuOVNKZzdDNm5EYmM4UjJRYnJ3cFJjZTU5T1ZybWxfb25xMGpOaGlwdVFrVGpiOEloSDdwdzJJNXh3?oc=5",
+      "local_life_hint": "本地生活商家可参考即梦全片制作流程，评估AI短片用于门店宣传的可行性。"
+    },
+    {
+      "title": "AI未来电影研究院携手火山引擎探索角色配音新流程",
+      "explanation": "AI未来电影研究院与火山引擎合作，在《阿毛探长·太阳城暗潮》中探索角色配音新流程。这是火山引擎AI语音能力在影视制作环节的落地案例，显示其向内容生产工具链延伸。",
+      "analysis_points": [
+        "火山引擎的语音能力从通用配音扩展到影视角色配音流程，强调可控与角色一致性。",
+        "内容制作团队可关注其配音流程工具，用于降低后期配音成本与周期。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrUUlzNE01ak1WWllBellYRFk3ZGlja0Z5RE5QR2NDOXVJZnFGdXNHdEx5SVZ5TFNDcDRGQzJNZVQyN0liNGRiV2Z1S1k?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "豆包、元宝、DeepSeek场景化选型指南",
+      "explanation": "CSDN发布豆包、元宝、DeepSeek三大AI助手的场景化选型指南，帮助用户按场景选择助手。这类内容反映豆包在C端助手竞争中已被纳入主流选型对比，影响用户心智。",
+      "analysis_points": [
+        "豆包在选型对比中被定位为特定场景助手，用户选择从单一工具转向按场景匹配。",
+        "品牌方可关注不同助手的使用场景差异，选择更匹配的AI入口做投放。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "low",
+      "source": "CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zcWhBb2laZEdzNFd6UGlzc2VFemVRTHRxNk1aXzhNZFcxMVFQQ3d4SmRoZDh3S0FRdEs5YUZscVBjXzlwU3o4NEJ3dy1ZWmExT2JtY1dZYnhkRUFaNDlr?oc=5",
+      "local_life_hint": "本地生活品牌可参考场景化选型，选择匹配的AI助手入口投放权益。"
+    },
+    {
+      "title": "字节AI一号位返回美国，豆包团队人事引关注",
+      "explanation": "QQ News报道豆包痛失「幕后大脑」，字节AI一号位已返回美国。核心AI负责人变动可能影响豆包与Seedance的推进节奏，是观察字节AI组织稳定性的信号。",
+      "analysis_points": [
+        "字节AI核心负责人从在岗变为返回美国，属组织层面变动。",
+        "合作伙伴可关注后续产品节奏是否受影响，但需以官方信息为准。"
+      ],
+      "category": "大厂动向",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rTFpaTko2aDhuUS1rRXZaYzRRWG96MG5OUHlTOGRFZHJucTdyRWhfV01LNFo3dHpkQlJobHVwQmNhRklDM19pQnBWNzVQTTlQNFFZc0xR?oc=5",
+      "local_life_hint": ""
+    },
+    {
+      "title": "抖音集团大批元老集体退位，组织调整引关注",
+      "explanation": "搜狐网报道抖音集团大批元老集体退位，涉及管理层更替。组织换血通常伴随业务策略调整，对关注抖音商业化与AI业务走向的读者具有信号意义。",
+      "analysis_points": [
+        "抖音集团管理层出现集体更替，属组织层面调整。",
+        "广告主与合作伙伴可关注后续商业化政策与产品节奏变化。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lODQ5Ui10bmswZ2FaWWJPQ3cwOVBiR21BQXhfSU9UUm5mcU8yWTVldWV0dXkySDFPbkNVSy1USnQ4VGFiakdTbmpOSHp5LVRXZGhF?oc=5",
+      "local_life_hint": ""
     }
   ],
   "mode": "ai"
