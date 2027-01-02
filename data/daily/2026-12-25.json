@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-12-25T14:13:55.788261+00:00",
+  "date_display": "2026年12月25日",
+  "date_short": "2026-12-25",
+  "weekday": "周五",
+  "editorial_summary": "今天字节系AI商业化最值得关注的是三条主线：一是Seedance 2.6虽已首发即梦，但真正的新信号是「过半收入来自海外、国内短剧客户占比不高」与「视频生成仅占字节推理Token的1.4%」，说明视频模型已从技术炫技转向收入结构与算力效率的精细经营；二是AI办公补贴战升级，字节与腾讯、阿里半年砸超10亿元抢入口，豆包正把C端流量往办公场景导；三是豆包手机系统级智能体服务量产89天后下线，暴露端侧智能体在权限与生态协同上的现实阻力，而豆包大模型首次上车端侧（AIVA ME7）则给出另一条落地路径。组织层面，梁汝波亲掌大模型、吴永辉离职后的整合仍在继续，商业化节奏由CEO直接定调。",
+  "overview": {
+    "new_products": [
+      "字节跳动与中兴合作的豆包手机系统级智能体服务在量产机上市89天后下线，此前该服务以系统级Agent形式跨App执行任务，下线意味着端侧智能体在权限开放与生态协同上遇阻，短期内难以规模化商用。",
+      "豆包大模型首次以端侧形态上车AIVA ME7，预订价25万元起，由火山引擎与AIVA从产品源头共创，把座舱语音助手升级为可本地推理的车载AI，为豆包开辟汽车这一高客单硬件入口。",
+      "TikTok海外短剧业务并入国内红果，负责人改向张超汇报，字节把分散的海外短剧团队收拢到红果体系，意在复用国内短剧的工业化产能与投流经验打海外市场。"
+    ],
+    "opinions": [
+      "有分析指出Seedance过半收入来自海外、国内短剧客户占比不高，说明字节视频模型的商业化重心在海外B端与创作者，而非国内短剧这一被高估的赛道，国内客户结构仍有较大提升空间。",
+      "有观点认为视频大模型进入技术收敛期，Seedance的独占窗口正在收窄，渠道与场景将成为下一阶段竞争关键，单纯拼模型能力的红利期已过，谁能绑定生产流程谁占优。",
+      "有实测观点称字节拒绝打视频模型价格战，Seedance 2.6走的是能力溢价路线而非低价换量，配合视频生成仅占推理Token 1.4%的低算力占比，字节在用效率而非补贴维持毛利。"
+    ],
+    "ecosystem": [
+      "AI办公入口争夺进入补贴战阶段，字节与腾讯、阿里半年合计投入超10亿元、月均投放约2亿元，豆包正以投放换用户规模，办公场景成为大模型C端变现的前置入口。",
+      "字节视频模型生态外溢明显，Seedance 2.6已接入LibTV、MixVio等第三方平台，模型方通过多渠道分发扩大调用量，渠道合作正成为视频模型商业化的标配动作。",
+      "字节AI组织持续收权整合，CEO梁汝波直接掌管大模型业务、吴永辉离职回硅谷，资源向核心团队集中，反映大模型从探索期转入以商业化为考核的经营期。"
+    ]
+  },
+  "category_summaries": {
+    "大厂动向": "字节今天的主线是「收权+落地」：梁汝波亲掌大模型、吴永辉离职，组织向CEO直管收敛；产品侧豆包手机系统级智能体下线、豆包大模型首次端侧上车AIVA ME7，一退一进勾勒出端侧AI的现实边界；同时AI办公补贴战与TikTok短剧并入红果，显示字节在入口与内容两条线上同时加码。",
+    "初创动向": "本批字节系资讯中初创维度信息有限，主要体现为前字节人创业潮与Seedance生态外溢：多位前字节员工离职即注册新公司，视频模型通过LibTV、MixVio等第三方平台分发，字节系人才与模型能力正外溢为外部创业与渠道生态的供给。",
+    "生态动向": "生态层面呈现两条脉络：一是AI办公补贴战把大模型竞争推向投放与入口争夺，字节与腾讯、阿里半年砸超10亿元；二是视频模型渠道化，Seedance 2.6接入多家第三方平台，模型方靠分发扩调用量，渠道与场景取代纯模型能力成为竞争焦点。",
+    "观点与深度": "深度观点集中在视频模型的商业化质量：Seedance过半收入来自海外、国内短剧客户占比不高，视频生成仅占推理Token 1.4%，叠加「拒绝价格战」的实测判断，指向字节正用算力效率与能力溢价替代补贴换量，视频大模型进入技术收敛、渠道为王的阶段。"
+  },
+  "local_life_insights": [
+    {
+      "base": "字节把视频生成推理放到五年前的老芯片上，视频生成仅占整体推理Token的1.4%，形成「旧卡跑视频、新卡跑语言」的算力分层调度。",
+      "borrow": "外投团队可借鉴这种分层思路：把批量、低精度的素材生成（如门店图转短视频、模板化口播）放到低成本算力通道，把高价值创意素材留给高精度模型，按素材价值分层控制生成成本。"
+    },
+    {
+      "base": "Seedance 2.6通过LibTV、MixVio等第三方平台多渠道分发，模型方靠渠道扩调用量而非单一入口。",
+      "borrow": "外投团队可把素材生成能力嵌入商家常用的剪辑与投放工具链，而不是要求商家跳转到独立平台，降低商家使用门槛、提高素材产出频次。"
+    },
+    {
+      "base": "剪映/CapCut把AI剪辑、批量导出与脚本自动化做成标准能力，批量生产短视频的边际成本下降。",
+      "borrow": "外投团队可建立「模板库+脚本批量生成」的素材流水线，为不同门店、套餐快速产出多版本素材，支撑投放A/B测试与素材迭代。"
+    }
+  ],
+  "insights_intro": "换个视角看，字节今天在算力分层、模型多渠道分发与剪辑自动化上的底座改造，正把视频素材的生成成本与门槛往下压，外投的素材生产与投放成本结构会随之改变。",
+  "total_items": 12,
+  "new_vs_yesterday": 12,
+  "compare_date": "2026-12-24",
+  "high_count": 2,
+  "category_counts": {
+    "大厂动向": 3,
+    "观点与深度": 1,
+    "生态动向": 6,
+    "初创动向": 2
+  },
+  "items": [
+    {
+      "title": "字节腾讯阿里重启AI办公烧钱战，月均投放约两亿",
+      "explanation": "报道称字节与腾讯、阿里在AI办公赛道重启补贴战，半年合计投入超10亿元、月均投放约2亿元抢入口。豆包正以投放换用户规模，办公场景成为大模型C端变现的前置入口，投放效率与留存成为胜负手。",
+      "analysis_points": [
+        "竞争方式从「拼模型能力」变为「拼投放与入口」，AI办公产品进入补贴换规模的阶段。",
+        "对广告主意味着AI办公类产品的买量需求上升，巨量引擎等投放平台将承接更多同类广告主预算，可作为投放策略参考。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "CBNData-第一财经商业数据中心",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TM1E5M1RwYU1vMXZxcWZkbk42UU1GZEI1M0RNUWRQeV9BNlgycFpwbzhwNk1XTUhxalJMVHlIRndpTG9FZVNwM29KWVdNaEg4ZmxzQw?oc=5",
+      "local_life_hint": "AI办公产品买量激增会推高相关关键词与信息流竞价，本地生活广告主可关注同类投放的时段与人群重叠，避开高价竞争窗口。"
+    },
+    {
+      "title": "豆包手机系统级智能体服务量产89天后下线",
+      "explanation": "字节与中兴合作的豆包手机系统级智能体服务在量产机上市89天后下线。该服务以系统级Agent跨App执行任务，下线暴露端侧智能体在权限开放与生态协同上的现实阻力，短期内难以规模化商用。",
+      "analysis_points": [
+        "产品形态从「系统级跨App智能体」退回常规助手，能力边界受制于第三方App的权限开放意愿。",
+        "对商家意味着端侧Agent自动下单、自动比价等场景短期难落地，本地生活商家暂不必为「Agent代下单」重构运营。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "high",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UUzVQWmhiRTJpc2tsR3FUOS1seU1rQkJxUXVfbXNHd3F6WklQLUs2UFVOVVBqeF80clhTZFdiUFRYeEs4b0h5VjFTeEJFNjFQWk1lbA?oc=5",
+      "local_life_hint": "端侧Agent代下单短期难成主流，本地生活商家仍应把重心放在自有小程序与到店核销链路的体验优化上。"
+    },
+    {
+      "title": "梁汝波亲掌大模型，90后支颖站到C位",
+      "explanation": "报道称字节大调整后梁汝波亲自掌管大模型业务，90后支颖走到核心位置。CEO直管意味着大模型从探索期转入以商业化为考核的经营期，资源向核心团队集中，决策链条缩短。",
+      "analysis_points": [
+        "管理架构从「分散资源、多线并行」变为「CEO直管、核心团队集中」，大模型投入与商业化节奏由最高层直接定调。",
+        "对广告主意味着豆包与火山引擎的产品迭代与定价策略将更统一，商务合作可对接更集中的决策口径。"
+      ],
+      "category": "大厂动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Xek1wclhQeWM3cGdPUWNqNGZGNzBVVjZWc2cxSkdCRncwWEQ4UmoySi13UEZhVElEZDdJY3g1ajhPTWVZd25xa0VHclktR3o5NmQtSjhYMzNJbnd5RmVxUA?oc=5",
+      "local_life_hint": "组织收权后商务口径更统一，本地生活广告主与火山引擎、巨量引擎的联合方案谈判可更高效。"
+    },
+    {
+      "title": "视频大模型进入技术收敛期，Seedance独占窗口收窄",
+      "explanation": "观点认为视频大模型进入技术收敛期，Seedance的独占窗口正在收窄，渠道与场景成为竞争关键。单纯拼模型能力的红利期已过，谁能绑定生产流程与分发渠道谁占优。",
+      "analysis_points": [
+        "竞争要素从「模型能力领先」变为「渠道与场景绑定」，模型方需靠分发与行业方案维持优势。",
+        "对广告主意味着视频模型选择将更多看渠道与场景适配，而非单纯看榜单排名，可据此评估供应商。"
+      ],
+      "category": "观点与深度",
+      "type": "opinion",
+      "impact": "medium",
+      "source": "虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yWmJUQzl5TG5SdjVaODBWcTA5RDJiWFRIbWpyb19xR3dYRjlIYWo5NGNZZ2c2Wm81NUU0S1dSbVFSVFhrbG5OY2NSOE53QjFBUWc?oc=5",
+      "local_life_hint": "选择视频模型供应商时，本地生活商家应优先看其是否已接入常用投放与剪辑工具链，而非只看生成效果。"
+    },
+    {
+      "title": "Seedance 2.6接入LibTV与MixVio，渠道分发扩调用量",
+      "explanation": "Seedance 2.6已接入LibTV、MixVio等第三方平台，MixVio模型家族达50个。模型方通过多渠道分发扩大调用量，渠道合作正成为视频模型商业化的标配动作。",
+      "analysis_points": [
+        "分发方式从「即梦单一入口」变为「多平台接入」，Seedance通过第三方创作平台触达更多创作者。",
+        "对广告主意味着可在更多工具里调用同一模型，素材生产工具链选择更灵活，不必绑定单一平台。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXljc0lLckRNYUxRdFBsUWRRSzVfZWdFZFlxWVlpb0xEbFhnMnJJUDZuNFlLT0txSEEwUi00NzktU1YzcWRyYVZxUFpzWmdKU0p4aE1QZWJQaXBIeGxnbVQtWi1KcFFOWWVWdkFDcGFmZTBFT1NpUzF2emhGUXYxbkEweVdhbFc3Tk9PSDBtVmhrV1hJdGQ4ZE5ZUUJ2WlJPV01Ca0Q2MGljWm9SdEFjdGlxcV9jZ1hISFoyNmUyOHpUbTJja3ptckcwVFJrVkM1THhpbQ?oc=5",
+      "local_life_hint": "多渠道可调用同一模型，本地生活商家可在常用剪辑工具内直接生成素材，减少跨平台搬运成本。"
+    },
+    {
+      "title": "抖音打击账号买卖黑灰产，配合警方抓获38名嫌疑人",
+      "explanation": "抖音公告称2026年以来打击违规注册、盗用账号等黑产，配合警方抓获嫌疑人38名，处置涉案账号3万余个，清理违规引流内容2.7万条。平台治理加码，账号交易与引流灰产被持续压缩。",
+      "analysis_points": [
+        "治理从「事后封号」变为「配合警方刑事打击」，账号买卖与引流灰产的成本显著上升。",
+        "对广告主意味着买号、刷量等灰色投放手段风险加大，应转向合规的官方投放与内容运营。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/047/727.htm",
+      "local_life_hint": "本地生活商家应避免购买账号或刷量引流，合规投放与到店核销数据才是可持续的经营资产。"
+    },
+    {
+      "title": "TikTok Shop邀请制仓储权益曝光，需5个整柜才能加入",
+      "explanation": "报道称TikTok Shop的邀请制仓储权益门槛为5个整柜才能加入。平台用仓储权益绑定大卖家，提升履约确定性，也意味着中小卖家的物流资源获取门槛提高。",
+      "analysis_points": [
+        "仓储权益从「开放申请」变为「邀请制+整柜门槛」，平台优先服务有规模履约能力的卖家。",
+        "对商家意味着需评估自身备货规模是否够格，中小卖家可先通过第三方仓配过渡，再争取平台权益。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemJFdkFnQ05rRUVFcURWMXRvZjI2eERtc0NIVzFCUkkybWdCMjItT3pyemFwMWhtUWo3MGVLSW1MNEl1M18tUmttN2YxVVdCYmIyUUR5bmJ4Q21GS3ZZdGtQeFgyemxQdlhrN1k2VDBISmEtUXNWTFlxWDVqZ1BQWldpRW1WTHNfd3lobmp4aUVGanZqWklv?oc=5",
+      "local_life_hint": "有跨境履约能力的本地商家可评估TikTok Shop仓储权益的规模门槛，提前规划备货与仓配。"
+    },
+    {
+      "title": "TikTok Shop 2026回顾：创作者无处不在",
+      "explanation": "TikTok Shop回顾2026年称创作者无处不在，内容电商的供给端已从商家自播扩展到海量创作者。创作者成为货架与直播之外的核心成交入口，平台生态向创作者倾斜。",
+      "analysis_points": [
+        "成交入口从「商家自播」扩展到「海量创作者带货」，达人分销成为内容电商主力。",
+        "对商家意味着需建立达人合作与佣金机制，把创作者纳入常规分销体系，而非只做自播。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "Digiday",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd014WEpxcy0tQzVTNmEwTmVZQ3BsUEZ6Z0ZqNC1IVnIxcGwwd0VoV2NhbHdMS3NaNUk0N2VSMEEzbDBUbHlBV2s2UldGWFhWYmhMVWFpLTZNMXNTN3JzY0hnNnAxa2NXX21KWGFwbXpCbDhCaWloQVVHcmtzaUpjVWxDck1uZkFnay1kWmJYQTMwendE?oc=5",
+      "local_life_hint": "本地生活商家可借鉴达人分销机制，把探店达人纳入佣金体系，用创作者内容替代部分自播投入。"
+    },
+    {
+      "title": "CapCut免费剪辑指南：AI功能、批量导出与自动化脚本",
+      "explanation": "教程梳理CapCut的AI功能、批量导出与自动化脚本实践。剪映/CapCut正把AI剪辑、批量导出与脚本自动化做成标准能力，降低批量生产短视频的门槛。",
+      "analysis_points": [
+        "剪辑能力从「手动逐条编辑」变为「AI辅助+批量导出+脚本自动化」，批量生产短视频的边际成本下降。",
+        "对商家意味着可建立素材模板库，用脚本批量生成多版本广告素材，支撑投放A/B测试。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "medium",
+      "source": "CSDN",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52T01HMGtNckhfODRJdFhKMk13akNncjJyQ082cDJzNTdhRWpMLWttNmUxMl9hQnJtbTNPYlZLVWw0LTlGdFB3MUVBQ1ZhOXBMWWxudHFsazBJTjdYZEtB?oc=5",
+      "local_life_hint": "本地生活商家可用剪映模板+批量导出，快速产出多门店、多套餐的差异化素材，提升投放测试效率。"
+    },
+    {
+      "title": "前字节人创业潮：当月离职当月注册新公司",
+      "explanation": "报道记录2026年前字节员工创业实录，多人当月离职当月注册新公司。字节系人才外溢成为AI创业供给的重要来源，也反映大模型组织整合后的人员流动加速。",
+      "analysis_points": [
+        "人才流向从「留在大厂内部」变为「离职即创业」，字节系技术与管理经验向外部创业公司扩散。",
+        "对广告主意味着AI应用层创业公司增多，可关注这些团队在营销、内容工具上的新产品。"
+      ],
+      "category": "初创动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tZkFveDN1WE1oUVdoUE4zbW8yOWoydW9PdlFjYnhCZi1nRHoyM2FoX01malpZRUtKZFNJNHMwYVUwU0ZqLXNIUE1OTnN0UQ?oc=5",
+      "local_life_hint": "可关注前字节团队创业的营销工具产品，作为本地生活素材与投放工具的备选供应商。"
+    },
+    {
+      "title": "离开字节的90后三年干出215亿",
+      "explanation": "报道讲述离开字节的90后创业者三年做出215亿规模。字节系创业者的商业化能力被资本市场认可，也侧面反映字节培养的投放与增长方法论在外溢。",
+      "analysis_points": [
+        "创业成果从「小团队试水」变为「三年215亿规模」，字节系增长与商业化方法论具备可复制性。",
+        "对广告主意味着字节系团队主导的新平台可能带来新的流量与投放机会，值得跟踪。"
+      ],
+      "category": "初创动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qZHo5cDRMNkhWbnhCLWdzeFZwSGp5YW05SUxYb0YtNEN4Y3ZYMjVuQklvcWZsWW5GQ1BYMldfTWw4Uml6SXVYUm93aGtDaDlGeTdqRUluMDlsTHVqc1dMWg?oc=5",
+      "local_life_hint": "字节系创业平台若切入本地生活流量，商家可提前关注其投放产品与佣金政策。"
+    },
+    {
+      "title": "TikTok关闭AI功能指南：创作者如何自主选择",
+      "explanation": "教程介绍创作者如何在TikTok上关闭AI功能。平台把AI内容标识与开关交给创作者，反映监管与用户对AI生成内容的透明度要求在提升，创作者需主动管理AI使用。",
+      "analysis_points": [
+        "AI使用从「默认开启」变为「创作者可自主关闭」，平台在透明度与合规上做平衡。",
+        "对广告主意味着AI生成素材需注意标识与合规，投放前应确认素材的AI标注要求。"
+      ],
+      "category": "生态动向",
+      "type": "fact",
+      "impact": "low",
+      "source": "Metricool",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oZ3VGS3EzT21NekxCVzk2bkVSQkwtQkVMUFpNQW5fVjhZU1RqUDVRWk96RXpLTnkzaVF3U3JtaG15cEVHTWk4QmdPUElxZHVXa0Rnbnd4Y1d4R1Z4UlExc2JwV2xDUTNxSEJCcTJXN094eUtxYXR5UFMxOGc?oc=5",
+      "local_life_hint": "使用AI生成广告素材时，本地生活商家应留意平台的AI标识要求，避免合规风险。"
+    }
+  ],
+  "mode": "ai"
+}

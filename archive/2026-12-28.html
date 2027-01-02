@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 商业日报 · 2026年12月28日</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { min-height: 100%; }
+body { font-family: "Noto Sans SC", -apple-system, sans-serif; background: #f7f9fc; color: #1a1a1a; line-height: 1.7; font-size: 14px; position: relative; overflow-x: hidden; }
+/* 浅色专业风底：柔和径向光晕做底，粒子由 #particle-bg canvas 叠加，无廉价网格 */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background-color: #f7f9fc;
+  background-image:
+    radial-gradient(1200px 700px at 12% -5%, rgba(99,102,241,0.10) 0%, transparent 55%),
+    radial-gradient(1000px 620px at 100% 8%, rgba(56,189,248,0.08) 0%, transparent 55%),
+    radial-gradient(900px 560px at 88% 100%, rgba(255,195,0,0.07) 0%, transparent 55%);
+}
+/* 粒子背景 canvas：铺满视口、固定、置于内容下方 */
+#particle-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  display: block;
+}
+.header { padding: 32px 40px 20px; border-bottom: 1px solid #e5e7eb; background: rgba(255,255,255,0.72); backdrop-filter: blur(4px); position: relative; }
+.header h1 { font-size: 22px; font-weight: 700; color: #111; margin-bottom: 4px; }
+.header .subtitle { font-size: 13px; color: #4f46e5; font-weight: 500; margin-bottom: 6px; }
+.header .date-line { font-size: 14px; color: #666; }
+.header .mode-badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; background: #f0f9ff; color: #0369a1; margin-left: 8px; }
+.header .back-link { display: inline-block; margin-top: 10px; font-size: 13px; color: #4f46e5; text-decoration: none; }
+.header .back-link:hover { text-decoration: underline; }
+/* 美团黄袋鼠吉祥物：header 右上角点缀，缓慢上下浮动 */
+.roo-mascot { position: absolute; top: 22px; right: 28px; width: 52px; height: 52px; animation: roo-hop 3.6s ease-in-out infinite; pointer-events: none; filter: drop-shadow(0 2px 4px rgba(255,195,0,0.28)); }
+@keyframes roo-hop {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-3px); }
+}
+.toggle-bar { padding: 12px 40px 0; display: flex; gap: 0; border-bottom: 1px solid #e5e7eb; background: rgba(255,255,255,0.72); }
+.tab { padding: 8px 24px; border: none; background: none; font-size: 14px; color: #666; cursor: pointer; border-bottom: 2px solid transparent; font-weight: 500; }
+.tab.active { color: #4f46e5; border-bottom-color: #4f46e5; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px 40px; background: transparent; }
+.editorial { padding: 16px 20px; background: #f8fafc; border-left: 4px solid #4f46e5; border-radius: 0 8px 8px 0; margin-bottom: 20px; font-size: 15px; color: #1e293b; line-height: 1.85; }
+.editorial-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.editorial-body { }
+.editorial-label { display: inline-block; font-weight: 700; color: #4f46e5; margin-right: 8px; }
+/* Overview 三维结论 */
+.overview-section { margin-bottom: 24px; padding: 20px 22px; background: linear-gradient(135deg,#eef2ff 0%,#f5f3ff 100%); border: 1px solid #e0e7ff; border-radius: 12px; }
+.overview-title { font-size: 16px; font-weight: 700; color: #3730a3; margin-bottom: 14px; display: flex; align-items: center; }
+.overview-title::before { content: ""; display: inline-block; width: 5px; height: 17px; background: #6366f1; border-radius: 3px; margin-right: 10px; }
+.ov-block { margin-bottom: 14px; }
+.ov-block:last-child { margin-bottom: 0; }
+.ov-head { font-size: 14px; font-weight: 600; color: #4338ca; margin-bottom: 6px; }
+.ov-hint { font-size: 11px; font-weight: 400; color: #818cf8; margin-left: 8px; }
+.ov-list { margin: 0 0 0 20px; padding: 0; list-style: disc; }
+.ov-list li { font-size: 13.5px; color: #334155; line-height: 1.7; margin-bottom: 4px; }
+/* 共性提炼板块（周报）：低调的浅青底 */
+.commonality-section { margin-bottom: 24px; padding: 18px 22px; background: linear-gradient(135deg,#ecfeff 0%,#f0f9ff 100%); border: 1px solid #bae6fd; border-radius: 12px; }
+.commonality-title { font-size: 16px; font-weight: 700; color: #075985; margin-bottom: 4px; display: flex; align-items: center; }
+.commonality-title::before { content: ""; display: inline-block; width: 5px; height: 17px; background: #0ea5e9; border-radius: 3px; margin-right: 10px; }
+.commonality-tip { font-size: 12px; color: #0369a1; margin-bottom: 10px; }
+.commonality-list { margin: 0 0 0 22px; padding: 0; list-style: disc; }
+.commonality-list li { font-size: 13.5px; color: #0c4a6e; line-height: 1.7; margin-bottom: 4px; }
+.signal-legend { font-size: 12px; color: #64748b; margin-bottom: 8px; display: flex; align-items: center; gap: 4px; }
+.stats { font-size: 12px; color: #94a3b8; margin-bottom: 16px; }
+.new-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; cursor: help; }
+.cat-summary { font-size: 13px; color: #475569; background: #f8fafc; border-left: 3px solid #94a3b8; padding: 8px 12px; border-radius: 0 6px 6px 0; margin-bottom: 14px; line-height: 1.7; }
+.insights-section { margin-top: 32px; padding: 24px 28px; background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%); border: 1px solid #fde68a; border-radius: 12px; }
+.insights-title { font-size: 17px; font-weight: 700; color: #b45309; margin-bottom: 16px; display: flex; align-items: center; }
+.insights-title::before { content: ""; display: inline-block; width: 5px; height: 18px; background: #f59e0b; border-radius: 3px; margin-right: 10px; }
+.insights-intro { font-size: 13.5px; color: #92400e; line-height: 1.8; margin-bottom: 16px; }
+.takeaway-list { display: flex; flex-direction: column; gap: 12px; }
+.takeaway { background: #fffdf7; border: 1px solid #fde68a; border-radius: 8px; padding: 12px 14px; }
+.tw-base { font-size: 13px; color: #7c2d12; line-height: 1.7; margin-bottom: 6px; }
+.tw-borrow { font-size: 13.5px; color: #78350f; font-weight: 500; line-height: 1.75; }
+.tw-tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 4px; margin-right: 8px; vertical-align: middle; }
+.tw-tag-base { background: #fef3c7; color: #b45309; }
+.tw-tag-borrow { background: #f59e0b; color: #fff; }
+.insights-list { list-style: none; padding: 0; margin: 0; }
+.insight-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; font-size: 14px; color: #78350f; line-height: 1.7; }
+.insight-item:last-child { margin-bottom: 0; }
+.insight-num { flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #f59e0b; color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+.insight-text { flex: 1; font-weight: 500; }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; flex-shrink: 0; }
+.dot-high { background: #ef4444; }
+.dot-medium { background: #f59e0b; }
+.dot-low { background: #cbd5e1; }
+.digest-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; }
+.category-row td { padding: 16px 12px; vertical-align: top; border-top: 1px solid #e5e7eb; }
+.col-type { width: 70px; text-align: center; }
+.col-category { width: 90px; text-align: center; }
+.col-content { padding-left: 20px !important; }
+.type-label { font-size: 12px; color: #64748b; font-weight: 500; white-space: nowrap; }
+.cat-label { font-size: 13px; font-weight: 600; color: #1e293b; white-space: nowrap; }
+.news-item { margin-bottom: 18px; }
+.news-item:last-child { margin-bottom: 0; }
+.item-main { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px; }
+.item-main .dot { margin-top: 6px; }
+.item-link { color: #1e40af; text-decoration: none; font-weight: 600; font-size: 14px; }
+.item-link:hover { text-decoration: underline; }
+.item-title-text { font-weight: 600; font-size: 14px; color: #1e293b; }
+.item-explanation { color: #374151; font-size: 13.5px; margin: 4px 0 0 14px; }
+.item-source { color: #94a3b8; font-size: 11px; }
+.analysis-points { margin: 6px 0 0 34px; padding: 0; list-style: disc; }
+.analysis-points li { font-size: 13px; color: #4b5563; line-height: 1.6; margin-bottom: 3px; }
+.local-hint { margin: 6px 0 0 34px; padding: 4px 10px; background: #f0fdfa; border: 1px solid #ccfbf1; border-radius: 4px; font-size: 12px; color: #0f766e; }
+.local-tag { font-weight: 600; margin-right: 6px; color: #14b8a6; }
+.archive-section { margin-top: 40px; padding-top: 24px; border-top: 1px solid #e5e7eb; }
+.archive-title { font-size: 15px; font-weight: 600; color: #374151; margin-bottom: 4px; }
+.archive-tip { font-size: 12px; color: #94a3b8; margin-bottom: 12px; }
+.archive-month { margin-bottom: 12px; }
+.archive-month h4 { font-size: 13px; color: #64748b; margin-bottom: 6px; }
+.archive-week { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+.week-label { font-size: 12px; color: #94a3b8; min-width: 80px; }
+.date-link { font-size: 12px; color: #6366f1; text-decoration: none; padding: 2px 8px; border-radius: 4px; background: #f5f3ff; }
+.date-link:hover { background: #ede9fe; }
+.date-link-active { background: #6366f1; color: #fff; }
+.footer { padding: 24px 40px; text-align: center; color: #94a3b8; font-size: 11px; border-top: 1px solid #f1f5f9; margin-top: 32px; background: rgba(255,255,255,0.6); }
+.empty { text-align: center; padding: 60px; color: #94a3b8; }
+@media (max-width: 768px) {
+  .header, .container, .footer { padding-left: 16px; padding-right: 16px; }
+  .toggle-bar { padding-left: 16px; }
+  .col-type, .col-category { display: none; }
+  .col-content { padding-left: 0 !important; }
+  .category-row td { padding: 12px 0; }
+  .roo-mascot { width: 40px; height: 40px; top: 16px; right: 12px; }
+  .editorial-head { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+</style>
+</head>
+<body>
+<canvas id="particle-bg" aria-hidden="true"></canvas>
+<div class="header">
+<svg class="roo-mascot" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="美团黄袋鼠">
+<defs>
+<linearGradient id="rooGrad" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0" stop-color="#FFD100"/>
+<stop offset="1" stop-color="#FFC300"/>
+</linearGradient>
+</defs>
+<!-- 耳朵 -->
+<path fill="#FFC300" d="M35 7c1-1 3-1 3 1 0 3-1 6-3 8-2 1-3 0-3-2 0-2 1-5 3-7z"/>
+<path fill="#FFC300" d="M41 9c1-1 3 0 3 2 0 3-1 5-3 7-1 1-3 1-3-1 0-3 1-6 3-8z"/>
+<!-- 头 -->
+<circle cx="41" cy="20" r="7" fill="url(#rooGrad)"/>
+<!-- 眼睛 -->
+<circle cx="43" cy="19" r="1.4" fill="#222"/>
+<!-- 身体+尾巴（一笔剪影） -->
+<path fill="url(#rooGrad)" d="M36 26c-6 0-11 4-13 10-1 3-3 6-6 8-2 2-4 3-5 5-1 1 0 3 2 3h13c2 0 3-1 3-3 0-2 1-4 3-5 3-2 6-2 9-2 3 0 5-2 5-5 0-2-1-4-3-5l-3-1c-2-1-3-3-5-5z"/>
+<!-- 前爪 -->
+<path fill="#E6A800" d="M31 33c1-1 3-1 4 0 1 1 1 3 0 3l-4 1c-1 0-1-3 0-4z"/>
+</svg>
+<h1>AI 商业日报</h1>
+<div class="subtitle">字节系 AI 商业化动态 · DeepSeek 精选</div>
+<div class="date-line">2026年12月28日 周一 <span class="mode-badge">DeepSeek AI 精选</span></div>
+<a href="../index.html" class="back-link">← 返回今日日报</a>
+</div>
+
+<div class="container">
+<div class="editorial"><div class="editorial-head"><span class="editorial-label">编辑导读</span></div><div class="editorial-body">今天字节系AI商业化最值得关注的是三条主线。第一，豆包App月活已达4.19亿，并推出「小豆」深度激活存量用户，说明字节正从拉新转向把超大流量池转化为商业价值；第二，即梦AI披露企业级产品体系，300家短剧机构接入生产流程，AI视频从个人工具走向B端生产力，直接改变内容供给与广告素材成本结构；第三，PICO Space Pro现货开售、PineDrama下载1.44亿月活5000万，显示字节在空间计算与AI短剧出海两条新赛道上同步推进。与此同时，吴永辉离职、Seed组织调整仍在发酵，大模型一号位空缺对后续模型迭代节奏构成不确定性，但火山引擎与DeepSeek V4 Pro的接入合作说明其云平台正以多模型策略对冲单一团队波动。整体看，字节AI商业化正从「模型能力竞赛」转向「流量变现+企业交付+硬件入口」三线并进。</div></div><section class="overview-section"><h3 class="overview-title">本期要点概述</h3><div class="ov-block"><div class="ov-head">🚀 新产品功能<span class="ov-hint">哪个公司有什么新功能、具体怎么实现</span></div><ul class="ov-list"><li>豆包App推出「小豆」功能，面向4.19亿月活用户做深度激活，通过更轻量的交互入口把存量用户重新拉回高频使用场景，本质是把流量池从「有量」转向「有活跃、可变现」。</li><li>PICO Space Pro 16+256GB版本全渠道现货开售，售价15999元，采用分体式MR架构、头显本体仅264克，搭载骁龙至尊空间计算处理器与自研PICO Luna双芯，标志字节空间计算硬件从预售爬坡进入规模交付。</li><li>即梦AI披露企业级产品体系，已有300家短剧机构接入生产流程，从面向个人的创作工具升级为面向B端的内容生产流水线，覆盖剧本、生成、剪辑到分发环节。</li></ul></div><div class="ov-block"><div class="ov-head">💬 网上观点<span class="ov-hint">报道/分析师的新观点与论据</span></div><ul class="ov-list"><li>有分析认为字节拒绝打视频模型价格战，Seedance 2.6定价策略偏向能力溢价而非低价换量，论据是其720P低至0.45元/秒仍高于部分竞品但主打综合质量与稳定性。</li><li>复盘火山引擎Force大会的观点指出字节释放三个信号：模型能力向企业交付倾斜、多模型接入降低单一团队依赖、AI云从卖算力转向卖解决方案，论据是DeepSeek V4 Pro等第三方模型接入火山方舟。</li><li>有报道认为字节AI组织在梁汝波亲掌大模型后进入整合期，吴永辉离职叠加Seed调整，短期可能影响模型迭代节奏，但组织权责集中有利于商业化决策提速。</li></ul></div><div class="ov-block"><div class="ov-head">🌐 行业生态<span class="ov-hint">基于这些文章看到的行业态势</span></div><ul class="ov-list"><li>字节AI云生态正从自研模型单点输出转向「自研+第三方模型」多模型平台，火山方舟接入DeepSeek V4 Pro，说明模型层竞争加剧下云厂商更倾向做中立分发与工具链。</li><li>AI视频内容生态进入治理与商业化并行阶段：抖音对同质化AI短剧限额上传，即梦则帮300家机构接入生产流程，平台一边收紧供给质量一边扶持B端产能。</li><li>字节在AI硬件与出海内容两端同时铺开：PICO空间计算头显现货交付、PineDrama下载1.44亿月活5000万，显示AI能力正通过硬件入口与短剧出海寻找新的变现出口。</li></ul></div></section><div class="signal-legend">信号等级：<span class="dot dot-high"></span>高影响 / <span class="dot dot-medium"></span>中影响 / <span class="dot dot-low"></span>信息流</div><div class="stats">共 10 条精选 · 1 条高影响 · <span class="new-badge" title="对比 2026-12-27 日报去重后统计">▲ 较昨日新增 10 条</span></div><table class="digest-table"><tbody><tr class="category-row"><td class="col-type"><span class="type-label">偏fact类</span></td><td class="col-category"><span class="cat-label">大厂动向</span></td><td class="col-content"><div class="cat-summary">字节今天的大厂动作集中在流量变现与硬件交付两条线：豆包App用「小豆」激活4.19亿月活，PICO Space Pro现货开售把空间计算硬件推向规模交付，同时火山方舟接入DeepSeek V4 Pro显示云平台走多模型策略。组织层面吴永辉离职与Seed调整仍在发酵，但商业化侧的产品节奏未受明显拖累。</div><div class="news-item"><div class="item-main"><span class="dot dot-high" title="高影响"></span><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Ga1RWX0dqNGVxWGFGQjlBbmJIRlc0QnZmSVdxWmpSQjFpbG5jbmdNRnVjQWVhLVA5bE5nZDBIVDRkbVZnbzRRU1VCRDFzMjZBaWk5SEV2MA?oc=5" target="_blank" class="item-link">豆包App推「小豆」激活4.19亿月活用户</a><span class="item-source">(光通信Pro)</span></div><div class="item-explanation">豆包App月活已达4.19亿，推出「小豆」功能做深度激活。这是字节把超大流量池从「有量」转向「有活跃、可变现」的关键动作，对广告与商业化团队意味着豆包正成为新的流量入口与投放场景。</div><ul class="analysis-points"><li>产品变化：豆包从单纯对话助手升级为带「小豆」轻量交互入口的超级App，目标是把4.19亿月活用户重新拉回高频使用场景。</li><li>商业价值：月活规模已具备广告变现基础，广告主可关注豆包内原生内容位与智能体推荐位，提前布局AI入口的品牌曝光。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活商家可关注豆包内智能体推荐与本地服务问答场景，提前测试在AI对话入口的曝光转化。</div></div>
+<div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://www.ithome.com/1/048/505.htm" target="_blank" class="item-link">PICO Space Pro头显现货开售，15999元起</a><span class="item-source">(IT之家)</span></div><div class="item-explanation">PICO Space Pro 16+256GB版本全渠道现货开售，售价15999元。该设备采用分体式MR架构、头显本体仅264克，搭载骁龙至尊空间计算处理器与自研PICO Luna双芯，标志字节空间计算硬件进入规模交付阶段。</div><ul class="analysis-points"><li>产品变化：PICO Space Pro从预售爬坡转为现货供应，分体式架构把计算单元剥离到头显外，头显仅264克，主打空间智能时代的轻量化MR体验。</li><li>商业价值：空间计算硬件规模化交付为字节打开新的内容与广告场景，品牌可关注MR环境下的沉浸式营销与3D商品展示机会。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>MR沉浸式展示未来可能成为本地门店体验营销的新载体，可关注PICO内容生态的合作入口。</div></div>
+<div class="news-item"><div class="item-main"><span class="dot dot-low" title="信息流"></span><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lT0VPU1VJUlVfQnlXUXpZdXBZSzJxNmRzamhjWkFYRXNUR09Oby1PTDhJdUNFVjB3ZlVkMVNSQVRyOTBtM2ZLalpIU0trdw?oc=5" target="_blank" class="item-link">火山引擎打造跨时空功夫短片《寻找李连杰》</a><span class="item-source">(SocialBeta)</span></div><div class="item-explanation">火山引擎打造跨时空功夫短片《寻找李连杰》，展示其AI视频生成能力在品牌内容创作中的应用。这是字节用自制内容案例为AI视频能力做背书，面向广告主与内容机构展示商业化可能性。</div><ul class="analysis-points"><li>能力变化：火山引擎以《寻找李连杰》短片展示AI视频在复杂动作、跨时空场景中的生成能力，作为能力背书案例。</li><li>商业价值：品牌可借鉴此类AI短片形式做创意营销，火山引擎则借此吸引广告主采购AI视频生成服务。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活品牌可参考AI短片形式做节日或门店主题创意营销，评估火山引擎AI视频服务。</div></div>
+<div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HM19MSnZkUFdXYnhTTklubTJyTnFLd1dpQl9BNWN2ZWpUUnE2M1dqSTRQUFJQaTktMF9HRlNMRkt1anJnWWZPby0wcW5GbUkzTEdLWTg5WXU?oc=5" target="_blank" class="item-link">字节大模型团队全员会：朱文佳吴永辉首度同台聊目标</a><span class="item-source">(财联社电报)</span></div><div class="item-explanation">字节大模型团队召开全员会，朱文佳与吴永辉首度同台，聊目标、开源和OKR。这是Seed组织调整后首次公开的团队沟通，反映字节大模型团队在权责重组后的目标对齐与开源策略取向。</div><ul class="analysis-points"><li>组织变化：朱文佳与吴永辉首度同台，围绕目标、开源与OKR沟通，显示Seed团队在组织调整后重新对齐方向。</li><li>商业价值：开源策略取向影响企业客户的技术选型，关注字节大模型开源节奏有助于判断其生态合作与商业化边界。</li></ul></div>
+<div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxTjZuN1hQUzVLYk4xVXJqUExHVzUwR1NQOGF0bHFUbk0zWHNBbTFyR0FVc0JyUFZiTWE0dkN5NnNDdTFFUGt1cGw1ZEFwakU1aVhPRmNn?oc=5" target="_blank" class="item-link">即梦首发Seedance 2.6与第三方全家桶，值不值得冲</a><span class="item-source">(News.QQ.com)</span></div><div class="item-explanation">即梦首发上线Seedance 2.6并引入第三方模型全家桶，形成自研+第三方的模型货架。这为内容创作者与广告主提供了在同一平台切换多模型的能力，降低选型与迁移成本。</div><ul class="analysis-points"><li>产品变化：即梦从单一自研模型平台扩展为「Seedance 2.6+第三方模型全家桶」的多模型货架，用户可按场景切换。</li><li>商业价值：广告主与内容团队可在即梦内一站式对比多模型效果，降低跨平台测试与迁移成本。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活素材团队可在即梦内对比多模型生成效果，按门店素材类型选择性价比最高的模型。</div></div></td></tr><tr class="category-row"><td class="col-type"><span class="type-label">偏fact类</span></td><td class="col-category"><span class="cat-label">初创动向</span></td><td class="col-content"><div class="cat-summary">字节系内部创业与外部合作并行：即梦AI披露企业级产品体系、300家短剧机构接入，标志AI视频从个人工具转向B端生产力；DeepZero与BytePlus合作推出海外TikTok AI营销方案，说明字节正把AI能力打包成面向海外广告主的营销产品对外输出。</div><div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVdoZFNTSzJFRUtiTWJULUdHRDBHT0Z1NU10SXltSlozVEVUTEhXR0t0MmtGV0VsY3lrdXA5UHJyU3oxRnZlQk54TkhQM3FMZnQ5dnBqQkRhWHFxblhCS3VkdmpkYUpjd0ZfRVZlMVRCUVR1UXI2M0pPSTFlLVZacWdxNlMzUlNjb0dQeFBFZU1KajV4MS1QcTZHSVhiSjNCb0VTYW9vNzlleFU3aWRJR0VYZ196WFU2Qm9TU3JmcTdjTWFQS1F1ODNB?oc=5" target="_blank" class="item-link">DeepZero携手BytePlus推出海外TikTok AI营销方案</a><span class="item-source">(TipRanks)</span></div><div class="item-explanation">DeepZero与BytePlus合作推出面向海外TikTok的AI营销解决方案。这是字节把AI能力打包成营销产品对外输出的典型动作，对广告主意味着TikTok投放的素材生成与优化环节将被AI进一步自动化。</div><ul class="analysis-points"><li>产品变化：BytePlus与DeepZero联合推出海外TikTok AI营销方案，把AI素材生成、投放优化打包为面向广告主的标准化产品。</li><li>商业价值：广告主可用AI批量生成适配TikTok的营销素材并自动优化投放，降低海外投放的人力与试错成本。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>外投团队可借鉴其「AI素材生成+投放优化」打包思路，评估在本地生活投放中引入类似自动化素材工具。</div></div></td></tr><tr class="category-row"><td class="col-type"><span class="type-label">偏fact类</span></td><td class="col-category"><span class="cat-label">生态动向</span></td><td class="col-content"><div class="cat-summary">AI视频内容生态进入「治理+扶持」双轨：抖音对同质化AI短剧限额上传，即梦则帮小公司找生意、接入300家机构生产流程。同时好莱坞指控Seedance侵权，提示AI视频商业化扩张正面临版权合规压力。</div><div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxOOGVKZ3d3M3VzMTdfYUU4WjhJQ0cwQi1TVWgxWWk4Y2l6RWRqNG1WRnFrNWE4aGhtbTU1M2lNcFFNS2FldWxoVm4yemFwTUh2dmJDbjhyNFM5a2Y0VTg0YlpYRV9pWjA1bGpYbndhLXpaTUEtOFI2emxSUWgzb1Q0cDk3dmt0ODVTeEkxVDhZdDlzTTJhTWc2Zw?oc=5" target="_blank" class="item-link">好莱坞指控Seedance大规模侵权，AI视频合规压力上升</a><span class="item-source">(Manila Standard)</span></div><div class="item-explanation">好莱坞方面指控字节AI视频模型Seedance存在大规模侵权。这提示AI视频商业化扩张正面临版权合规压力，对依赖AI生成素材的广告主与内容机构意味着需要更谨慎的素材来源管理。</div><ul class="analysis-points"><li>风险变化：Seedance被好莱坞指控大规模侵权，AI视频生成在训练数据与生成内容版权上的合规风险显性化。</li><li>商业价值：广告主使用AI生成素材时需关注版权归属与侵权风险，建议在合同中明确素材来源与责任划分。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活广告主使用AI生成素材时应保留版权合规审查环节，避免侵权风险传导到投放账户。</div></div></td></tr><tr class="category-row"><td class="col-type"><span class="type-label">偏观点类</span></td><td class="col-category"><span class="cat-label">观点与深度</span></td><td class="col-content"><div class="cat-summary">今天的深度观点集中在三处：Seedance 2.6拒绝价格战的定价逻辑、火山引擎Force大会释放的三个信号、以及字节AI组织整合期对模型迭代的影响。核心共识是字节AI商业化正从能力竞赛转向交付与变现效率的比拼。</div><div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SXZRTzhPS2xIZGdfeWJDRkxPcl9IaUZsbllUeGFwTURaLXpmamtLQW9lMGZENHFORFBEb1lpSlJBd1VXbUNWbTN6VW1GZ1ptbVpwa3Rn?oc=5" target="_blank" class="item-link">Seedance 2.6拒绝价格战，主打能力溢价</a><span class="item-source">(腾讯新闻)</span></div><div class="item-explanation">实测分析指出字节拒绝在视频模型上打价格战，Seedance 2.6定价偏向能力溢价。这反映字节在视频生成赛道选择以质量与稳定性换利润，而非低价换调用量，对广告主意味着素材质量优先于单价。</div><ul class="analysis-points"><li>策略变化：Seedance 2.6未跟随竞品降价，720P低至0.45元/秒仍高于部分对手，主打综合质量与稳定性溢价。</li><li>商业价值：广告主在素材质量要求高的场景（品牌片、电商主图视频）可优先考虑Seedance，价格敏感场景则需权衡成本。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活素材若对画面质量要求高，可优先测试Seedance；批量低质素材则需对比其他低价方案。</div></div>
+<div class="news-item"><div class="item-main"><span class="dot dot-medium" title="中影响"></span><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SSzg5RTdWTmJhQTA2QTA5UmhJb3NzRjZTNjZXOTQwcGZPZ0pfUkdEbE1CYlFaT0JwTU5XbFNGd2wwNzdJMlJ3Zm5HTW11b1drblE?oc=5" target="_blank" class="item-link">豆包如何帮新汽车公司卖出25万元的车</a><span class="item-source">(搜狐网)</span></div><div class="item-explanation">报道分析豆包如何帮助一家新汽车公司卖出25万元的车，揭示字节AI能力在汽车营销与销售转化中的实际作用。这为理解AI助手如何介入高客单价商品销售提供了案例。</div><ul class="analysis-points"><li>能力变化：豆包在汽车销售场景中承担线索获取、需求匹配与咨询转化角色，把AI对话能力嵌入高客单价商品销售链路。</li><li>商业价值：高客单价行业可借鉴「AI助手+销售线索」模式，用AI承接咨询并筛选高意向客户，降低销售人力成本。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活高客单价品类（家装、教育、医美）可借鉴AI助手承接咨询、筛选高意向线索的模式。</div></div>
+<div class="news-item"><div class="item-main"><span class="dot dot-low" title="信息流"></span><a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zRW9rYXNXN3JCMGtoY28yNU83TzVvRG5jVWJ5LTVWRjc4QVVPZzNGREZWMjFRSU12YWFIOWNjODhyZjZwVC1wM1A0NmZ2UQ?oc=5" target="_blank" class="item-link">提示词写多细，Seedance 2.6才听话？实测50到1000字</a><span class="item-source">(雷科技)</span></div><div class="item-explanation">雷科技实测Seedance 2.6在不同提示词长度下的表现，从50字到1000字逐一测试。这为广告主与内容团队提供了可操作的提示词撰写参考，直接影响AI素材的产出质量与效率。</div><ul class="analysis-points"><li>能力变化：实测揭示Seedance 2.6对提示词长度的敏感度，帮助用户找到质量与效率的平衡点。</li><li>商业价值：广告主与素材团队可据此优化提示词模板，减少反复生成成本，提升AI素材一次成片率。</li></ul><div class="local-hint"><span class="local-tag">营销启发</span>本地生活素材团队可参考实测结论建立提示词模板库，提升AI短视频一次成片率。</div></div></td></tr></tbody></table><section class="insights-section"><h3 class="insights-title">外投团队的借鉴 · 技术底座视角</h3><p class="insights-intro">换个视角看，今天字节在「AI视频企业级流水线」「多模型云平台」「AI营销方案打包」三处改造了技术能力底座，意味着未来外投的素材生产将从外包拍摄转向平台化批量生成，投放与素材的耦合会更紧，单条素材成本与推理成本都将变成可调变量。</p><div class="takeaway-list"><div class="takeaway"><div class="tw-base"><span class="tw-tag tw-tag-base">技术底座变化</span>即梦AI从个人创作工具升级为企业级产品体系，300家短剧机构接入生产流程，AI视频生成从单点工具变成可批量交付的B端流水线。</div><div class="tw-borrow"><span class="tw-tag tw-tag-borrow">对外投的借鉴</span>外投团队可把「批量素材生产」从外包拍摄转为平台化流水线：建立门店素材模板库，用即梦企业版按门店批量生成短视频，把单条素材成本与交付周期压下来，并把节省的预算转向投放测试。</div></div><div class="takeaway"><div class="tw-base"><span class="tw-tag tw-tag-base">技术底座变化</span>BytePlus与DeepZero合作推出海外TikTok AI营销方案，把AI素材生成与投放优化打包成标准化营销产品对外输出。</div><div class="tw-borrow"><span class="tw-tag tw-tag-borrow">对外投的借鉴</span>外投团队可借鉴「AI素材生成+投放优化」打包思路，把素材生产与投放策略耦合进同一工具链，减少素材与投放脱节导致的无效消耗，并评估引入类似自动化素材工具。</div></div><div class="takeaway"><div class="tw-base"><span class="tw-tag tw-tag-base">技术底座变化</span>火山方舟接入DeepSeek V4 Pro等第三方模型，云平台从自研单模型转向多模型分发，推理成本与模型选择权向企业客户转移。</div><div class="tw-borrow"><span class="tw-tag tw-tag-borrow">对外投的借鉴</span>外投团队在选型AI素材/文案生成工具时，可优先选择支持多模型切换的平台，按素材类型匹配性价比最高的模型，把推理成本从固定支出变为可调变量。</div></div></div></section><section class="archive-section"><h3 class="archive-title">历史归档</h3><div class="archive-tip">点击任意日期查看当天完整日报（已排版，非原始数据）</div><div class="archive-month"><h4>2027年01月</h4><div class="archive-week"><span class="week-label">12.28-01.03</span><a href="../archive/2027-01-02.html" class="date-link">01-02</a><a href="../archive/2027-01-01.html" class="date-link">01-01</a></div></div><div class="archive-month"><h4>2026年12月</h4><div class="archive-week"><span class="week-label">12.28-01.03</span><a href="../archive/2026-12-31.html" class="date-link">12-31</a><a href="../archive/2026-12-30.html" class="date-link">12-30</a><a href="../archive/2026-12-29.html" class="date-link">12-29</a><a href="../archive/2026-12-28.html" class="date-link date-link-active">12-28</a></div><div class="archive-week"><span class="week-label">12.21-12.27</span><a href="../archive/2026-12-27.html" class="date-link">12-27</a><a href="../archive/2026-12-26.html" class="date-link">12-26</a><a href="../archive/2026-12-25.html" class="date-link">12-25</a><a href="../archive/2026-12-24.html" class="date-link">12-24</a><a href="../archive/2026-12-23.html" class="date-link">12-23</a><a href="../archive/2026-12-22.html" class="date-link">12-22</a><a href="../archive/2026-12-21.html" class="date-link">12-21</a></div><div class="archive-week"><span class="week-label">12.14-12.20</span><a href="../archive/2026-12-20.html" class="date-link">12-20</a><a href="../archive/2026-12-19.html" class="date-link">12-19</a><a href="../archive/2026-12-18.html" class="date-link">12-18</a><a href="../archive/2026-12-17.html" class="date-link">12-17</a><a href="../archive/2026-12-16.html" class="date-link">12-16</a><a href="../archive/2026-12-15.html" class="date-link">12-15</a><a href="../archive/2026-12-14.html" class="date-link">12-14</a></div><div class="archive-week"><span class="week-label">12.07-12.13</span><a href="../archive/2026-12-13.html" class="date-link">12-13</a><a href="../archive/2026-12-12.html" class="date-link">12-12</a><a href="../archive/2026-12-11.html" class="date-link">12-11</a><a href="../archive/2026-12-10.html" class="date-link">12-10</a><a href="../archive/2026-12-09.html" class="date-link">12-09</a><a href="../archive/2026-12-08.html" class="date-link">12-08</a><a href="../archive/2026-12-07.html" class="date-link">12-07</a></div><div class="archive-week"><span class="week-label">11.30-12.06</span><a href="../archive/2026-12-06.html" class="date-link">12-06</a><a href="../archive/2026-12-05.html" class="date-link">12-05</a><a href="../archive/2026-12-04.html" class="date-link">12-04</a><a href="../archive/2026-12-03.html" class="date-link">12-03</a><a href="../archive/2026-12-02.html" class="date-link">12-02</a><a href="../archive/2026-12-01.html" class="date-link">12-01</a></div></div><div class="archive-month"><h4>2026年11月</h4><div class="archive-week"><span class="week-label">11.30-12.06</span><a href="../archive/2026-11-30.html" class="date-link">11-30</a></div><div class="archive-week"><span class="week-label">11.23-11.29</span><a href="../archive/2026-11-29.html" class="date-link">11-29</a><a href="../archive/2026-11-28.html" class="date-link">11-28</a><a href="../archive/2026-11-27.html" class="date-link">11-27</a><a href="../archive/2026-11-26.html" class="date-link">11-26</a><a href="../archive/2026-11-25.html" class="date-link">11-25</a><a href="../archive/2026-11-24.html" class="date-link">11-24</a><a href="../archive/2026-11-23.html" class="date-link">11-23</a></div><div class="archive-week"><span class="week-label">11.16-11.22</span><a href="../archive/2026-11-22.html" class="date-link">11-22</a><a href="../archive/2026-11-21.html" class="date-link">11-21</a><a href="../archive/2026-11-20.html" class="date-link">11-20</a><a href="../archive/2026-11-19.html" class="date-link">11-19</a><a href="../archive/2026-11-18.html" class="date-link">11-18</a><a href="../archive/2026-11-17.html" class="date-link">11-17</a><a href="../archive/2026-11-16.html" class="date-link">11-16</a></div><div class="archive-week"><span class="week-label">11.09-11.15</span><a href="../archive/2026-11-15.html" class="date-link">11-15</a><a href="../archive/2026-11-14.html" class="date-link">11-14</a><a href="../archive/2026-11-13.html" class="date-link">11-13</a><a href="../archive/2026-11-12.html" class="date-link">11-12</a><a href="../archive/2026-11-11.html" class="date-link">11-11</a><a href="../archive/2026-11-10.html" class="date-link">11-10</a><a href="../archive/2026-11-09.html" class="date-link">11-09</a></div><div class="archive-week"><span class="week-label">11.02-11.08</span><a href="../archive/2026-11-08.html" class="date-link">11-08</a><a href="../archive/2026-11-07.html" class="date-link">11-07</a><a href="../archive/2026-11-06.html" class="date-link">11-06</a><a href="../archive/2026-11-05.html" class="date-link">11-05</a><a href="../archive/2026-11-04.html" class="date-link">11-04</a><a href="../archive/2026-11-03.html" class="date-link">11-03</a><a href="../archive/2026-11-02.html" class="date-link">11-02</a></div><div class="archive-week"><span class="week-label">10.26-11.01</span><a href="../archive/2026-11-01.html" class="date-link">11-01</a></div></div></section>
+</div>
+<div class="footer">
+每日自动更新 · 聚焦字节跳动全系 AI 商业化（豆包 / 火山引擎 / 扣子 Coze / 即梦 / 剪映 / 巨量引擎 / TikTok 等）<br>
+数据来源：Google News（中英）/ 36氪 / IT之家 / 爱范儿 / cnBeta / TechCrunch / VentureBeat / The Verge / The Rundown / HN / AI热点<br>
+生成于 2027-01-02 14:00 UTC
+</div>
+<script>
+(function(){
+  var canvas = document.getElementById('particle-bg');
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext('2d');
+  var reduce = false;
+  try {
+    reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  } catch(e) {}
+
+  var dpr = Math.max(1, Math.min(window.devicePixelRatio || 1, 2));
+  var W = 0, H = 0, particles = [], raf = null;
+  // 浅色专业配色：靛蓝为主，少量美团黄点缀
+  var COLORS = ['99,102,241', '99,102,241', '99,102,241', '255,195,0'];
+
+  function isMobile(){ return window.innerWidth <= 768; }
+
+  function particleCount(){
+    var area = window.innerWidth * window.innerHeight;
+    var base = Math.round(area / 16000); // 密度
+    if (isMobile()) base = Math.round(base * 0.5);
+    return Math.max(28, Math.min(base, 90));
+  }
+
+  function rand(min, max){ return Math.random() * (max - min) + min; }
+
+  function makeParticle(){
+    return {
+      x: Math.random() * W,
+      y: Math.random() * H,
+      vx: rand(-0.18, 0.18),
+      vy: rand(-0.18, 0.18),
+      r: rand(1.1, 2.6),
+      c: COLORS[Math.floor(Math.random() * COLORS.length)],
+      a: rand(0.35, 0.75)
+    };
+  }
+
+  function build(){
+    W = canvas.clientWidth;
+    H = canvas.clientHeight;
+    canvas.width = Math.floor(W * dpr);
+    canvas.height = Math.floor(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = particleCount();
+    particles = [];
+    for (var i = 0; i < n; i++) particles.push(makeParticle());
+  }
+
+  var LINK_DIST = 128;
+  function draw(){
+    ctx.clearRect(0, 0, W, H);
+    // 连线：邻近粒子间极淡靛蓝线，营造网络质感
+    for (var i = 0; i < particles.length; i++) {
+      var p = particles[i];
+      for (var j = i + 1; j < particles.length; j++) {
+        var q = particles[j];
+        var dx = p.x - q.x, dy = p.y - q.y;
+        var d2 = dx * dx + dy * dy;
+        if (d2 < LINK_DIST * LINK_DIST) {
+          var alpha = (1 - Math.sqrt(d2) / LINK_DIST) * 0.16;
+          ctx.strokeStyle = 'rgba(99,102,241,' + alpha.toFixed(3) + ')';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(p.x, p.y);
+          ctx.lineTo(q.x, q.y);
+          ctx.stroke();
+        }
+      }
+    }
+    // 粒子点
+    for (var k = 0; k < particles.length; k++) {
+      var pt = particles[k];
+      ctx.beginPath();
+      ctx.fillStyle = 'rgba(' + pt.c + ',' + pt.a.toFixed(2) + ')';
+      ctx.arc(pt.x, pt.y, pt.r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  function step(){
+    for (var i = 0; i < particles.length; i++) {
+      var p = particles[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      if (p.x < -20) p.x = W + 20; else if (p.x > W + 20) p.x = -20;
+      if (p.y < -20) p.y = H + 20; else if (p.y > H + 20) p.y = -20;
+    }
+    draw();
+    raf = requestAnimationFrame(step);
+  }
+
+  var resizeTimer = null;
+  window.addEventListener('resize', function(){
+    if (resizeTimer) clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(build, 200);
+  });
+
+  build();
+  if (reduce) {
+    draw(); // 尊重减少动效偏好：只画一帧静态粒子
+  } else {
+    step();
+  }
+})();
+</script>
+
+</body>
+</html>
